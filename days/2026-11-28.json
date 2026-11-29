@@ -1,0 +1,194 @@
+{
+  "date": "2026-11-28",
+  "generated": "2026-11-29T16:17:42+00:00",
+  "stats": {
+    "fetched": 961,
+    "that_day": 392,
+    "deduped": 364,
+    "scored": 180,
+    "passed": 44,
+    "kept": 20
+  },
+  "facts": [
+    {
+      "score": 9,
+      "fact": "Kapitán havarované lodi Costa Concordia našel lásku ve vězení.",
+      "reason": "Unexpected and quirky personal story linking a famous event to a personal detail.",
+      "title": "Kapitán havarované lodi Costa Concordia: Za mřížemi našel lásku!",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/zpravy-pribehy/853718/kapitan-havarovane-lodi-costa-concordia-za-mrizemi-nasel-lasku.html"
+    },
+    {
+      "score": 9,
+      "fact": "Moskevský bar se nazývá „Hirošima, má láska“ a má ohořelé stěny.",
+      "reason": "Rizikový a kuriózní název s temným interiérem je ideální na víteznictví.",
+      "title": "V Moskvě lákají do baru Hirošima. Zdobí ho morbidní kusy japonské zkázy",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/moskva-rusko-bar-hirosima-japonsko-tragedie-jaderna-katastrofa.A261124_150904_zahranicni_tmps"
+    },
+    {
+      "score": 9,
+      "fact": "Melania Trumpová pomohla k návratu 40 dětí z Ruska na Ukrajinu, včetně osmiletého Arteme.",
+      "reason": "Silný personální twist: první dáma USA přímo souvisí s emotivním příběhem řekavého dítěte.",
+      "title": "„Mami!“ Artem (8) se po letech odloučení dočkal. K návratu ukrajinských dětí pomohla Melania",
+      "source": "Blesk",
+      "category": "world",
+      "url": "https://www.blesk.cz/clanek/zpravy-svet-valka-na-ukrajine/853713/mami-artem-8-se-po-letech-odlouceni-dockal-k-navratu-ukrajinskych-deti-pomohla-melania.html"
+    },
+    {
+      "score": 9,
+      "fact": "Kim Čong-un nezvedl telefon Trumpovi, ačkoliv rozšířil jaderný arzenál na 60 hlavic.",
+      "reason": "Ironický obrat: ignorování světového lídra + konkrétní číslo hlavic.",
+      "title": "Trump zvažoval nečekané ústupky. Kim mu ani nezvedl telefon",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/trump-zvazoval-necekane-ustupky-kim-mu-ani-nezvedl-telefon/r~aaa2969ee43e0086da17c26acabb8ebb/"
+    },
+    {
+      "score": 8,
+      "fact": "Kanibal žaloval skupinu Rammstein kvůli textu písně Mein Teil.",
+      "reason": "Musical fact with a specific legal context and a vivid character.",
+      "title": "SEX, STORY, ROKENROL: Kapelu Rammstein žaloval kanibal",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/kultura-hudba-sex-story-rokenrol-kapelu-rammstein-zaloval-kanibal-40610778"
+    },
+    {
+      "score": 8,
+      "fact": "Služebního psa celníků se hůře dalo učit najít kratom.",
+      "reason": "Konkrétní číslo, neobvyklý věc a zajímavá kombinace celnictva a drogové látky.",
+      "title": "Psi celníků už letos zachytili padesát kilo kratomu, najdou i fentanyl",
+      "source": "ČT24",
+      "category": "cz",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/psi-celniku-uz-letos-zachytili-padesat-kilo-kratomu-najdou-i-fentanyl-380017"
+    },
+    {
+      "score": 8,
+      "fact": "Waitrose prodal o 124 % více ovesných vloček, které se na sítích přezdívají „přírodní Ozempic“.",
+      "reason": "Konkrétní firma, šokující číslo propojené s populárním lékem.",
+      "title": "Ovesné vločky, ořechy či luštěniny jsou v kurzu. Zákazníci objevili přírodní Ozempic",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/ekonomika/zahranicni/ovesne-vlocky-orechy-ci-lusteniny-jsou-v-kurzu-zakaznici-objevili-prirodni-ozempic.A261125_153616_eko-zahranicni_jla"
+    },
+    {
+      "score": 8,
+      "fact": "Rusové lákají Brazilce do armády oblibou milionů, ale posílají je přímo na frontu.",
+      "reason": "Podvodná praktiky a nepravděpodobné spojení národů (pozlouna + ruská armáda).",
+      "title": "Do války míří desítky Brazilců. Rusové je lákají na velké peníze, jenže je to podfuk",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/brazilie-nabor-latinska-amerika-valka-na-ukrajine-rusko.A261127_185417_zahranicni_jans"
+    },
+    {
+      "score": 7,
+      "fact": "Zlaté kolo získali noví šampioni Tour de France Pogačar a Volleringová.",
+      "reason": "Významná událost pro cyklistiku, jména jsou známá, ale patří k průběžné sezóně.",
+      "title": "Zlaté kolo získali vítězové Tour de France",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/cyklistika-zlate-kolo-ziskali-vitezove-tour-de-france-5586404"
+    },
+    {
+      "score": 7,
+      "fact": "Slovák Tomáš Bobček dal hattrick ve Frosinone a Itálie je z kousku paf.",
+      "reason": "Slavné jméno (Exton/Bobček) a překvapivý výkon v cizině, dobré pro sportovní kolo.",
+      "title": "Chtěla ho Slavia, teď Slovák dokázal, co nikdo za 70 let. Itálie je z jeho kousku paf",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://sport.aktualne.cz/fotbal/chtela-ho-slavia-ted-slovak-dokazal-co-nikdo-za-70-let-italie-je-z-jeho-kousku-paf/r~aaa2979c72f925f4bf0287918308664f/"
+    },
+    {
+      "score": 7,
+      "fact": "Ewa Farna převýšila koncertní mety počtu hlasů v ankete Slavík.",
+      "reason": "Konkrétní úspěch známé hudební celebrity.",
+      "title": "Noid za Farnou zaostal o jednu Třeboň, Dymytry utekl bronz o Neubuz",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/kultura/hudba/cesky-slavik-chinaski-mirai-dymytry-body-poradi-noid-farna-kabat.A261128_155628_hudba_lysa"
+    },
+    {
+      "score": 7,
+      "fact": "Charlotte Gott si cenzuru Českého slavíka převzala jen ve videovzkaze.",
+      "reason": "Astridentská herečka z absentující povinnosti, specifický a vzpomínkový fakt.",
+      "title": "Charlotte Gott si Slavíka nepřevzala. Důvod absence prozradila ve videovzkazu",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/kultura/hudba/charlotte-gottova-gott-objev-roku-cesky-slavik-absolonova.A261128_143640_hudba_lysa"
+    },
+    {
+      "score": 7,
+      "fact": "Ministr Červený nedokázal v Senátu vysvětlit obsah zákona, který sám předkládá.",
+      "reason": "Konkrétní osobnost v nelichotivé situaci, typické trestné pro kvíz.",
+      "title": "„Tohle mi napsali.“ Ministr Červený nedokázal vysvětlit senátorům obsah zákona",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/domaci-tohle-mi-napsali-ministr-cerveny-nedokazal-vysvetlit-senatorum-obsah-zakona-40611030"
+    },
+    {
+      "score": 7,
+      "fact": "Charlotte Gott se stala objevem roku na slavnostním večeru Českého slavíku.",
+      "reason": "Výrazné jméno a konkrétní cena z populární šou.",
+      "title": "OBRAZEM: Radost, štěstí a slzy na Českém slavíkovi",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/kultura-hudba-obrazem-radost-stesti-a-slzy-na-ceskem-slavikovi-40611021"
+    },
+    {
+      "score": 7,
+      "fact": "Za dělostřelectvo... Wait, no. Ezra Frech won StarDance with one leg while his prosthesis fell off.",
+      "reason": "Surprising and heartwarming visual story, good for a 'weird/viral' question.",
+      "title": "Spadla mu protéza, přesto vyhrál. Americká StarDance má nového hrdinu",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/magazin-zivotni-styl-spadla-mu-proteza-presto-vyhral-americka-stardance-ma-noveho-hrdinu-321577"
+    },
+    {
+      "score": 7,
+      "fact": "Hrad otevře reprezentační prostory a čeká jedenáct tisíc návštěvníků.",
+      "reason": "Konkrétní číslo a exotická novinka pro veřejnost",
+      "title": "Od Trůnního po Španělský sál. Hrad otevřel reprezentační prostory, očekává 11 tisíc návštěvníků",
+      "source": "iROZHLAS",
+      "category": "cz",
+      "url": "https://www.irozhlas.cz/zpravy-domov/od-trunniho-po-spanelsky-sal-hrad-otevrel-reprezentacni-prostory-ocekava-11_2611281137_vaa"
+    },
+    {
+      "score": 7,
+      "fact": "Monacký princ Albert II. navštívil Prahu poprvé za dvacet dva let.",
+      "reason": "Jasný datumový milník (22 let) u vzácné návštěvy.",
+      "title": "Tereza Maxová: o návštěvě monackého knížete v Praze, rodině i 30 letech nadace",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/revue/modelky/tereza-maxova-nadace-detem-vyroci-knize-albert-rodina.A261127_193511_missamodelky_sub"
+    },
+    {
+      "score": 7,
+      "fact": "Petr Hlaváček je až padesátým, kdo byl zvolen šéfem hlavního města Prahy.",
+      "reason": "Úplně čistý datový milník (počet 50) do kvízu.",
+      "title": "Právníci, lékaři a jediná žena, narození v Bratislavě i Užhorodu. Kdo také stál v čele Prahy?",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/praha/zpravy/pravnici-lekari-a-jedina-zena-narozeni-v-bratislave-i-uzhorodu-kdo-take-stal-v-cele-prahy.A261119_151452_domaci_row"
+    },
+    {
+      "score": 7,
+      "fact": "Netanjahu slíbil Eisenkotovi střídání na postu izraelského premiéra v koalici.",
+      "reason": "Lidským řečí – střídání premiérů je v Izraeli neobvyklá a srozumitelná dynamika.",
+      "title": "Netanjahu nabídl Eisenkotovi vládu jednoty, v jejímž čele se mají vystřídat",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-netanjahu-nabidl-eizenkotovi-vladu-jednoty-v-jejimz-cele-se-maji-vystridat-321768"
+    },
+    {
+      "score": 7,
+      "fact": "Netanjahu nabízí Eisenkotovi sdílení premiérského křesla ve vládě národní jednoty.",
+      "reason": "Nečekaný politický obrat a konkrétní jména, láká na otázku o sousedovi.",
+      "title": "Netanjahuovi hrozí ztráta moci. Přišel s nečekanou nabídkou: O premiérské křeslo se podělí!",
+      "source": "Blesk",
+      "category": "world",
+      "url": "https://www.blesk.cz/clanek/zpravy-svet/853748/netanjahuovi-hrozi-ztrata-moci-prisel-s-necekanou-nabidkou-o-premierske-kreslo-se-podeli.html"
+    }
+  ]
+}
