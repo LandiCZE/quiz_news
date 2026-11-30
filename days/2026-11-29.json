@@ -1,0 +1,194 @@
+{
+  "date": "2026-11-29",
+  "generated": "2026-11-30T20:15:11+00:00",
+  "stats": {
+    "fetched": 1130,
+    "that_day": 378,
+    "deduped": 341,
+    "scored": 180,
+    "passed": 66,
+    "kept": 20
+  },
+  "facts": [
+    {
+      "score": 10,
+      "fact": "Dílo malíře Toyena se vydražilo za 116,4 milionu korun a nabylo světového cenového rekordu.",
+      "reason": "Krokové milník s precizním číslem a českým kontextem (světový rekord).",
+      "title": "Plátno Toyen se vydražilo za 116,4 milionu korun. Jde o světový autorský rekord",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/kultura/vytvarne-umeni/galerie-kodl-drazba-toyen-zofin.A261128_224602_vytvarne-umeni_lysa"
+    },
+    {
+      "score": 9,
+      "fact": "Obraz Toyen Finis terrae byl v Praze prodaný za rekordních 116 milionů korun.",
+      "reason": "Konkrétní rekordní cena u slavného českého umělce, ideální pro otázku na částku.",
+      "title": "Obraz malířky Toyen se prodal v novém světovém autorském rekordu",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/kultura-obraz-malirky-toyen-se-prodal-v-novem-svetovem-autorskem-rekordu-40611076"
+    },
+    {
+      "score": 9,
+      "fact": "Johannes Høsflot Klæbo vyrovnal absolutní rekord 114 vítězství ve Světovém poháru.",
+      "reason": "Konkrétní světový rekord v športu, který uspěje jako kvízová otázka.",
+      "title": "Fenomén Klaebo vyhrál závod na 20 km v Ruce a vyrovnal absolutní rekord",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/zimni-sporty-lyzovani-lyzar-klaebo-vyhral-zavod-na-20-km-v-ruce-a-vyrovnal-absolutni-rekord-5586454"
+    },
+    {
+      "score": 9,
+      "fact": "Tomáš Satoranský dnes oficiálně ukončil svou profesionální basketbalovou kariéru.",
+      "reason": "Velký milník českého sportu, konkrétní jméno a konec éry.",
+      "title": "Král českého basketbalu se loučí. Splnil si i olympijský sen",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/sport-kariera-jako-z-pohadky-kral-ceskeho-basketbalu-se-louci-321747"
+    },
+    {
+      "score": 9,
+      "fact": "Britská armáda poprvé po studené válce zhodnotila 100 000 záložníků.",
+      "reason": "Konečnické datum a konkrétní číslo, které je přiměřené jako jedno-slovní odpověď nebo kontext.",
+      "title": "Poprvé od konce studené války. Armáda volá zpět sto tisíc veteránů",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/poprve-od-konce-studene-valky-armada-vola-zpet-sto-tisic-veteranu/r~aaa2969fb932c0743b46046fb234bfd6/"
+    },
+    {
+      "score": 9,
+      "fact": "FIFA chce zrušit Cenu míru, kterou nedávno získal Donald Trump.",
+      "reason": "Trump + FIFA + kontroverzní cena = ideální kombinace pro kvíz.",
+      "title": "Trump po zisku fotbalové Ceny míru zářil. FIFA ji teď chce zrušit",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-trump-po-zisku-fotbalove-ceny-miru-zaril-fifa-ji-ted-chce-ale-zrusit-321791"
+    },
+    {
+      "score": 9,
+      "fact": "Ukrajina tajně provozuje námořní základnu v Libyi, z níž vypouští drony.",
+      "reason": "Zjevování se tajné operace a nečekané místo (Libye) pro akci.",
+      "title": "Tajná základna, kterou nikdo nepřizná. Ukrajina otevřela frontu ve Středomoří",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/tajna-zakladna-kterou-nikdo-neprizna-ukrajina-otevrela-frontu-ve-stredomori/r~aaa294f9aafd06b575057604471eca12/"
+    },
+    {
+      "score": 9,
+      "fact": "Írán využil Muskovu Starlink jako zbraň k útokům na americké síly.",
+      "reason": "Šokující spojení technologického celebrity a vojenského konfliktu",
+      "title": "Muskův Starlink jako zbraň proti USA. Teherán využil internetovou službu k útokům na americké síly",
+      "source": "iROZHLAS",
+      "category": "world",
+      "url": "https://www.irozhlas.cz/zpravy-svet/muskuv-starlink-jako-zbran-proti-usa-teheran-vyuzil-internetovou-sluzbu-k-utokum_2611290730_bod"
+    },
+    {
+      "score": 9,
+      "fact": "SpaceX popírá, že Írán použil Starlink k útokům na USA.",
+      "reason": "Zábavný fakt o nepříliš typickém využití satelitního internetu",
+      "title": "SpaceX popírá, že Írán použil Starlink k útokům proti americkým cílům",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/iran-na-zacatku-valky-utocil-na-americke-cile-pomoci-starlinku.A261129_070510_zahranicni_meli"
+    },
+    {
+      "score": 8,
+      "fact": "Oční lékař z Teheránu v Praze hraje ve večerech s kapelou Yo Yo Band.",
+      "reason": "Podivný personáž s dvojím živobytím (lékař+hudebník), který je hratelný na pubkvízu.",
+      "title": "Ráno operoval oči, večer hrával s Yo Yo Bandem. Lékař z Teheránu o životě v Praze",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/domaci/rano-operoval-oci-vecer-hraval-s-yo-yo-bandem-lekar-z-teheranu-o-zivote-v-praze.A261122_211745_domaci_kton"
+    },
+    {
+      "score": 8,
+      "fact": "Vincent Cassel ztvárnil roli Hrbáče Quasimoda v novém filmu o Paříži.",
+      "reason": "Slavná celebrity obsazení do historicky známé, ikonické role.",
+      "title": "TELEVIZIONÁŘ: Hrbáč, zvoník, Quasimodo. Teď si ho zahrál Vincent Cassel",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/kultura/film-televize/televizionar-hrbac-duch-mesta-parize-cassel.A261124_112727_filmvideo_spm"
+    },
+    {
+      "score": 8,
+      "fact": "Zemřel spoluzakladatel a frontman legendární skupiny The Beach Boys, Mike Love.",
+      "reason": "Úmrtí hudební legendy je silný fakt pro generaci 25–45 let.",
+      "title": "Odešla hudební legenda, která formovala rock. Zemřel zakladatel The Beach Boys Mike Love",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/celebrity-svetove-celebrity/853752/odesla-hudebni-legenda-ktera-formovala-rock-zemrel-zakladatel-the-beach-boys-mike-love.html"
+    },
+    {
+      "score": 8,
+      "fact": "Severní portál Klaravik draží pět prototypů vozu Emily GT, nástupce Saabu.",
+      "reason": "Specifický automobilový raritní doplněk, švédský kontext, zajímavá značka Emily.",
+      "title": "Nástupce Saabu, který neměl štěstí. Utajený projekt Emily GT je na prodej",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://zpravy.aktualne.cz/ekonomika/auto/historie-automobilu/nastupce-saabu-ktery-nemel-stesti-utajeny-projekt-emily-gt-miri-do-aukce/r~aaa294570f40562bc0250cd1b7a56db3/"
+    },
+    {
+      "score": 8,
+      "fact": "Nájemnici v Ostravě hrozí soud za krádež kvůli plotu, který si odvezla z horního domku.",
+      "reason": "Absurdní situace, konkrétní příběh s překvapujícím trestným činem (krádež vlastního).",
+      "title": "Absurdní dohra prodeje finských domků v Ostravě: Vyhozené nájemnici hrozí soud kvůli krádeži vlastního plotu",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/domaci-zpravy-moravskoslezsky-kraj-absurdni-dohra-prodeje-finskych-domku-v-ostrave-vyhozene-najemnici-hrozi-soud-kvuli-kradezi-vlastniho-plotu-40610679"
+    },
+    {
+      "score": 8,
+      "fact": "Grand Theft Auto VI si podle Novink.cz hrajete nyní i přes PlayStation Portal.",
+      "reason": "Miláček hra, konkrétní hardware, technologická novinka.",
+      "title": "GTA VI si zahrajete i bez velké konzole. Vyzkoušeli jsme ho na PlayStationu Portal",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/internet-a-pc-hry-a-herni-systemy-gta-vi-si-zahrajete-i-bez-velke-konzole-vyzkouseli-jsme-ho-na-playstationu-portal-40610364"
+    },
+    {
+      "score": 8,
+      "fact": "Maďarský vlak, který usmrtil studentku, měl v létě déjà-vu s problémy dveří.",
+      "reason": "Konkrétní tragická událost s detailní špinavou realitou, která dobře funguje jako otázka.",
+      "title": "U vlaku, který v Maďarsku usmrtil studentku, lidé už v létě upozorňovali na problémy s dveřmi",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-u-vlaku-ktery-v-madarsku-usmrtil-studentku-lide-uz-v-lete-upozornovali-na-problemy-s-dvermi-40611025"
+    },
+    {
+      "score": 8,
+      "fact": "Sánchez vyznala porážku a Feijó a Vox dosáhnou parlamentní většiny.",
+      "reason": "Konkrétní politický obrat s místy na otázky o jménech stran a politických lídrů.",
+      "title": "Lidovci vyhráli španělské volby, s krajní pravicí mají většinu. Sánchez uznal porážku",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/ve-spanelsku-skoncily-predcasne-volby-podle-pruzkumu-vyhrala-opozicni-lidova-strana/r~aaa296c7ba1f16e3e99c967a39e5a7e9/"
+    },
+    {
+      "score": 7,
+      "fact": "Prvním jihoamerickým mužem oceněným za nejlepšího atleta roku je Alison dos Santos.",
+      "reason": "Mílečkový objev s geografickým prvkem, vhodný na znalostní otázku",
+      "title": "Světovými atlety roku 2026 jsou rekordmani z překážek Dos Santos a Russellová",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/atletika-rekordman-alison-dos-santos-je-atletem-roku-5587991"
+    },
+    {
+      "score": 7,
+      "fact": "Bývalý soupeř Bayernu a Plzně v Lize mistrů klesl až do druhé ligy.",
+      "reason": "Kontrast mezi Ligu mistrů a druhou ligou je pásmatérsky chytitelný.",
+      "title": "Z Ligy mistrů do druhé ligy! Bývalý postrach Bayernu a Plzně zažil historický pád",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/fotbal-z-ligy-mistru-do-druhe-ligy-byvaly-postrach-bayernu-a-plzne-zazil-historicky-pad-5586455"
+    },
+    {
+      "score": 7,
+      "fact": "Andrea Kimi Antonelli vyhrál první závod formule 1 v kariéře v Kataru.",
+      "reason": "První vítězství nového pilota Mercedesu je sportovní událost.",
+      "title": "Pod světly triumfoval Antonelli, pilotu druhého Mercedesu nabízel vítězství",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://sport.aktualne.cz/ostatni-sporty/motorismus/pod-svetly-vyhral-antonelli-druhy-mercedesu-zbrzdil-polystyren/r~aaa29be7beb2d8483c7f4c09e7554445/"
+    }
+  ]
+}
