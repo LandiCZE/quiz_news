@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-01",
+  "generated": "2026-12-02T04:15:26+00:00",
+  "stats": {
+    "fetched": 1238,
+    "that_day": 672,
+    "deduped": 588,
+    "scored": 180,
+    "passed": 55,
+    "kept": 20
+  },
+  "facts": [
+    {
+      "score": 9,
+      "fact": "Michael Caine chtěl letět za osudovou ženou do Brazílie, ale zjistil, že bydlí za rohem.",
+      "reason": "Vtipný a nečekaný detail z života slavného herce, ideální na kvíz.",
+      "title": "Chystal se za ní do Brazílie, bydlela za rohem. Příběhy, které o Cainovi neznáte",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://magazin.aktualne.cz/chystal-se-za-ni-do-brazilie-bydlela-za-rohem-pribehy-ktere-o-cainovi-neznate/r~aaa298f0dba3172ac2031ed68aff5516/"
+    },
+    {
+      "score": 9,
+      "fact": "Ve věku 93 let zemřel legendární britský herec Michael Caine.",
+      "reason": "Smrt světové filmové ikony je velká zpráva, která zaujme širokou veřejnost.",
+      "title": "Zhasla jedna z největších hvězd Hollywoodu. Zemřel Michael Caine",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/kultura/film-televize/zemrel-sir-michael-caine-britske-filmove-legende-bylo-93-let.A261201_180844_filmvideo_remy"
+    },
+    {
+      "score": 9,
+      "fact": "Ringo Čech se omluvil novinářce, které nabídl obraz za orální sex.",
+      "reason": "Slavná osoba + šokující absurdní detail, který se snadno odhadne.",
+      "title": "„Fór, který používám 50 let.“ Ringo Čech se omluvil novinářce za obtěžování",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-for-ktery-pouzivam-50-let-ringo-cech-se-omluvil-novinarce-za-obtezovani-321941"
+    },
+    {
+      "score": 9,
+      "fact": "Rusko chce vyměnit brazilskou fotbalistku z vězení za svého špiona.",
+      "reason": "Šokující příběh, specifický sport (plážový fotbal) a válečná hříčka.",
+      "title": "Jsme otrokyně a je mi zima, píše Brazilka z vězení v Rusku. To ji chce vyměnit za špiona",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://sport.aktualne.cz/fotbal/jsme-otrokyne-brazilska-hracka-popsala-vezeni-v-rusku-to-ji-chce-vymenit-za-spiona/r~aaa295262046b9209b3bcd793e3fe46b/"
+    },
+    {
+      "score": 9,
+      "fact": "Miliardář Dell daroval dětem obnos, který v přepočtu odpovídá téměř 140 miliardám korun.",
+      "reason": "Konkrétní osobnost a šokující obrovská částka peněz.",
+      "title": "Miliardář Dell daroval dětem skoro 140 miliard korun. Rodiče si většinu nevyzvedli, vadí i Trumpovo jméno",
+      "source": "iROZHLAS",
+      "category": "world",
+      "url": "https://www.irozhlas.cz/zpravy-svet/miliardar-dell-daroval-detem-skoro-140-miliard-korun-rodice-si-vetsinu_2612012205_jar"
+    },
+    {
+      "score": 9,
+      "fact": "Íránská armáda údajně lors vůči USA využívala Muskův satelitní internet Starlink pro koordinaci útoků.",
+      "reason": "Šokující spojení technologického giganta s válečnými operacemi nepřátelské země.",
+      "title": "Tajná zpráva, která děsí USA. Supersíť zřejmě využili ve válce největší nepřátelé",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/pomohl-muskuv-starlink-iranu-duverna-zprava-pry-varuje-pentagon-o-ni-nic-nevi/r~aaa29384c7472cd09977922ed062c3c0/"
+    },
+    {
+      "score": 9,
+      "fact": "Netflix dostal pokutu za vtip o penisu na Michelangelově soše Davida v jednom ze svých filmů.",
+      "reason": "Vtipná, netradiční kulturní událost s jasnou a zábavnou odpovědí.",
+      "title": "Netflix musí zaplatit pokutu za vtip o penisu Michelangelovy sochy Davida",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-netflix-musi-zaplatit-pokutu-za-vtip-o-penisu-michelangelovy-sochy-davida-321901"
+    },
+    {
+      "score": 9,
+      "fact": "Hegseth chtěl živě vysílat vojenskou popravu Hasana, která byla nakonec odložena.",
+      "reason": "Lidsky nečekaný a morálně pochybný postoj ministerského předsedy.",
+      "title": "Hegseth chtěl popravu psychiatra vysílat živě, teď ji odložili. Hasan chystá námitku proti svému trestu",
+      "source": "iROZHLAS",
+      "category": "world",
+      "url": "https://www.irozhlas.cz/zpravy-svet/hegseth-chtel-popravu-psychiatra-vysilat-zive-ted-ji-odlozili-hasan-chysta_2612010744_ako"
+    },
+    {
+      "score": 8,
+      "fact": "Zemřel legendární český televizní režisér Alexej Nosek, bylo mu devadesát tři let.",
+      "reason": "Úmrtí ikonické osobnosti s přesným věkem, vhodný na památnou otázku.",
+      "title": "Zemřel režisér Alexej Nosek",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/kultura-tv-streaming-zemrel-reziser-alexej-nosek-40611564"
+    },
+    {
+      "score": 8,
+      "fact": "Michael Caine ve věku 93 let zemřel a vzpomínal, že byl kdysi nikdo.",
+      "reason": "Smrt velkého herce je důležitá, citát dodává lidskou dimenzi.",
+      "title": "Foto: Nejznámější role Michaela Cainea. Byl jsem nikdo, vzpomínal oscarový herec",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/kultura-michael-caine-nejznamejsi-role-321986"
+    },
+    {
+      "score": 8,
+      "fact": "Oscarový herec Michael Caine zemřel ve věku 93 let.",
+      "reason": "Velká filmová ztráta, jméno je známé a odpověď je jasná.",
+      "title": "Odešla filmová hvězda. Herec Michael Caine zemřel, bylo mu 93 let",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/kultura-zemrel-herec-michael-cane-bylo-mu-93-let-321984"
+    },
+    {
+      "score": 8,
+      "fact": "Francie nařídila Meta, Telegramu a X blokovat účty císařských ruských médií.",
+      "reason": "Průlometové rozhodnutí velmocenské země ovlivní globální distribuci zpráv.",
+      "title": "Francie nařídila sítím Meta, Telegram a X blokovat účty ruských médií pod sankcemi EU",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://zpravy.aktualne.cz/ekonomika/francie-naridila-sitim-meta-telegram-a-x-blokovat-ucty-ruskych-medii-pod-sankcemi-eu/r~aaa299211ae13396f1a71c3a04abcca5/"
+    },
+    {
+      "score": 8,
+      "fact": "Německý ekonom Schularick navrhl, aby Německo prodalo Volkswagen Číňanům.",
+      "reason": "Šokující a kontroverzní ekonomické tvrzení konkrétní osoby",
+      "title": "Prodejme Volkswagen Číňanům, dokud za něj něco dostaneme, šokoval německý ekonom",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/ekonomika-prodejme-volkswagen-cinanum-dokud-za-nej-neco-dostaneme-sokoval-nemecky-ekonom-40611495"
+    },
+    {
+      "score": 8,
+      "fact": "Zákazníci Kauflandu v Benešově se během evakuace nechtěli vzdát svých plných nákupních košíků.",
+      "reason": "Vtipný lidský detail, vhodný na otázku o lidské povaze/příběh.",
+      "title": "Evakuace Kauflandu v Benešově: Plných košíků se lidé nechtěli vzdát",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/zpravy-krimi/853956/evakuace-kauflandu-v-benesove-plnych-kosiku-se-lide-nechteli-vzdat.html"
+    },
+    {
+      "score": 8,
+      "fact": "Herec Elijah Wood přijede v dubnu na pražský Comic Con promovat roli Froda Pytlíka.",
+      "reason": "Mezinárodní celebrita, očekávaná událost, fanoušci Pána prstenů.",
+      "title": "Frodo Pytlík v Praze. Herec Elijah Wood se v dubnu zúčastní comic-conu",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/kultura-tv-streaming-frodo-pytlik-v-praze-herec-elijah-wood-se-v-dubnu-zucastni-comic-conu-40611457"
+    },
+    {
+      "score": 8,
+      "fact": "Po osmi letech byly oficiálně identifikovány ostatky Čecha uneseného IS v Libyi.",
+      "reason": "Dramatický příběh s časovým úhlem (8 let) a tragickým závěrem.",
+      "title": "Čecha Pavla v Libyi unesl Islámský stát: Smutná pravda po letech",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/zpravy-krimi/853895/cecha-pavla-v-libyi-unesl-islamsky-stat-smutna-pravda-po-letech.html"
+    },
+    {
+      "score": 8,
+      "fact": "Pražská zoo poprvé ukázala veřejnosti nově narozené mládě hrocha obojživelného.",
+      "reason": "Rozt-touchující zvířecí zpráva ('viral animal story') z popularní pražské zoo.",
+      "title": "Hrošátko se poprvé představuje veřejnosti. Pražská zoo se chlubí novým přírůstkem",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://zpravy.aktualne.cz/domaci/hrosatko-se-poprve-predstavuje-verejnosti-prazska-zoo-se-chlubi-novym-prirustkem/r~aaa29b5395745b85c70ba827cc913a00/"
+    },
+    {
+      "score": 8,
+      "fact": "Rusko prodává v Číně nafukovací makety tanků a stíhaček za stovky dolarů.",
+      "reason": "Weird and specific story about inflatable military decoys.",
+      "title": "Putin nakupuje v Číně nafukovací stíhačky a tanky! Dodává je i výrobce skákacích hradů",
+      "source": "Blesk",
+      "category": "world",
+      "url": "https://www.blesk.cz/clanek/zpravy-svet-valka-na-ukrajine/853421/putin-nakupuje-v-cine-nafukovaci-stihacky-a-tanky-dodava-je-i-vyrobce-skakacich-hradu.html"
+    },
+    {
+      "score": 8,
+      "fact": "Kim Čong-un dorazil na první návštěvu tohoto typu u Číny od roku 1982 speciálním obrněným vlakem.",
+      "reason": "Historická událost (41 let) a specifický, vizuálně zajímavý detail transportu.",
+      "title": "Kim Čong-un v Číně: Za Si Ťin-pchingem dorazil speciálním obrněným vlakem",
+      "source": "Blesk",
+      "category": "world",
+      "url": "https://www.blesk.cz/clanek/zpravy-svet/853888/kim-cong-un-v-cine-za-si-tin-pchingem-dorazil-specialnim-obrnenym-vlakem.html"
+    },
+    {
+      "score": 8,
+      "fact": "Ruský novinář šokoval srovnáním: padlo tolik vojáků, jako zemřela polovina Prahy.",
+      "reason": "Vizuální a srozumitelná metafora, která osloví českou publikum.",
+      "title": "Jako kdyby zemřela polovina Prahy. Před Rusy stojí krutý výběr, říká ruský novinář",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/bida-vodka-a-nacismus-novinar-odhalil-duvody-proc-jdou-rusove-strilet-ukrajince/r~aaa297ba619e067bdacd040515678fcd/"
+    }
+  ]
+}
