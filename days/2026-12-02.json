@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-02",
+  "generated": "2026-12-03T08:58:42+00:00",
+  "stats": {
+    "fetched": 1277,
+    "that_day": 610,
+    "deduped": 541,
+    "scored": 180,
+    "passed": 62,
+    "kept": 20
+  },
+  "facts": [
+    {
+      "score": 9,
+      "fact": "Restaurátoři zjistili, že Michelangelo poslední soud pravděpodobně maloval pomocí hrábí.",
+      "reason": "Překvapivý vědecký objev spojený s ikonickým dílem a neobvyklým nástrojem.",
+      "title": "Michelangelo zřejmě Poslední soud maloval „hráběmi“",
+      "source": "ČT24",
+      "category": "cz",
+      "url": "https://ct24.ceskatelevize.cz/clanek/kultura/michelangelo-zrejme-posledni-soud-maloval-hrabemi-380150"
+    },
+    {
+      "score": 9,
+      "fact": "Ragbysta prozvaný Marťanem Antoine Dupont randí s aktuální drženou titulu Miss Universe.",
+      "reason": "Kombinace sportovní celebrity, záhadného přezdívky a globální krásy – ideální na víde.",
+      "title": "Říkají mu Marťan. Král ragby randí s Miss Universe a má poslední cíl",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/sport-rikaji-mu-martan-kral-ragby-randi-s-miss-universe-a-ma-posledni-cil-322004"
+    },
+    {
+      "score": 9,
+      "fact": "Zemřel Warren Buffett, ikona Wall Street a jeden z nejbohatších lidí.",
+      "reason": "Smrt globální finanční传奇, obrovský dopad na světovou ekonomiku.",
+      "title": "Zemřela ikona Wall Street Warren Buffett. První akcie si koupil v 11 letech",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-zemrela-ikona-wall-streetu-warrenu-buffetovi-bylo-96-let-321998"
+    },
+    {
+      "score": 9,
+      "fact": "Skončila 125letá tradice nepřetržitého presídové funkce Nobelova výboru.",
+      "reason": "Konec dlouhé tradice je výborná 'quizová' ukázka historie a současnosti.",
+      "title": "Konec šéfa Nobelova výboru. Vzpoura ve vládní straně ukončila 125letou tradici",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/konec-sefa-nobelova-vyboru-vzpoura-ve-vladni-strane-ukoncila-125letou-tradici.A261202_205616_zahranicni_remy"
+    },
+    {
+      "score": 9,
+      "fact": "Trump dostal od Alijeva koberec s jeho vlastní podobiznou",
+      "reason": "Vtipný detail, konkrétní osobnosti a absurdní dar",
+      "title": "„Nádherné mistrovské dílo.“ Trump od Alijeva dostal koberec se svým obličejem",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/usa-trump-koberec-alijev-azerbajdzan.A261202_124751_zahranicni_kha"
+    },
+    {
+      "score": 9,
+      "fact": "Warren Buffett, přezdívaný Věštec z Omahy, zemřel ve věku 96 let.",
+      "reason": "Smrt světové legendy s unikátním přezdívkou",
+      "title": "Byznysmeni i politici truchlí nad odchodem Warrena Buffetta",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/ekonomika/zahranicni/byznysmeni-i-politici-truchli-nad-odchodem-warrena-buffetta.A261202_060638_eko-zahranicni_ven"
+    },
+    {
+      "score": 9,
+      "fact": "Warren Buffett zemřel ve věku 96 let, nebohatší a nevlivnější muž světa.",
+      "reason": "Smrt ikonické postavy, známý věk",
+      "title": "Zemřel jeden z nejbohatších a nejvlivnějších lidí světa. Miliardáři Warrenu Buffettovi bylo 96 let",
+      "source": "iROZHLAS",
+      "category": "world",
+      "url": "https://www.irozhlas.cz/zpravy-svet/zemrel-jeden-z-nejbohatsich-a-nejvlivnejsich-lidi-sveta-miliardari-warrenu_2612020144_med"
+    },
+    {
+      "score": 9,
+      "fact": "Warren Buffett opustil aktivní管理层 a zemřel ve věku 96 let.",
+      "reason": "Smrt investičního mistra, specifický detail odchodu",
+      "title": "Zemřel miliardář Warren Buffett",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-zemrel-investor-warren-buffett-40611574"
+    },
+    {
+      "score": 8,
+      "fact": "Influencer Adam Šejna opustil ministerstvo kvůli sporu s Motoristy o Filipa Turka.",
+      "reason": "Nepředvídatelný kariérní krok známé osoby v politickém kontextu.",
+      "title": "Influencera Šejnu naštvali Motoristé a na ministerstvu končí. Povede Mladé PRO",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-influencer-sejna-na-ministerstvu-skoncil-322024"
+    },
+    {
+      "score": 8,
+      "fact": "Fanoušci Neapole a Fiorentiny dostali zákaz výjezdů na venkovní zápasy po rvačce na dálnici.",
+      "reason": "Neobvyklý trest pro fanoušky dvou velkých klubů za konkrétní incident.",
+      "title": "Fanoušci fotbalistů Neapole a Fiorentiny mají po rvačce na dálnici zákaz výjezdů",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/fotbal-serie-a-fanousci-fotbalistu-neapole-a-fiorentiny-maji-po-rvacce-na-dalnici-zakaz-vyjezdu-5588472"
+    },
+    {
+      "score": 8,
+      "fact": "Účastnice Naked Attraction si na zadky nejradostnějším nápadníkům razítkem otiskla své iniciály.",
+      "reason": "Vulgární, konkrétní a vizuální detail z populární reality show, ideální pro kontroverzní otázku.",
+      "title": "Náruživá Kristina v Naked Attraction: Šokovala i Timkovou! Nápadníky si označkovala",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/celebrity-serialy-filmy-kino-a-tv/854031/naruziva-kristina-v-naked-attraction-sokovala-i-timkovou-napadniky-si-oznackovala.html"
+    },
+    {
+      "score": 8,
+      "fact": "Z věží v České Lípě se po zkoušce sirén přenášela vulgární počin.",
+      "reason": "Absurdní, lokálně známa scéna s explicitním předmětem, skvělá báseň na rozesmání.",
+      "title": "Vulgární pornofolk. Občany České Lípy po poledni šokovalo vysílání místního rozhlasu",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/koktejl-z-amplionu-mistniho-rozhlasu-v-ceske-lipe-se-po-poledni-linul-vulgarni-pornofolk-40611727"
+    },
+    {
+      "score": 8,
+      "fact": "V EU se poprvé v historii prodalo za rok víc auta s elektrickým pohonem než čistě s benzínovým.",
+      "reason": "Mílešok s konkrétním číslem (poprvé) a překvapivým výchozím stavem.",
+      "title": "Tichá revoluce. Řidiči v EU poprvé koupili víc elektrických než benzínových aut",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/auto-ticha-revoluce-ridici-v-eu-poprve-koupili-vic-elektrickych-nez-benzinovych-aut-40611635"
+    },
+    {
+      "score": 8,
+      "fact": "Hvězda Star Treku Jonathan Frakes tajně bojoval s rakovinou, kterou prozradila jen růžová moč.",
+      "reason": "Slavná postava z popkultury, nečekané zdravotní odhalení a specifický příznak.",
+      "title": "Hvězda Star Treku Jonathan Frakes tajně bojoval s rakovinou. Nemoc odhalila růžová moč",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/celebrity-svetove-celebrity/854011/hvezda-star-treku-jonathan-frakes-tajne-bojoval-s-rakovinou-nemoc-odhalila-ruzova-moc.html"
+    },
+    {
+      "score": 8,
+      "fact": "Soud v Praze 1 oficiálně rehabilitoval Václava Havela a pět dalších disidentů z 80. let.",
+      "reason": "Historický mezník s jasným jménem (Havel).",
+      "title": "Václav Havel i Petruška Šustrová. Soud rehabilitoval disidenty vězněné v 80. letech",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/domaci/soud-rehabilitoval-havla-a-dalsi-disidenty-kratce-veznene-v-80-letech.A261202_104646_domaci_aoc"
+    },
+    {
+      "score": 8,
+      "fact": "Zemřel oscarový herec Michael Caine, bylo mu 93 let.",
+      "reason": "Smrt světové herecké legendy, dlouho žilo, ale stále vzpomínky.",
+      "title": "Zemřel oscarový herec Michael Caine, bylo mu 93 let",
+      "source": "ČT24",
+      "category": "cz",
+      "url": "https://ct24.ceskatelevize.cz/clanek/kultura/zemrel-oscarovy-herec-michael-caine-bylo-mu-93-let-380127"
+    },
+    {
+      "score": 8,
+      "fact": "Ve filmu Star Wars: Starfighter hraje hlavním hrdinou hvězda Jamese Bonda Gosling.",
+      "reason": "Populární nadace postavil velké jméno, ideální cíl pro otázku na hereckou hvězdu.",
+      "title": "Nové Star Wars představují trailer. V hlavní roli Ryan Gosling",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/kultura-filmy-serialy-nove-star-wars-predstavuji-trailer-v-hlavni-roli-ryan-gosling-40611332"
+    },
+    {
+      "score": 8,
+      "fact": "Zemřel Warren Buffett, slavný investor zvaný věštec z Omahy.",
+      "reason": "Úmrtí одной z nejznámějších obchodních osobností historie.",
+      "title": "Buffettovi prý utekla doba, pak na všechny vyzrál. Ve vysokém věku zemřel „věštec z Omahy“",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://zpravy.aktualne.cz/ekonomika/zazrak-z-omahy-odesel-v-96-letech-zemrel-americky-miliardar-warren-buffett/r~aaa29a6c9efd1ecf0637272c78bb843d/"
+    },
+    {
+      "score": 8,
+      "fact": "Letiště v Kalifornii přijde kvůli rasismu o jméno herce Johna Waynea.",
+      "reason": "Nepravděpodobný důvod přejmenování známé kulturní osobnosti.",
+      "title": "Kalifornie už nebude mít Letiště Johna Waynea. Kvůli starým rasistickým komentářům",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-amerika-kalifornie-uz-nebude-mit-letiste-johna-waynea-kvuli-starym-rasistickym-komentarum-40611764"
+    },
+    {
+      "score": 8,
+      "fact": "Ukrajinský systém Lima míří ruské rakety přímo do Dněpru",
+      "reason": "Konkrétní název technologie s neobvyklým a sarkastickým efektem",
+      "title": "Ukrajinci přelstili Putinovy rakety! Systém Lima je poslal do Dněpru",
+      "source": "Blesk",
+      "category": "world",
+      "url": "https://www.blesk.cz/clanek/zpravy-svet-valka-na-ukrajine/850342/ukrajinci-prelstili-putinovy-rakety-system-lima-je-poslal-do-dnepru.html"
+    }
+  ]
+}
