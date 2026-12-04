@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-03",
+  "generated": "2026-12-04T15:58:27+00:00",
+  "stats": {
+    "fetched": 1348,
+    "that_day": 603,
+    "deduped": 549,
+    "scored": 180,
+    "passed": 56,
+    "kept": 20
+  },
+  "facts": [
+    {
+      "score": 9,
+      "fact": "Kladrubské koně slavnostně otevřely nový most přes Labe.",
+      "reason": "Vyrážející odkaz, konkrétní detail, vizuálně silný vtip.",
+      "title": "‚Vstupní brána do památky světového dědictví.‘ Nový most přes Labe otevřeli koně z nedalekých Kladrub",
+      "source": "iROZHLAS",
+      "category": "cz",
+      "url": "https://www.irozhlas.cz/zivotni-styl/auto/vstupni-brana-do-pamatky-svetoveho-dedictvi-novy-most-pres-labe-otevreli-kone-z_2612031800_dci"
+    },
+    {
+      "score": 9,
+      "fact": "Polévková miska Ludvíka XV. prodali za rekordních 350 miliónů.",
+      "reason": "Rekord, konkrétní předmět, nečekaná hodnota.",
+      "title": "Rekordní stříbro v aukci. Polévková mísa Ludvíka XV. stojí 350 milionů",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-byznys-rekordni-stribro-v-aukci-polevkova-misa-ludvika-xv-stoji-350-milionu-322114"
+    },
+    {
+      "score": 9,
+      "fact": "První světové vánoční trhy Harryho Pottera v Mnichově skončily kaosem s policí.",
+      "reason": "Viralní příběh o zklamání z popkultovní události s konkrétním místem",
+      "title": "Vánoční trhy Harryho Pottera skončily fiaskem. Místo kouzel úřadovala policie",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/cestovani-vanocni-trhy-harryho-pottera-skoncily-fiaskem-misto-kouzel-uradovala-policie-40611788"
+    },
+    {
+      "score": 9,
+      "fact": "Devatenáctлетний Adam Šejna se stal předsedou strany PRO Jindřicha Rajchla.",
+      "reason": "Šokující věk a politická pozice, ideální na rychlou otázku",
+      "title": "Šejna po rozchodu s Motoristy zakotvil u Rajchla",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/domaci-sejna-po-rozchodu-s-motoristy-zakotvil-u-rajchla-40611791"
+    },
+    {
+      "score": 9,
+      "fact": "Ve Švýcarských Alpách objevili mumií muže, který mohl zemřít před 100 lety.",
+      "reason": "Záhada, příroda a šokující časový rozmezí tvoří ideální pomluvu a téma k hádání.",
+      "title": "Muž, jehož tělo našli v Alpách, zemřel před sto lety. Policie žádá o pomoc",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-muz-jehoz-telo-nasli-v-alpach-zemrel-pred-sto-lety-policie-zada-o-pomoc-322096"
+    },
+    {
+      "score": 9,
+      "fact": "Norsko poprvé v historii odvolalo předsedu Nobelova výboru Jørgena Watneho Frydnese.",
+      "reason": "Rekordní událost spojená s jedním z nejdůležitějších ocenění světa a konkrétním jménem.",
+      "title": "Norsko poprvé v dějinách odvolalo předsedu Nobelova výboru",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-norsko-poprve-v-dejinach-odvolalo-predsedu-nobelova-vyboru-40611789"
+    },
+    {
+      "score": 8,
+      "fact": "Malba „Poprsí ženy“ od Procházky se prodala za 20,15 milionu korun.",
+      "reason": "Konkrétní a překvapivá cena díla žijícího českého malíře.",
+      "title": "‚Při správném nasvícení se blíží reliéfu.‘ Obraz Procházky Poprsí ženy se prodal za 20,15 milionu",
+      "source": "iROZHLAS",
+      "category": "cz",
+      "url": "https://www.irozhlas.cz/kultura/vytvarne-umeni/pri-spravnem-nasviceni-se-blizi-reliefu-obraz-prochazky-poprsi-zeny-se-prodal-za_2612032149_vsn"
+    },
+    {
+      "score": 8,
+      "fact": "Karolinna na finále Zrádců přišla v šatech z vlasů a s umělou pleškou.",
+      "reason": "Vizuálně šokující a specifický detail, který diváci okamžitě pochopí.",
+      "title": "Karolinna opět šokovala: Na finále Zrádců dorazila s holou hlavou a v šatech z vlasů!",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/celebrity-serialy-filmy-kino-a-tv/854132/karolinna-opet-sokovala-na-finale-zradcu-dorazila-s-holou-hlavou-a-v-satech-z-vlasu.html"
+    },
+    {
+      "score": 8,
+      "fact": "Mariánská Týnice postavila osmimetrovou zvonohru s 16 zvony.",
+      "reason": "Specifické místo, neobvyklý objekt a přesné číslo.",
+      "title": "Pět metrů vysoká, více než tunová. Mariánská Týnice staví zvonohru s 16 zvony, rozezní se o Velikonocích",
+      "source": "iROZHLAS",
+      "category": "cz",
+      "url": "https://www.irozhlas.cz/zpravy-domov/pet-metru-vysoka-vice-nez-tunova-marianska-tynice-stavi-zvonohru-s-16-zvony_2612031915_dns"
+    },
+    {
+      "score": 8,
+      "fact": "Prezident Petr Pavel navštívil natáčení série Dana Browna pro Netflix na Barrandově.",
+      "reason": "Přítomnost prezidenta na natáčení světové série je silný vizuál a fakt.",
+      "title": "Pavel s Evou v zákulisí Netflixu: Na Barrandově nahlédli do natáčení světového bestselleru",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/zpravy-politika/854128/pavel-s-evou-v-zakulisi-netflixu-na-barrandove-nahledli-do-nataceni-svetoveho-bestselleru.html"
+    },
+    {
+      "score": 8,
+      "fact": "Šaty dcery Claudie Schifferové na Ples debutantek šili 220 hodin.",
+      "reason": "Spektakulární konkrétní číslo spojené s proslulou modelkou a její dcerou.",
+      "title": "Dcera Claudie Schifferové zazářila na Plese debutantek. Šaty jí šili 220 hodin",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/revue/spolecnost/claudia-schiffer-dcera-clementine-ples-debutantek-pariz-chloe.A261203_090848_lidicky_vanky"
+    },
+    {
+      "score": 8,
+      "fact": "Hradiště Češovské valy má na přelomu 8. a 9. století.",
+      "reason": "Silný a vzácný historický a zápočet.",
+      "title": "Nejmohutnější hradiště v Česku archeologové spojují s dobou Karla Velikého",
+      "source": "ČT24",
+      "category": "cz",
+      "url": "https://ct24.ceskatelevize.cz/clanek/veda/nejmohutnejsi-hradiste-v-cesku-archeologove-spojuji-s-dobou-karla-velikeho-380167"
+    },
+    {
+      "score": 8,
+      "fact": "Botafogo dvě roky po triumfu v Poháru osvoboditelů sestoupilo z brazilské ligy.",
+      "reason": "Kontejnérská sportovní zpráva s přesným časovým rozdílem dvou let",
+      "title": "Dva roky po triumfu v Poháru osvoboditelů sestoupilo Botafogo z brazilské ligy",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/fotbal-dva-roky-po-triumfu-v-poharu-osvoboditelu-sestoupilo-botafogo-z-brazilske-ligy-5588674"
+    },
+    {
+      "score": 8,
+      "fact": "Influencer Adam Šejna opustil Motoristy a přestoupil ke straně Rajchla.",
+      "reason": "Kontejnérní politický skandál se specifickým jménem a scénou",
+      "title": "Kontroverzní influencer se vykašlal na Motoristy. Radši se upsal Rajchlovi",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://zpravy.aktualne.cz/domaci/kontroverzni-influencer-se-vykaslal-na-motoristy-radsi-se-upsal-rajchlovi/r~aaa29448cb5ca0ed933495e99ec4052b/"
+    },
+    {
+      "score": 8,
+      "fact": "Val Kilmer hraje hlavní roli ve filmu As Deep as the Grave pomocí umělé inteligence.",
+      "reason": "Slavný herec + AI = virální téma, posiluje efekt dříve zmíněného návratu hlasu.",
+      "title": "Video: Tohle není Val Kilmer. Bude to přelom, tvrdí tvůrci filmu s AI hercem",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-video-tohle-neni-val-kilmer-bude-to-prelom-tvrdi-tvurci-filmu-s-ai-hercem-322139"
+    },
+    {
+      "score": 8,
+      "fact": "Šéf Nvidia Jensen Huang přiznal v Senátu, že jeho čipy jsou pašovány mimo USA.",
+      "reason": "Slavný a kontroverzní CEO přiznává nelegální aktivitu ve své vlastní firmě, silná citace.",
+      "title": "Jste lhář, vyslechl si šéf Nvidie v Senátu. Připustil pašování čipů",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/ekonomika/zahranicni/nvidie-huang-senatorka-usa-cip-cina-spion-lez-pasovani.A261203_173746_eko-zahranicni_votr"
+    },
+    {
+      "score": 8,
+      "fact": "Hormuzský průliv se zbarvil dočervena kvůli přírodnímu jevu.",
+      "reason": "Virový vizuál, láká na políčko.",
+      "title": "Pobřeží u Hormuzu se zbarvilo doruda. Lidé se natáčeli u vody krvavé barvy",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/pobrezi-u-hormuzu-se-zbarvilo-doruda-lide-se-nataceli-u-vody-krvave-barvy.A261202_110935_zahranicni_pzak"
+    },
+    {
+      "score": 8,
+      "fact": "Maďarsko zaplatilo 3,5 milionu korun za vyškrtnutí Rogána z sankcí.",
+      "reason": "Konkrétní peněžní částka a jméno úřadníka vytvářejí konkrétní a kontroverzní příběh.",
+      "title": "Američtí právníci dostali Orbánova šéfa úřadu vlády ze sankčního seznamu USA. Maďarsko to stálo 3,5 milionu",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-americti-pravnici-dostali-orbanova-sefa-uradu-vlady-ze-sankcniho-seznamu-usa-madarsko-to-stalo-35-milionu-40611747"
+    },
+    {
+      "score": 8,
+      "fact": "Trump posmrtně omilostnil slavného amerického boxera Joea Louise.",
+      "reason": "Nečekaný akt současného prezidentu vůči legendě z minulosti (spojení osobností).",
+      "title": "Trump omilostnil boxera Louise, který zemřel v roce 1981",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-amerika-trump-omilostnil-boxera-louise-ktery-zemrel-v-roce-1981-40611780"
+    },
+    {
+      "score": 7,
+      "fact": "Elon Musk zvažuje fúzi Tesly a SpaceX ještě před Vánocemi.",
+      "reason": "Velká korporátní zpráva s konkrétními jmény a krátkým termínem.",
+      "title": "Fúze Tesly a SpaceX by se mohla uskutečnit ještě před Vánocemi",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-fuze-tesly-a-spacex-by-se-mohla-uskutecnit-jeste-pred-vanocemi-322164"
+    }
+  ]
+}
