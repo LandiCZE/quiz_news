@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-04",
+  "generated": "2026-12-05T16:23:31+00:00",
+  "stats": {
+    "fetched": 1154,
+    "that_day": 561,
+    "deduped": 508,
+    "scored": 180,
+    "passed": 63,
+    "kept": 20
+  },
+  "facts": [
+    {
+      "score": 9,
+      "fact": "Zpěvák Ben Cristovao dovezl na turnaji v jiu-jitsu tři zlaté medaily z Japonska.",
+      "reason": "Překvapivé spojení populárního zpěváka s úspěchy v bojičním sportu.",
+      "title": "Mistrovská jízda Bena Cristovaa: ze zápasů jiu-jitsu v Nagoji získal třikrát zlato",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/revue/spolecnost/ben-cristovao-zpevak-hudebnik-sportovec-japonsko-jiu-jitsu-brazilsky-bojovy-sport-asie.A261204_194131_lidicky_mikp"
+    },
+    {
+      "score": 9,
+      "fact": "Olympijská šampionka Fikotová si vzala za manžela amerického kladiváře.",
+      "reason": "Dramatický, nečekaný a lidsky poutavý příběh se sportovním kontextem.",
+      "title": "Krutá lež komunistů ji připravila o přátele. Svatba s Američanem přišla Fikotovou draho",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://sport.aktualne.cz/ostatni-sporty/atletika/kruta-lez-komunistu-ji-pripravila-o-pratele-svatba-s-americanem-prisla-fikotovou-draho/r~aaa29b5b3e3232ac10763808492dbae7/"
+    },
+    {
+      "score": 9,
+      "fact": "Brankář Minnesoty zpečetil výhru gólem, který proletěl přes celé hřiště.",
+      "reason": "Vůbec nejlepší: šílený gól brankářem, vizuální obraz, jediné písmenko odpovědi",
+      "title": "Kulich asistoval u výhry Buffala. Brankář Minnesoty zpečetil výhru svého týmu gólem přes celé hřiště",
+      "source": "iROZHLAS",
+      "category": "cz",
+      "url": "https://www.irozhlas.cz/sport/hokej/jiri-kulich-jesper-wallstedt-nhl_2612040950_bvo"
+    },
+    {
+      "score": 9,
+      "fact": "Princ Harry a Meghan nedostanou v Británii trvalou policejní ochranu.",
+      "reason": "Velký světový celebritní příběh s neočekávaným řešením",
+      "title": "Princ Harry a Meghan bez trvalé ochranky v Británii: Místo ní dostali telefonní číslo",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/celebrity-kralovske-rodiny/854080/dalsi-rana-pro-harryho-a-meghan-misto-ochranky-dostali-telefonni-cislo.html"
+    },
+    {
+      "score": 9,
+      "fact": "Michael Caine se zamiloval do modelky Shakiry Bakshové, kterou viděl v reklamě na kávu v TV.",
+      "reason": "Zajímavá životní událost slavné osobnosti s konkrétním podnětem.",
+      "title": "Viděl ji v reklamě na kávu a zamiloval se. Bez ní bych byl mrtvý, říkal Caine o Shakiře",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/revue/spolecnost/michael-caine-manzelka-shakira-bakshova-reklama-na-kavu-pribeh-lasky.A261203_160248_lidicky_vanky"
+    },
+    {
+      "score": 9,
+      "fact": "Kalifornské letiště přestalo nést jméno Johna Wayna kvůli roč. 1971 v Playboyi.",
+      "reason": "Specific celebrity + unexpected trigger (Playboy interview) + concrete outcome.",
+      "title": "Vygumovali ho za hřích z roku 1971. Kvůli rozhovoru přišel John Wayne o letiště",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/vygumovali-ho-za-hrich-z-roku-1971-kvuli-rozhovoru-prisel-john-wayne-o-letiste.A261203_182416_zahranicni_kton"
+    },
+    {
+      "score": 9,
+      "fact": "Výbuch v ruském jaderném centru Sarov způsobil náhodný výbuch střelného prachu.",
+      "reason": "Absurdní kauzalita (střelný prášek) u superdôležitej události, ideální na čtení.",
+      "title": "Incident v největším ruském jaderném středisku způsobil náhodný výbuch střelného prachu",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-incident-v-nejvetsim-ruskem-jadernem-stredisku-zpusobil-nahodny-vybuch-strelneho-prachu-40612112"
+    },
+    {
+      "score": 9,
+      "fact": "Krokodýl u mexické pláže na Cozelemu Američanovi ukousl dva prsty přímo v moři.",
+      "reason": "Konkrétní a šokující účet předměta (prsty j), klarifikující místo",
+      "title": "Krokodýl u hotelové pláže v Karibiku ukousl Američanovi dva prsty. Svědek incident natočil",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-krokodyl-u-hotelove-plaze-v-karibiku-ukousl-americanovi-dva-prsty-svedek-incident-natocil-40612058"
+    },
+    {
+      "score": 9,
+      "fact": "Rusové zašleli Putinovi přes milion otázek a stížností pro akci „Přímá linka“.",
+      "reason": "Velké konkrétní číslo (1 milion) u ročního formátu, silný fakt",
+      "title": "Rusové poslali na Putinovu každoroční akci Přímá linka více než milion otázek",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-rusove-poslali-na-putinovu-kazdorocni-akci-prima-linka-vice-nez-milion-otazek-40612018"
+    },
+    {
+      "score": 9,
+      "fact": "Poprvé v 152leté historii Nobelovy ceny sedí jednorázově dva předsedové výboru.",
+      "reason": "Unikátní milník: 152+ let, specifický kontext ořezávaní mandátu",
+      "title": "Šéf Nobelova výboru poprvé v historii nedoslouží druhé funkční období",
+      "source": "ČT24",
+      "category": "world",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/sef-nobelova-vyboru-poprve-v-historii-nedoslouzi-druhe-funkcni-obdobi-380196"
+    },
+    {
+      "score": 8,
+      "fact": "Prezidentka ECB Christine Lagardeová byla zvolena novou šéfku Světového ekonomického fóra.",
+      "reason": "Významná zmiana na vedoucí pozici v influecní globální organizaci.",
+      "title": "Prezidentka ECB Lagardeová byla jednomyslně zvolena příští šéfkou Světového ekonomického fóra",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/ekonomika-prezidentka-ecb-lagardeova-byla-jednomyslne-zvolena-pristi-sefkou-svetoveho-ekonomickeho-fora-40612209"
+    },
+    {
+      "score": 8,
+      "fact": "Přísný soudce přezývaný Berbrův muž Petr Blažej bude školit české fotbalové rozhodčí.",
+      "reason": "Nepředvídatelné spojení konkrétního jmenovaného a kontroverzního slavného sportovního funkcionáře s novou rolí.",
+      "title": "Vyčítají mu, že je Berbrův muž. Teď bude školit české rozhodčí",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/sport-fotbal-maval-opily-spojuji-ho-s-berbrem-ted-je-instruktorem-ceskych-rozhodcich-322192"
+    },
+    {
+      "score": 8,
+      "fact": "Akorová herečka Hilary Swanková čeká třetího dítěte ve věku 52 let.",
+      "reason": "Překvapivý věk a jméno celebrity, konkrétní a srozumitelná informace.",
+      "title": "Mít dítě po padesátce je už normální, říká těhotná Hilary Swanková",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/revue/spolecnost/mit-dite-po-padesatce-je-uz-normalni-rika-tehotna-hilary-swankova.A261130_120828_lidicky_zar"
+    },
+    {
+      "score": 8,
+      "fact": "Tenista Tomáš Macháč po sedmi letech ukončil spolupráci s trenérem Danielem Vackem.",
+      "reason": "Konkrétní český športovec, konkrétní trenér a délka spolupráce (7 let)",
+      "title": "Macháč ukončil spolupráci s trenérem Vackem. Povede ho Švéd",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/tenis-machac-ukoncil-spolupraci-s-trenerem-vackem-povede-ho-sved-5588936"
+    },
+    {
+      "score": 8,
+      "fact": "Ve Valašských Kloboukách připraví pro jarmek 420 kilo zelí na dvacet hektolitrů kyselice.",
+      "reason": "Kvapové číslo a lokální tradice, zábavný detail pro kvízy.",
+      "title": "420 kilo zelí na dvacet hektolitrů tradiční kyselice. Ve Valašských Kloboukách se chystají na jarmek",
+      "source": "iROZHLAS",
+      "category": "cz",
+      "url": "https://www.irozhlas.cz/zivotni-styl/vareni-jidlo/420-kilo-zeli-na-dva-hektolitry-tradicni-kyselice-ve-valasskych-kloboukach-se_2612040825_dci"
+    },
+    {
+      "score": 8,
+      "fact": "Hrdlív získal zápis do České databanky rekordů za provázanou tradici soutěže ve koštu kysaného zelí.",
+      "reason": "Neobvyklý regionální rekord s specifickým objektem soutěže.",
+      "title": "Hrdlív má český rekord za nejdelší tradici koštu zelí. V sobotu se bude soutěžit i ve Voznici",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/domaci-zpravy-stredocesky-kraj-hrdliv-ma-cesky-rekord-za-nejdelsi-tradici-kostu-zeli-v-sobotu-se-bude-soutezit-i-ve-voznici-40611854"
+    },
+    {
+      "score": 8,
+      "fact": "Český gólman Jiří Letáček zmiňoval v španělské lize gól po porážce Getafe od 4. ligy.",
+      "reason": "Překvapivá sportovní událost s konkrétním Čechem a nepravděpodobným soupeřem z nižší ligi.",
+      "title": "Letáček s Getafe vypadl ve Španělském poháru s týmem ze čtvrté ligy",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/fotbal-la-liga-letacek-s-getafe-vypadl-ve-spanelskem-poharu-s-tymem-ze-ctvrte-ligy-5588918"
+    },
+    {
+      "score": 8,
+      "fact": "Bývalý major USS Stephen Kotlowski dostal výsledek poprava, po 24 letech v odpočinku.",
+      "reason": "Historical milestone: first military execution in long time.",
+      "title": "Nejvyšší soud USA odmítl zarazit sobotní vojenskou popravu střelce z Fort Hoodu",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-nejvyssi-soud-usa-odmitl-zarazit-sobotni-vojenskou-popravu-strelce-z-fort-hoodu-322259"
+    },
+    {
+      "score": 8,
+      "fact": "Leo DiCaprio podpořil stavbu největšího zvířecího mostu přes dálnici v Kalifornii.",
+      "reason": "Celebritní jméno spojené s nečekaným faktem o infrastruktuře.",
+      "title": "V Kalifornii postavili největší zvířecí biokoridor. Most podpořil i DiCaprio",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/puma-zvire-kalifornie-most-projekt-divoka-zver-los-angeles.A261204_185414_zahranicni_mikp"
+    },
+    {
+      "score": 7,
+      "fact": "Muzikál Monte Cristo se po téměř čtvrt století vrací do pražského Kongresového centra.",
+      "reason": "Milník návratu slavného představení po dlouhé absenci s konkrétním číslem.",
+      "title": "Muzikál Monte Cristo je zpátky v Kongresáku: Velkolepý návrat legendy",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/celebrity-ceske-celebrity/854228/monte-cristo-je-zpatky-v-kongresaku-velkolepy-navrat-legendy.html"
+    }
+  ]
+}
