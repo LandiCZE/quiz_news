@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-05",
+  "generated": "2026-12-06T16:27:12+00:00",
+  "stats": {
+    "fetched": 977,
+    "that_day": 399,
+    "deduped": 363,
+    "scored": 180,
+    "passed": 66,
+    "kept": 20
+  },
+  "facts": [
+    {
+      "score": 9,
+      "fact": "Zemřel Charles O’Rear, autor nejznámější tapety Windows, ve věku 84 let.",
+      "reason": "Ikonická fotografie, jasný fakt, skvělá obecná kulturní otázka.",
+      "title": "Zemřel autor fotografie, kterou viděly miliardy lidí",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-zemrel-autor-fotografie-kterou-videly-miliardy-lidi-322273"
+    },
+    {
+      "score": 9,
+      "fact": "Zemřel Charles O'Rear, autor ikonické tapety Bliss z Windows XP.",
+      "reason": "Stejný fakt jako index 2, velmi silný kandidát na otázku.",
+      "title": "Zemřel autor ikonické fotky pro Windows",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/internet-a-pc-zemrel-autor-ikonicke-fotky-pro-windows-40612244"
+    },
+    {
+      "score": 9,
+      "fact": "Překlep v seznamu podpsatelů udelelnil biskupa Malého dělníkem a chránil ho před StB.",
+      "reason": "Šokující detail z českých dějin s jasným kauzálním příběhem.",
+      "title": "Chyba ho rok chránila před StB. Biskup Malý vzpomíná na podpis Charty",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://magazin.aktualne.cz/chyba-ho-rok-chranila-pred-stb-biskup-maly-vzpomina-na-podpis-charty/r~aaa293c019580afe4e948b98be546499/"
+    },
+    {
+      "score": 9,
+      "fact": "Justin Timberlake v dokumentu prozradil detaily ze svého vztahu s Britney Spears.",
+      "reason": "Dvě světové celebrity a přímá konfrontace s legendarním vztahem.",
+      "title": "Justin Timberlake v novém dokumentu promluvil i o vztahu s Britney Spears",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/revue/spolecnost/justin-timberlake-v-novem-dokumentu-promluvil-i-o-vztahu-s-britney-spears.A261125_111824_lidicky_nh"
+    },
+    {
+      "score": 9,
+      "fact": "Český florbalový gólman Tomáš Jurc chodil ve Švédsku na kurzy jazyka pro imigranty.",
+      "reason": "Specifický a emocionální detail o reálném člověku, skvělá anekdota.",
+      "title": "Nejhorší je samota. Český gólman chodil ve Švédsku na kurzy pro imigranty, kamaráda má i z Bangladéše",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/florbal-nejhorsi-je-samota-cesky-golman-chodil-ve-svedsku-na-kurzy-pro-imigranty-kamarada-ma-i-z-bangladese-5589474"
+    },
+    {
+      "score": 9,
+      "fact": "Irák nabízí k prodeji za 20 milionů korun Saddámovo letadlo Boeing 747, které 35 let chátrá v Tunisku.",
+      "reason": "Populistické a vizuálně silné téma s konkrétní cenou, dobou a místem, ideální do kvízu.",
+      "title": "Irák nabízí za 20 milionů Saddámovo letadlo, které už 35 let chátrá v tuniské poušti",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/koktejl-irak-nabizi-za-20-milionu-saddamovo-letadlo-ktere-uz-35-let-chatra-v-tuniske-pousti-40612122"
+    },
+    {
+      "score": 9,
+      "fact": "Německý manželský pár v Rintelnu drží světový rekord s více než 650 vánočními stromky v jednom bytě.",
+      "reason": "Viralní příběh, konkrétní číslo, zábavný a lehký na přečtení",
+      "title": "Trochu mi přeskočilo. Němci překonali svůj rekord, mají doma 650 vánočních stromků",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/nemecko-vanoce-stromky-rekord-rinteln.A261203_173819_zahranicni_jhr"
+    },
+    {
+      "score": 9,
+      "fact": "Zemřel 84letý fotograf Charles O’Rear, autor tapety Bliss z Windows XP.",
+      "reason": "Populární kultura + specifická osobnost + šokující spojení se známým motivem.",
+      "title": "Díky Windows XP obletěl jeho snímek svět. Zemřel fotograf Charles O’Rear",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/fotograf-charles-o-rear-zemrel-ikonicky-snimek-tapeta-windows.A261205_141105_show_aktual_lupr"
+    },
+    {
+      "score": 9,
+      "fact": "Kubu rozzuřil kanadský pilot, který nad Havanou shazoval letáky se psem na palubě.",
+      "reason": "Vtipný a zvláštní příběh (pilot, pes, letáky) s jasným akterem.",
+      "title": "Kubu rozzuřil kanadský pilot se psem na palubě. Nad Havanou shazoval letáky",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/pilot-havana-kanadan-letadlo-na-palube-byl-se-psem.A261205_124220_zahranicni_lupr"
+    },
+    {
+      "score": 9,
+      "fact": "Kanadský pilot v hydroplánu přeletěl nad Havanou a se psem shazoval letáky a sušené maso.",
+      "reason": "Vtipná, konkrétní a virální epizoda se zvířetem",
+      "title": "Kanaďan přeletěl v hydroplánu nad Havanou. Shazoval letáky a sušené maso",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-amerika-kanadan-preletel-v-hydroplanu-nad-havanou-shazoval-letaky-a-susene-maso-40612234"
+    },
+    {
+      "score": 9,
+      "fact": "Donald Trump pojmenoval les v Kalifornii po herci Johnu Waynovi pomocí exekutivního příkazu.",
+      "reason": "Záhadný a specifický čin prezidenta; spojení s ikonickým hollywoodským hercem je skvělý kvízní hádanku.",
+      "title": "Trump reaguje na spory kolem letiště. Les v Kalifornii pojmenoval po Johnu Waynovi",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/trump-reaguje-na-spory-kolem-letiste-les-v-kalifornii-pojmenoval-po-johnu-waynovi/r~aaa2963656ea51f259b233bb30f9661f/"
+    },
+    {
+      "score": 8,
+      "fact": "Patrik Schick vstřelil hattrick a přesáhl stovku gólů v Bundeslize.",
+      "reason": "Konkrétní český fotbalový unikát s číslem a jménem.",
+      "title": "Démon Schick dal hattrick: „Přál bych mu velký přestup, třeba Barcelonu“",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/sport-fotbal-vzpominka-na-hvezdneho-schicka-doma-na-gauci-nam-sedela-miliarda-321987"
+    },
+    {
+      "score": 8,
+      "fact": "Dvacetiletý Metoděj Jílek zajel světový rekord v rychlobruslení na 10.000 metrů na Světovém poháru.",
+      "reason": "Young Czech record-breaker is always a strong topic for national pride questions.",
+      "title": "Od sjezdů komunistické strany po koncert Eltona Johna. Pražské Kongresové centrum slaví 45 let",
+      "source": "iROZHLAS",
+      "category": "cz",
+      "url": "https://www.irozhlas.cz/zpravy-domov/od-sjezdu-komunisticke-strany-po-koncert-eltona-johna-prazske-kongresove-centrum_2612051201_brz"
+    },
+    {
+      "score": 8,
+      "fact": "Wembanyama zaznamenal 40 bodů a zajistil postup Atlanty v NBA Cupu.",
+      "reason": "Big NBA name s konkrétním skóre, relevantní i pro laické publikum.",
+      "title": "Wembanyama zajistil 40 body postup Atlanty v NBA Cupu. Philadephia s Jamesem po obratu Atlanty končí",
+      "source": "iROZHLAS",
+      "category": "cz",
+      "url": "https://www.irozhlas.cz/sport/ostatni-sporty/nba-basketbal-lebron-james-victor-wembayama_2612051216_kri"
+    },
+    {
+      "score": 8,
+      "fact": "Herečka Melissa McCarthy zhubla přes 40 kilo po roli v Gilmorových děvčatech.",
+      "reason": "Slavná osobnost s konkrétním, dramatickým číslem ohledně tělesného tvaru.",
+      "title": "Hvězda Gilmorek zhubla přes 40 kilo. Měla jsem snad všechny velikosti, říká",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/revue/spolecnost/hvezda-gilmorek-zhubla-pres-40-kilo-mela-jsem-snad-vsechny-velikosti-rika.A261205_112339_lidicky_nh"
+    },
+    {
+      "score": 8,
+      "fact": "Olympijský vítěz v běhu na lyžích Hedegart zvítězil také v závodě v biatlonu.",
+      "reason": "Sportovec ovládl dvě odlišné disciplíny, což je překvapivý fakt.",
+      "title": "‚Vyplatí se na něj koukat.‘ Olympijský vítěz v běžeckém lyžování Hedegart ovládl i závod v biatlonu",
+      "source": "iROZHLAS",
+      "category": "cz",
+      "url": "https://www.irozhlas.cz/sport/zimni-sporty/biatlon-hornig-krcmar-hedegart-sprint_2612051122_kri"
+    },
+    {
+      "score": 8,
+      "fact": "Štědrý večer v Polsku, Litvě a na Ukrajině se dostal na seznam nehmotného dědictví UNESCO.",
+      "reason": "Konkrétní milník s seznamem zemí a kulturním kontextem, který bude rezonovat lidem.",
+      "title": "Štědrý večer v Polsku, Litvě a na Ukrajině se dostal na seznam UNESCO",
+      "source": "ČT24",
+      "category": "cz",
+      "url": "https://ct24.ceskatelevize.cz/clanek/kultura/stedry-vecer-v-polsku-litve-a-na-ukrajine-se-dostal-na-seznam-unesco-380215"
+    },
+    {
+      "score": 8,
+      "fact": "Britské úřady evidují 71 případů nákazy E. coli u turistů v Egyptě a jedno úmrtí.",
+      "reason": "Šokující souvislost (E. coli jako 'faraonova pomsta') a konkrétní číslo.",
+      "title": "Hygienici varují před Egyptem: Turisté vozí faraonovu pomstu až domů!",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/zpravy-pribehy/853987/hygienici-varuji-pred-egyptem-turiste-vozi-faraonovu-pomstu-az-domu.html"
+    },
+    {
+      "score": 8,
+      "fact": "Nidal Hasan byl popraven popravčí četou, poprvé v USA od konce druhé světové války.",
+      "reason": "Jasný historický míle a specifické jméno popravovaného s unikátním způsobem popravu.",
+      "title": "Zastřelili Nidala Hasana: Historická poprava! Přihlížely desítky lidí",
+      "source": "Blesk",
+      "category": "world",
+      "url": "https://www.blesk.cz/clanek/zpravy-svet/854264/us-army-po-65-letech-zase-popravuje-soud-zamitl-islamistovu-zadost-o-odklad.html"
+    },
+    {
+      "score": 8,
+      "fact": "Rakousko zahájilo odebrání občanství bývalé ministryni Karin Kneisslovové kvůli jejím projevům.",
+      "reason": "Specifické jméno a unikátní důsledek pro politiky (odebrání občanství) činí z toho dobrou otázkou.",
+      "title": "„Ruské občanství nechci.“ Rakouská exministryně se přihlásila z Ruska",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-ruske-obcanstvi-nechci-rakouska-exministryne-se-prihlasila-z-ruska-322065"
+    }
+  ]
+}
