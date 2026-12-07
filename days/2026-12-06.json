@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-06",
+  "generated": "2026-12-07T20:47:49+00:00",
+  "stats": {
+    "fetched": 1099,
+    "that_day": 390,
+    "deduped": 357,
+    "scored": 180,
+    "passed": 57,
+    "kept": 20
+  },
+  "facts": [
+    {
+      "score": 10,
+      "fact": "Donald Trump udělil milost jazzové zpěvačce Billie Holiday po osmdesáti letech od smrti.",
+      "reason": "Slavná postavička + historický dárek + šokující časový rozmezí ideální na kvíz.",
+      "title": "Trump rozdává milosti. Udělil ji i významné jazzové zpěvačce odsouzené v roce 1947",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/trump-omilostnil-zesnulou-jazzovou-zpevacku-billie-holidayovou.A261206_110738_zahranicni_lupr"
+    },
+    {
+      "score": 10,
+      "fact": "Trump milostně omilostnil Billie Holidayovou, která zemřela před achtzig lety.",
+      "reason": "Duplicita s článkem 2, ale stále velmi silný fact pro kvíz.",
+      "title": "Trump po osmdesáti letech omilostnil zpěvačku Billie Holiday",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-trump-po-osmdesati-letech-omilostnil-zpevacku-billie-holiday-40612287"
+    },
+    {
+      "score": 9,
+      "fact": "Ruské zajetí ukrajinských žen: Připoutaly je k žhavému tělesu pecí.",
+      "reason": "Konkrétní bolestivý detail známý, nápaditá otázka s možností.",
+      "title": ",Přitlačili ji k rozžhavené peci a řekli: teď ti tady spálíme obličej.‘ Ukrajinské ženy popisují ruské zajetí",
+      "source": "iROZHLAS",
+      "category": "world",
+      "url": "https://www.irozhlas.cz/zpravy-svet/ukrajina-rusko-zajatkyne-svedectvi_2612060500_ula"
+    },
+    {
+      "score": 9,
+      "fact": "Thajské úřady na letišti v Bangkoku zadrželi barmánského povstalce cestujícího na českém cestovním pase.",
+      "reason": "Neobvyklá krimi / politická zpráva, která zahrnuje překvapivé spojení s českým občanstvím.",
+      "title": "Manévry na letišti v Thajsku: Nebezpečný povstalec měl namířeno do Česka!",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/zpravy-krimi/854300/manevry-na-letisti-v-thajsku-nebezpecny-povstalec-mel-namireno-do-ceska.html"
+    },
+    {
+      "score": 9,
+      "fact": "Clyde Kleebo získal svůj 115. triumf ve Světovém poháru ve skialpinismu v Trondheimu.",
+      "reason": "Konkrétní číselný milestones (115. vítězství) u špičkového sportovce.",
+      "title": "Klaebo ovládl skiatlon v Trondheimu. Vyhrál 115. závod světového poháru a vede historické tabulky",
+      "source": "iROZHLAS",
+      "category": "cz",
+      "url": "https://www.irozhlas.cz/sport/zimni-sporty/beh-na-lyzich-klaebo-rekord-trondheim_2612061152_lbk"
+    },
+    {
+      "score": 9,
+      "fact": "Patrik Vebr zaběhl nejrychlejší český maraton v historii bez Karla Davida.",
+      "reason": "Jasné záznamové zlomové číslo (22 let) s konkrétním těmito jmény.",
+      "title": "Vebr zaběhl nejrychlejší český maraton za 22 let! Hrochová předčila i lyžařskou legendu",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/atletika-hvezdny-vytrvalec-cheptegei-se-v-sanghaji-dockal-prvniho-maratonskeho-vitezstvi-5591058"
+    },
+    {
+      "score": 9,
+      "fact": "V Čelčicích stojí největší pražírna oříšků ve střední Evropě, kde konzumace je povinnost.",
+      "reason": "Smímešné, neobvyklé a konkrétní tvrzení, které okouzlí každého a pobaví celebné.",
+      "title": "Až tuna oříšků za hodinu. Čelčické pražírně šéfují ženy, zásobují Česko i střední Evropu",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/ekonomika/podniky/az-tuna-orisku-za-hodinu-celcicke-prazirne-sefuji-zeny-zasobuji-cesko-i-stredni-evropu.A261021_977953_xman-styl_kton"
+    },
+    {
+      "score": 8,
+      "fact": "Americká armáda přiznala chybu: nad Ománem omylem sestřelila vlastní stíhačku typu F-16.",
+      "reason": "Konkrétní a paradoxní velenkářská opasků příhoda.",
+      "title": "Sestřelili jsme si stíhačku, přiznala americká armáda",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-usa-vysetruji-moznost-ze-u-hormuzu-omylem-sestrelily-vlastni-stihacku-322290"
+    },
+    {
+      "score": 8,
+      "fact": "Americká F-16 byla nad Hormuzem omylem sestřelena jiným americkým válečným letadlem.",
+      "reason": "Nesmyslná vojenská chyba s konkrétním číslem.",
+      "title": "Americkou F-16 nad Hormuzem sestřelil jiný americký letoun",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-blizky-a-stredni-vychod-americkou-f-16-nad-hormuzem-sestrelil-jiny-americky-letoun-40612327"
+    },
+    {
+      "score": 8,
+      "fact": "Po 12 letech znovu vyrazila expedice pátrat po troskách ztraceného letu MH370.",
+      "reason": "Konkrétní číslo (12 let) a slavný případ MH370",
+      "title": "Po troskách letadla z letu MH370 po 12 letech znovu pátrá",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-svet-po-troskach-letadla-z-letu-mh370-po-12-letech-znovu-patra-40612322"
+    },
+    {
+      "score": 8,
+      "fact": "Hackeři prokázali, že na Ukrajině bojující pro Rusko padli minimálně dva Češi.",
+      "reason": "Shokující statistika přímo týkající se české populace",
+      "title": "Exkluzivně: Na Ukrajině padli minimálně dva Češi bojující za Rusko",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/exkluzivne-z-ceska-do-putinova-masomlynku-za-rusko-bojovali-i-cesi-jsou-mrtvi/r~aaa29ec7df069678b7beb286c321d31c/"
+    },
+    {
+      "score": 8,
+      "fact": "Alex Mynářová na křest knihy o Krieglovi vyslala Miloše Zemanovým osobním lékařem.",
+      "reason": "Zvláštní celebrity, předešlé události, slibný háček pro otázku na jméno lékaře nebo knihu.",
+      "title": "Alex Mynářová: Vyvedla Zemanova doktora!   Na křest knihy o Krieglovi...",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/celebrity-ceske-celebrity/854301/alex-mynarova-vyvedla-zemanova-doktora-na-krest-knihy-o-krieglovi.html"
+    },
+    {
+      "score": 8,
+      "fact": "Barvou roku 2027 se stala tyrkysová, jejíž výběr vyvolal mezinárodní nedůvěru.",
+      "reason": "Zajímavost podtrhnout, výsledek zůstává překvapivý i po dlouhém zvažování zarážející.",
+      "title": "‚Vidím své dětství v Sovětském svazu.‘ Barvou roku 2027 se stala tyrkysová, volba vyvolala pozdvižení",
+      "source": "iROZHLAS",
+      "category": "cz",
+      "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/vidim-sve-detstvi-v-sovetskem-svazu-barvou-roku-2027-se-stala-tyrkysova-volba_2612061830_tez"
+    },
+    {
+      "score": 8,
+      "fact": "Pavel se v žebříčku největších Čechů dělí s Cimrmanem a Havel je druhý.",
+      "reason": "Neobvyklé srovnání s Cimrmanem je výborný úsměvný fakt.",
+      "title": "Kdo je největší Čech? Havel skončil druhý, prezident Pavel se dělí o místo s Cimrmanem",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://zpravy.aktualne.cz/domaci/kdo-je-nejvetsi-cech-havel-skoncil-druhy-prezident-pavel-se-deli-o-misto-s-cimrmanem/r~aaa2932ed9bec541402c88caff9580ee/"
+    },
+    {
+      "score": 8,
+      "fact": "Jan Čejka vybojoval pro Česko první plaveckou medaili od roku 2012.",
+      "reason": "Konkrétní sportovní úspěch a přesná časová mezera (dlouhá pauza).",
+      "title": "Stříbrná senzace: Čejka vybojoval pro Česko první plaveckou medaili od roku 2012",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://sport.aktualne.cz/stribrna-senzace-cejka-vybojoval-pro-cesko-prvni-plaveckou-medaili-od-roku-2012/r~aaa298706a07834cc71bf133b54f56d9/"
+    },
+    {
+      "score": 8,
+      "fact": "Charlie Sheen přiznal, že se drží celibátu a nerandil plných devět let.",
+      "reason": "Rehabilitační herec udávaně velmi šokující a kontrastní životní změnám.",
+      "title": "Bouřlivák Sheen žije v celibátu. Nerandil jsem devět let, ale to přijde, říká",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/revue/spolecnost/bourlivak-sheen-zije-v-celibatu-nerandil-jsem-devet-let-ale-to-prijde-rika.A261206_105620_lidicky_nh"
+    },
+    {
+      "score": 8,
+      "fact": "Adam Ondra zdolal Dawn Wall v Yosemite, kde byly úchyty tenké jako platební karta.",
+      "reason": "Konkrétní detail o extrémní obtížnosti slavného českého sportovce",
+      "title": "Jak lezec Ondra uhranul svět: Úchyty byly tenké jako platební karta",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/sport-jak-lezec-ondra-uhranul-svet-uchyty-byly-tenke-jako-platebni-karta-322134"
+    },
+    {
+      "score": 8,
+      "fact": "V Bernu stavbaři o 50 metrů posunuli a otočili 500tunovou budovu.",
+      "reason": "Technický zázrak s konkrétními čísly, skvělé prokoláčku pozorovatele a inžinýrů.",
+      "title": "Stavbaři v Bernu přemístili 500tunovou budovu o 50 metrů. Šestihodinovou operaci natáčeli",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/koktejl-stavbari-v-bernu-premistili-500tunovou-budovu-o-50-metru-sestihodinovou-operaci-nataceli-40611867"
+    },
+    {
+      "score": 7,
+      "fact": "Rychlobruslař Metoděj Jílek získal titul rychlejším mužem světa na 10 000 metrů.",
+      "reason": "Silný český sportovní úspěch se světovým rekordem, ale možná příliš specifická disciplína.",
+      "title": "Fantastický Jílek! Po světovém rekordu slaví další triumf",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/zimni-sporty-rychlobrusleni-fantasticky-jilek-po-svetovem-rekordu-slavi-dalsi-triumf-5592267"
+    },
+    {
+      "score": 7,
+      "fact": "Andrej Babiš si připsal první návštěvu Vietnamu a smířil se s Fialou.",
+      "reason": "Politik v exotické destinaci s konkrétním tónem",
+      "title": "Babiš poprvé v životě přiletěl do Vietnamu: Rýpnutí do Fialy i otevírání dveří",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/zpravy-politika/854256/posledni-zahranicni-mise-roku-babis-leti-do-vietnamu-a-nevi-co-ho-ceka.html"
+    }
+  ]
+}
