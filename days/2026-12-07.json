@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-07",
+  "generated": "2026-12-08T19:36:40+00:00",
+  "stats": {
+    "fetched": 1250,
+    "that_day": 493,
+    "deduped": 443,
+    "scored": 180,
+    "passed": 64,
+    "kept": 20
+  },
+  "facts": [
+    {
+      "score": 10,
+      "fact": "Vězeňkyně z Belgie uprchla vyměněná za svou patnáctiletou dceru.",
+      "reason": "Extremně neuvěřitelný a šokující kriminální příběh.",
+      "title": "Utekla z vězení v šatech dcery. Patnáctiletá dívka zůstala v cele místo ní",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/utekla-z-vezeni-v-satech-dcery-patnactileta-divka-zustala-v-cele-misto-ni/r~aaa291d83ce2674a9333ca81d719640e/"
+    },
+    {
+      "score": 9,
+      "fact": "Banksy vytvořil portrét Michaela Caina s očima ze dvou bezpečnostních kamer.",
+      "reason": "Slavný umělec, specifický (nečekaný) detail a vzpomínka na interpreta Jamese Bonda.",
+      "title": "Umělec Banksy vzdal hold zesnulému herci Michaelu Cainovi portrétem v Londýně",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/kultura/vytvarne-umeni/banksy-pocta-zesnulemu-herci-michael-caine-portret-londyn.A261207_204103_vytvarne-umeni_sile"
+    },
+    {
+      "score": 9,
+      "fact": "Elon Musk ukončil jednání o fúzi firem Tesla a SpaceX kvůli rozdílnému ocenění.",
+      "reason": "Shoření oblíbeného bizarního mytu se jménem global business ikony",
+      "title": "Fúze Tesly a SpaceX se zatím nekoná. Jednání ztroskotala na otázkách ocenění",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/ekonomika/podniky/tesla-a-spacex-ukoncily-jednani-o-fuzi-nedohodly-se-na-oceneni-firem.A261207_160039_ekoakcie_jadv"
+    },
+    {
+      "score": 9,
+      "fact": "Němci vracejí Řecku přes 8000 pravěkých artefaktů odvezených nacisty v roce 1941.",
+      "reason": "Dramatický historický kontext, velká konkrétní čísla a jasné jména.",
+      "title": "Po 85 letech se vracejí do Řecka. Němci našli tisíce pravěkých artefaktů odvezených nacisty",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/veda-skoly-po-85-letech-se-vraceji-do-recka-nemci-nasli-tisice-pravekych-artefaktu-odvezenych-nacisty-40612292"
+    },
+    {
+      "score": 9,
+      "fact": "Muž nahlásil strážníkům poškozené stromy pro podezření z nelegálního těžbě dřeva, ale šlo o bobří práci.",
+      "reason": "Vtipné a neobvyklé situace s jasnou a krátkou odpovědí (bobr) pro pubkvíz",
+      "title": "Stromy okousal bobr. Muž v Karlových Varech nahlásil nelegální těžbu dřeva",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/domaci-zpravy-karlovarsky-kraj-stromy-okousal-bobr-muz-v-karlovych-varech-nahlasil-nelegalni-tezbu-dreva-40612272"
+    },
+    {
+      "score": 8,
+      "fact": "Francouzský miliardař Vincent Bolloré dostal na soudu v Paříži facku od neznámého muže.",
+      "reason": "Shocks and unfiltered physical conflict in a legal setting; specific celebrity.",
+      "title": "„Jste zloděj.“ Francouzský miliardář Bolloré dostal u soudu facku",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/jste-zlodej-francouzsky-miliardar-bollore-dostal-u-soudu-facku/r~aaa299a3c89348b273264dcfa1b372ed/"
+    },
+    {
+      "score": 8,
+      "fact": "Trump přejmenoval kalifornskou lesní rezervaci na poctu herci Johnu Waynovi.",
+      "reason": "Konkrétní kauzový čin prezidenta s odkazem na slavnost.",
+      "title": "Trump přejmenoval lesní rezervaci v Kalifornii po herci Johnu Waynovi",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-amerika-trump-prejmenoval-lesni-rezervaci-v-kalifornii-po-herci-johnu-waynovi-40612463"
+    },
+    {
+      "score": 8,
+      "fact": "Íránské ženy nyní dostanou motocyklové oprávnění, ale při jízdě jsou povinny mít nasazený hidžáb.",
+      "reason": "Konkrétní povinnosť připojená k oprávnění, tematicky silný a srozumitelný kvízový factoid.",
+      "title": "Ženy v Íránu dostanou řidičské průkazy na motocykly, musí ale jezdit v hidžábu",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-zeny-v-iranu-dostanou-ridicske-prukazy-na-motocykly-musi-ale-jezdit-v-hidzabu-322327"
+    },
+    {
+      "score": 8,
+      "fact": "Muž v kostýmu Batmana se přesunul z Plzně do Prahy a založil si Instagram.",
+      "reason": "Surrealistický a viralní příběh s konkrétním hrdinou a akcí",
+      "title": "Batman už je v Praze, v Plzni naopak řádí jeho nemesis. „Čekám na tebe,“ vzkázal",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://zpravy.aktualne.cz/domaci/batman-uz-je-v-praze-v-plzni-naopak-radi-jeho-nemesis-cekam-na-tebe-vzkazal/r~aaa29901793d831ebc35d39e2855931a/"
+    },
+    {
+      "score": 8,
+      "fact": "Brněnský politik Kment na Facebooku počítal Filipince v obchodě jako „výměnu obyvatel“.",
+      "reason": "Šokující zjištění radikální politiky s konkrétním jménem a akcí",
+      "title": "„Tmaví Asiaté, zřejmě Filipínci.“ Politik SPD počítal cizince v obchodě",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-tmavi-asiate-zrejme-filipinci-politik-spd-pocital-cizince-v-obchode-322378"
+    },
+    {
+      "score": 8,
+      "fact": "Kevin Godley, režíror klipů pro Beatles, zemřel ve 81 letech.",
+      "reason": "Úmrtí známé osobnosti s nečekaným spojením k historické ikoně.",
+      "title": "Zemřel hudebník, který režíroval klipy pro Beatles nebo bondovku. Jeho hit překvapil celý hudební svět",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/celebrity-svetove-celebrity/854382/zemrel-hudebnik-ktery-reziroval-klipy-pro-beatles-nebo-bondovku-jeho-hit-prekvapil-cely-hudebni-svet.html"
+    },
+    {
+      "score": 8,
+      "fact": "Čeští botanici objevili na Slovensku kapradinu, která tam byla považována za vyhynulou od roku 1911.",
+      "reason": "Příběh s jasným časovým rozdílem a městkou Českou pojídevou.",
+      "title": "Na Slovensku považovali kapradinu od roku 1911 za vyhynulou. Čeští botanici ji tam přesto objevili",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/veda-skoly-na-slovensku-povazovali-kapradinu-od-roku-1911-za-vyhynulou-cesti-botanici-ji-tam-presto-objevili-40612396"
+    },
+    {
+      "score": 8,
+      "fact": "Český rychlobruslař Jílek uhranul Nizozemsko a Švýcar ho srovnal s hvězdou.",
+      "reason": "Nečekaný úspěch Czechy v zahraniční sportovní hvězdě, silný příběh.",
+      "title": "Jílek uhranul celé Nizozemsko. Švýcarský parťák překvapil hvězdným přirovnáním",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://sport.aktualne.cz/ostatni-sporty/jilek-uhranul-cele-nizozemsko-svycarsky-partak-prekvapil-hvezdnym-prirovnanim/r~aaa293c7b26234648deaa108dc76542d/"
+    },
+    {
+      "score": 8,
+      "fact": "Vědci z CERNu po 42 letech potvrdili vzácný jev v tzv. zeptoverzu.",
+      "reason": "Vědecký milník s konkrétním počtem let (42) a šokujícím názvem jevu.",
+      "title": "Vědci po 42 letech pronikli do světa, který nevidíme. Může skrývat tajemství vesmíru",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://magazin.aktualne.cz/vedci-po-42-letech-pronikli-do-sveta-ktery-nevidime-muze-skryvat-tajemstvi-vesmiru/r~aaa29abc8d59a43c3e6ccbb5cbc752f0/"
+    },
+    {
+      "score": 7,
+      "fact": "Svatby ve Stonehenge budou povolené od května, jeden den stojí 365 tisíc korun.",
+      "reason": "Very specific, memorable price point for a world-famous landmark; good trivia.",
+      "title": "Od května budou povolené svatby ve Stonehenge, obřad vyjde na 365 tisíc korun",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-od-kvetna-budou-povolene-svatby-ve-stonehenge-obrad-vyjde-na-365-tisic-korun-322405"
+    },
+    {
+      "score": 7,
+      "fact": "Američtí vyjednavači sáhli po odvážném plánu: předložili Rusku návrh na proměnu Krymu v luxusní letovisko.",
+      "reason": "Ozvláštní geopolitický detail z měření, který zní jako absurdita, ale je to konkrétní fakt.",
+      "title": "Změníme Krym na luxusní letovisko, nabídli američtí vyjednavači Rusku",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-amerika-zmenime-krym-na-luxusni-letovisko-nabidli-americti-vyjednavaci-rusku-40612432"
+    },
+    {
+      "score": 7,
+      "fact": "Americký pilot se katapultoval poté, co jiný americký letoun chybně zaměřil F-16 u Hormuzského průlivu.",
+      "reason": "Specifické a nezvyklé incident, kde dochází k omylu na straně, která působí v regionu.",
+      "title": "Americkou stíhačku chybně zaměřil jiný americký letoun, připustili vojáci",
+      "source": "ČT24",
+      "category": "world",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/americkou-stihacku-chybne-zameril-jiny-americky-letoun-pripustili-podle-medii-vojaci-380258"
+    },
+    {
+      "score": 7,
+      "fact": "Daniela So Delgadová nastřílela na ME v házené rekordních 22 gólů Turecku.",
+      "reason": "Spevifický sportovní rekord s jasným číslem a jménem.",
+      "title": "Španělská házenkářka So Delgadová nastřílela na ME rekordních 22 gólů Turecku",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/ostatni-spanelska-hazenkarka-so-delgadova-nastrilela-na-me-rekordnich-22-golu-turecku-5593456"
+    },
+    {
+      "score": 7,
+      "fact": "Antonio Koláček ze MUS získal podmínku a soudu zabavili miliony za podvod.",
+      "reason": "Zajímavý český trestní/scénář s neobvyklým jménem (Koláček) a korupčním kontextem.",
+      "title": "Koláček z MUS do vězení nepůjde. Soud mu dal podmínku a zabavil miliony",
+      "source": "ČT24",
+      "category": "cz",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/kolacek-z-mus-do-vezeni-nepujde-soud-mu-dal-podminku-a-zabavil-miliony-380271"
+    },
+    {
+      "score": 7,
+      "fact": "Slavia Pardubice vstřelila neskutečnou čtrnáctou gólovou branku po autovém vhazování.",
+      "reason": "Výkonová statistika je sice pozoruhodná, ale neobsahuje šokující příběh ani jméno",
+      "title": "Kam až chtěl couvat stoper Sparty? diví se Bičík. Slavia znovu použila mocnou zbraň",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://sport.aktualne.cz/fotbal/ceska-liga/kam-az-chtel-couvat-stoper-sparty-divi-se-bicik-slavia-znovu-pouzila-mocnou-zbran/r~aaa293d708258333c701f468fbf63eff/"
+    }
+  ]
+}
