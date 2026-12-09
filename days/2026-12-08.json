@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-08",
+  "generated": "2026-12-09T22:21:50+00:00",
+  "stats": {
+    "fetched": 1359,
+    "that_day": 538,
+    "deduped": 492,
+    "scored": 180,
+    "passed": 70,
+    "kept": 20
+  },
+  "facts": [
+    {
+      "score": 9,
+      "fact": "Slavia Praha překvapivě vyhrála na hřišti Bayernu Mnichov 5:3 v Lize mistrů.",
+      "reason": "Ohromující sportovní výsledek pro český klub, který překvapil celou Evropu.",
+      "title": "Stal se fotbalový zázrak. Slavia vyloupila slavný Bayern Mnichov",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/sport-fotbal-stal-se-fotbalovy-zazrak-slavia-vykradla-slavny-bayern-mnichov-322498"
+    },
+    {
+      "score": 9,
+      "fact": "Francouzský fotbalista Kylian Mbappé dostane seznam pro únos, který policie přerušila.",
+      "reason": "Skvělý příběh s globalně známým jménem a shocujícím rozvojem.",
+      "title": "Mbappé na seznamu pro únos. Unikly bizarní detaily plánu, policie zatýkala",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://sport.aktualne.cz/fotbal/mbappe-na-seznamu-pro-unos-unikly-bizarni-detaily-planu-policie-zatykala/r~aaa2978cbd20dd03a7ea20d7fee68a55/"
+    },
+    {
+      "score": 9,
+      "fact": "Slavia vyloupila slavný Bayern na hřišti v Mnichově 5:3 v Lize mistrů.",
+      "reason": "Opět ten samý šokující výsledek, který bude lákadlem pro publikum.",
+      "title": "Bayern - Slavia 3:5. Hotovo, sešívaní porážejí velkoklub u něj doma",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://sport.aktualne.cz/fotbal/bayern-slavia-jedna-z-nejtezsich-zkousek-pro-sesivane-predstavi-se-v-mnichove/r~aaa29719cdc4ee4621f4269d670f920a/"
+    },
+    {
+      "score": 9,
+      "fact": "Banksy v Londýně odhalil portrét zesnulého herce Michaela Caine z dvou bezbarvých prvků.",
+      "reason": "Slavný umělec + slavný herec + specifický detail díla.",
+      "title": "Banksy vzdal poctu zesnulému herci Michaelu Cainovi portrétem v centru Londýna",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://magazin.aktualne.cz/kultura/umeni/banksy-vzdal-poctu-zesnulemu-herci-michaelu-cainovi-portretem-v-centru-londyna/r~aaa296b204778d3a5838c6f111d59839/"
+    },
+    {
+      "score": 9,
+      "fact": "Hvězda seriálu Cizinka Sam Heughan si zahraje v novém filmu Pán prstenů.",
+      "reason": "Soupravěná mediatní hvězda + globálně známá filmová franšíza = silná křížová spojení.",
+      "title": "Pán prstenů vítá skotskou posilu. Posledního člověka z Temného hvozdu si zahraje hvězda Cizinky",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/kultura-filmy-serialy-pan-prstenu-vita-skotskou-posilu-posledniho-cloveka-z-temneho-hvozdu-si-zahraje-hvezda-cizinky-40611347"
+    },
+    {
+      "score": 9,
+      "fact": "Slavná španělka Monika Absolonová má bratrance Zdeňka, který je řezník a porotce v MasterChef.",
+      "reason": "Nesprávná vazba slavné sportovkyně a kulinářské soutěže, ideální na hádanku.",
+      "title": "Bratranec Moniky Absolonové míří do MasterChefa. Zhodnotil i její vaření",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/revue/spolecnost/bratranec-moniky-absolonove-miri-do-masterchefa-zhodnotil-i-jeji-vareni.A261207_131149_lidicky_nh"
+    },
+    {
+      "score": 8,
+      "fact": "Zemřel bratr legendární Sánshy, diskotékový legendární DJ Pavel Černocký, ve věku 81 let.",
+      "reason": "Smutek, ale s dobrým kontextem vazby na slavnou sestru.",
+      "title": "Zemřel DJ Pavel Černocký (†81), bratr Saxany Černocké. Jejich vztahy byly napjaté",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/celebrity-ceske-celebrity/854499/zemrel-dj-pavel-cernocky-81-bratr-saxany-cernocke-jejich-vztahy-byly-napjate.html"
+    },
+    {
+      "score": 8,
+      "fact": "Jednička draftu NHL McKenna je po nárazu od Tkachuka mimo hru.",
+      "reason": "Konkrétní jméno a kontext zranění hromadně sledovaného hráče.",
+      "title": "Jednička draftu NHL McKenna je po nárazu od Tkachuka a Gudase mimo hru",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/hokej-nhl-jednicka-draftu-nhl-mckenna-je-po-narazu-od-tkachuka-a-gudase-mimo-hru-5593760"
+    },
+    {
+      "score": 8,
+      "fact": "Zemřel Frank Miller, scénárista Batmana, Sin City a režisér filmu 300.",
+      "reason": "Úmrtí legendy popkultury, ctitelé komiksů v cílové skupině to ocení.",
+      "title": "Odešel autor komiksů Frank Miller, podílel se na slavných příbězích o Batmanovi",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://magazin.aktualne.cz/kultura/ve-veku-69-let-zemrel-frank-miller-slavny-autor-sin-city-a-navratu-temneho-rytire/r~aaa29774a454a1426cc225a5df893492/"
+    },
+    {
+      "score": 8,
+      "fact": "Exmanžel Michaely Noskové Jindřich Čanda dostal tři roky vězení za její týrání.",
+      "reason": "Známá celebrity, konkrétní rozsudek a emocionální moment v soudní síni.",
+      "title": "Rozsudek pro ex Noskové Čandu: 3 roky vězení a vysoká pokuta! Zpěvačka propukla v pláč",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/celebrity-ceske-celebrity/854426/rozsudek-pro-ex-noskove-candu-3-roky-vezeni-a-vysoka-pokuta-zpevacka-propukla-v-plac.html"
+    },
+    {
+      "score": 8,
+      "fact": "Somálský rozhodčí Omar Artan bude prvním mimoevropěanem pískającym v soutěži UEFA.",
+      "reason": "Milník v soutěži UEFA s unikátním a pamatovatelným kontextem",
+      "title": "Somálský rozhodčí Artan bude po Superpoháru pískat i zápas Konferenční ligy",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/fotbal-evropska-konferencni-liga-somalsky-rozhodci-artan-bude-po-superpoharu-piskat-i-zapas-konferencni-ligy-5593488"
+    },
+    {
+      "score": 8,
+      "fact": "Soud poprvé po 47 letech zprostil zemřelého disidenta Ivana Martina Jirouse obžaloby za proslov.",
+      "reason": "Památné úprk s přesným rokem a jménem cílem přístupu.",
+      "title": "Soud zprostil Ivana Martina Jirouse obžaloby za proslov z roku 1977",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/domaci-soud-zprostil-ivana-martina-jirouse-obzaloby-za-proslov-z-roku-1977-40612687"
+    },
+    {
+      "score": 8,
+      "fact": "První otevřený evropský jazykový model Prelude 9B vyšel pod českým vedením.",
+      "reason": "Technologická prvořádnost s českým prvkem (Prelude 9B).",
+      "title": "Otevřená evropská AI vzniká pod českým vedením",
+      "source": "ČT24",
+      "category": "cz",
+      "url": "https://ct24.ceskatelevize.cz/clanek/veda/otevrena-evropska-ai-vznika-pod-ceskym-vedenim-380296"
+    },
+    {
+      "score": 8,
+      "fact": "Šéf NATO Mark Rutte odmítl ruský návrh vrátit hranice aliance do roku 1997.",
+      "reason": "Konkrétní rok (1997) a jasná odmítnutí specifického návrhu vytváří jasný a ověřitelný fakt.",
+      "title": "Moskva chce vrátit NATO do doby před vstupem Česka. Šéf aliance: Nepřijatelné!",
+      "source": "Blesk",
+      "category": "world",
+      "url": "https://www.blesk.cz/clanek/zpravy-svet-valka-na-ukrajine/854496/moskva-chce-vratit-nato-do-doby-pred-vstupem-ceska-sef-aliance-neprijatelne.html"
+    },
+    {
+      "score": 8,
+      "fact": "Ruský ministr sportu označil finské odmítnutí curlingové reprezentace za čistokrevný nacismus.",
+      "reason": "Silné citace a vzácná kombinace sportovního šumu s ruštým popisem.",
+      "title": "„Čistokrevný nacismus.“ Moskva nerozdýchala rozhodnutí Finska nevpustit ruské curlingové juniory na MS",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-cistokrevny-nacismus-moskva-kritizuje-finsko-za-rozhodnuti-nevpustit-ruske-curlingove-juniory-na-ms-40612761"
+    },
+    {
+      "score": 8,
+      "fact": "Ulrich Siegmund, první premiér z AfD, obsadil vedlejší pozici někdejšího neonacisty.",
+      "reason": "Skandální personální kolize a historicky první úřad v SPD-V-AfD koalici.",
+      "title": "Tabu padlo. První premiér z AfD si vzal do úřadu někdejšího neonacistu",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-stredni-evropa-tabu-padlo-prvni-premier-z-afd-si-bere-do-uradu-nekdejsiho-neonacistu-322467"
+    },
+    {
+      "score": 8,
+      "fact": "Devět zubrů zapadl po krk do bažiny a vyžadovalo to zásah devíti hasičských jednotek.",
+      "reason": "Vizuálně silný a trochu absurdní příběh, ideální na 'vítejte v přírodě'.",
+      "title": "FOTO: Vypadali jako ďáblové. Devět divokých zubrů zapadlo po krk do bažiny v Polsku",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-foto-polsti-hasici-zachranovali-zubry-po-krk-utopene-v-bazine-40612716"
+    },
+    {
+      "score": 8,
+      "fact": "Starosta Cannes David Lisnard by ve druhém kole prezidentských voleb podle průzkumů porazil Marinu Le Pen.",
+      "reason": "Surprising result (local mayor beating major political figure via poll), clear name answer.",
+      "title": "Starosta Cannes by v druhém kole prezidentských voleb porazil Le Penovou",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/starosta-cannes-by-v-druhem-kole-prezidentskych-voleb-porazil-le-penovou/r~aaa29f867c7e04b79597b81cab3b943d/"
+    },
+    {
+      "score": 8,
+      "fact": "Andrej Babiš přivezl vietnamskému premiérovi do Hanoje láhev plzeňského piva.",
+      "reason": "Konkrétní česká politická figura a lehký, vizuální detail, který si lidé zapamatují.",
+      "title": "Babiš do Hanoje přivezl plzeňské pivo, prezident hospodářské komory zpíval s Vietnamci",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/cesko-a-vietnam-se-dohodly-na-posileni-spoluprace-babis/r~aaa291130fed95149a49bb8a4446f547/"
+    },
+    {
+      "score": 8,
+      "fact": "Zelenskyj odmítl označit Trumpa za svého přítele v rozhovoru s The Telegraph.",
+      "reason": "Citát slavné osobnosti s jasným emocionálním nábojem a konfrontací.",
+      "title": "Zelenskyj odmítl nazvat Trumpa přítelem",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-zelenskyj-odmitl-nazvat-trumpa-pritelem-322410"
+    }
+  ]
+}
