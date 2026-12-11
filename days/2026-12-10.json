@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-10",
+  "generated": "2026-12-11T00:02:55+00:00",
+  "stats": {
+    "fetched": 1287,
+    "that_day": 633,
+    "deduped": 555,
+    "scored": 180,
+    "passed": 65,
+    "kept": 20
+  },
+  "facts": [
+    {
+      "score": 9,
+      "fact": "Muž volal na linku 158 více než 170krát, často přímo z policejní budovy, za pokutu.",
+      "reason": "Absurdní a konkrétní příběh s vysokým čílem a absurdními detaily.",
+      "title": "Na linku 158 volal víc než 170krát, někdy přímo z policejní budovy. Dostal rekordní pokutu",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/krimi-na-linku-158-volal-vic-nez-170krat-nekdy-primo-z-policejni-budovy-dostal-rekordni-pokutu-40610086"
+    },
+    {
+      "score": 8,
+      "fact": "Ve věku 81 let zemřel skladatel Don McLean, autor hitu American Pie.",
+      "reason": "Smrt známé celebrity s konkrétním věkem je solidní quiz fakt.",
+      "title": "Zemřel americký zpěvák Don McLean, autor hitu American Pie",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/kultura-zemrel-americky-zpevak-don-mclean-autor-hitu-american-pie-322686"
+    },
+    {
+      "score": 8,
+      "fact": "Indický premiér Naréndra Módí zahájil svou první návštěvu Česka a setkal se s Babišem.",
+      "reason": "Historická (první) návštěva světového lídra v ČR s konkrétním jménem a místem.",
+      "title": "Indický premiér poprvé v Praze: Setkal se s Babišem, v pátek zamíří na Hrad",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/zpravy-politika/854586/indicky-premier-poprve-v-praze-setka-se-s-babisem-i-pavlem.html"
+    },
+    {
+      "score": 8,
+      "fact": "V Safari Parku uspali šimpanzici Susi, která byla nejstarší a žila přes 60 let.",
+      "reason": "Emoční zvířecí příběh s konkrétním jménem a věkem, typický pro kvíz.",
+      "title": "Safari Park nechal uspat nejstarší členku skupiny šimpanzů, bylo jí přes 60 let",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/hradec-kralove/zpravy/safari-park-dvur-kralove-uspat-simpanz-susi.A261210_181106_hradec-zpravy_ba"
+    },
+    {
+      "score": 8,
+      "fact": "Vítkem SuperStar se stal učitel matematiky a fyziky Filip Kaleta, který psal písně pro Mirai a Evu Burešovou.",
+      "reason": "Neobvyklý profesní past vítěze (matematik) a píseň pro známé celebrity.",
+      "title": "Psal písně pro Mirai i Evu Burešovou. Kdo je vítěz letošní SuperStar Filip Kaleta",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/revue/spolecnost/psal-pisne-pro-mirai-i-evu-buresovou-kdo-je-vitez-letosni-superstar-filip-kaleta.A261209_144953_lidicky_hrat"
+    },
+    {
+      "score": 8,
+      "fact": "Kylian Mbappé překonal gólový rekord Lionela Messiho v dresu Realu Madrid.",
+      "reason": "Klíčové sportovní milníky s jasným jménem a kontextem",
+      "title": "Skvělý Mbappé zdeptal Arsenal. Klenot Realu překonal Messiho, jeho sólo ohromilo i Haalanda",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/fotbal-liga-mistru-skvely-mbappe-zdeptal-arsenal-klenot-realu-prekonal-messiho-jeho-solo-ohromilo-i-haalanda-5594272"
+    },
+    {
+      "score": 8,
+      "fact": "Ministr Boris Šťastný se oponenta v Motoristách opustil ve veřejnosti, že je \"jako Red Bull\".",
+      "reason": "Ironický a humoristický detail z české politiky, skvělý na paměť.",
+      "title": "Napětí mezi Šťastným a Turkem. Řekl jsem jen, že je jako Red Bull, říká ministr",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-napeti-mezi-stastnym-a-turkem-rekl-jsem-jen-ze-je-jako-red-bull-rika-ministr-322573"
+    },
+    {
+      "score": 8,
+      "fact": "Slovan Bratislava podlehl 0:3 a připsal si čtrnáctou porážku v historii Ligy mistrů.",
+      "reason": "Směsicí zážitkový zážitek s konkrétním číslem, pobavený fanoušci v Česku znají.",
+      "title": "Vraťte nám vstupné! Slovan schytal další výprask a přepsal rekord Ligy mistrů",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/fotbal-liga-mistru-vratte-nam-vstupne-slovan-schytal-dalsi-vyprask-a-prepsal-rekord-ligy-mistru-5594198"
+    },
+    {
+      "score": 8,
+      "fact": "Čeští biologové objevili lidského střevního parazita u obří krys na Papui Nové Guineji.",
+      "reason": "Záhadná vědecká zpráva s překvapujícím hostatelem, ideální na \"wow\" faktor.",
+      "title": "Vědci z Česka objevili lidského střevního parazita v obřích krysách na Papui-Nové Guineji",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/veda-skoly-vedci-z-ceska-objevili-lidskeho-strevniho-parazita-v-obrich-krysach-na-papui-nove-guineji-40612680"
+    },
+    {
+      "score": 8,
+      "fact": "Trump na Chanuce ocenil izraelského instalatéra, který pomohl překazit únos letadla.",
+      "reason": "Konkrétní osoba (Yaniv Hayoun) a nečekaná kombinace Trumpa s instalatérem.",
+      "title": "„Miluji instalatéry.“ Trump na oslavě Chanuky ocenil Izraelce, který pomohl překazit únos letadla",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/miluji-instalatery-trump-na-oslave-chanuky-ocenil-izraelce-ktery-pomohl-prekazit-unos-letadla/r~aaa2999988b7024a51f42c9c4aa2df49/"
+    },
+    {
+      "score": 8,
+      "fact": "Putin zapomenul slova ruské hymny během své tradiční debaty s národem.",
+      "reason": "Vtipná a trapná situace s velkým jménem, ideální pro humoristickou otázku.",
+      "title": "VIDEO: Putin chtěl Rusy povzbudit hymnou. Její slova však v paměti lovil marně",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/putin-chtel-rusy-povzbudit-hymnou-jeji-slova-vsak-v-pameti-hledal-marne.A261210_180509_zahranicni_kha"
+    },
+    {
+      "score": 8,
+      "fact": "Maledivy čeká tropická bouře, která je zasáhne poprvé za zhruba 150 let.",
+      "reason": "Silné číslo '150 let' a vzácný meteorologický jev, ideální na klasické kvízové otázky.",
+      "title": "Maledivy zasáhne poprvé za 150 let tropická bouře",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-maledivy-zasahne-poprve-za-150-let-tropicka-boure-322640"
+    },
+    {
+      "score": 8,
+      "fact": "Útoky pomocí umělé inteligence užíjaly nejméně 17 států USA a podaly žádosti za zemřelé lidi.",
+      "reason": "Moderní téma (AI) s konkrétním číslem (17 států) a zvláštním detailem (zhledáni podání za mrtvé).",
+      "title": "Útoky AI zasáhly systémy podpory v nezaměstnanosti nejméně v 17 státech USA",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-utoky-ai-zasahly-systemy-podpory-v-nezamestnanosti-nejmene-v-17-statech-usa-322610"
+    },
+    {
+      "score": 8,
+      "fact": "Šéf ruské rozvědky Naryškin navrhl vrátit Dzeržinského sochu do centra Moskvy.",
+      "reason": "Konkrétní a historicky vzdorický fakt s jasným jménem a lokalitou, ideální na 'víte, že...'",
+      "title": "Šéf ruské rozvědky navrhl vrátit Dzeržinského pomník do centra Moskvy",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-sef-ruske-rozvedky-navrhl-vratit-dzerzinskeho-pomnik-do-centra-moskvy-40613061"
+    },
+    {
+      "score": 8,
+      "fact": "Trumpův zeť Witkoff a Rusové zvažovali luxusní letovisko na Krymu, prý jej Rusové zesměšňovali.",
+      "reason": "Skandální obvinění z dopadové haneby, sexy jméno a konkrétní místo, typicky 'vry' citát.",
+      "title": "Trumpův zeť se prý „hroutí“, Rusové se mu smějí. A plán na luxusní letovisko na Krymu!",
+      "source": "Blesk",
+      "category": "world",
+      "url": "https://www.blesk.cz/clanek/zpravy-svet-valka-na-ukrajine/854518/trumpuv-zet-se-pry-hrouti-rusove-se-mu-smeji-a-plan-na-luxusni-letovisko-na-krymu.html"
+    },
+    {
+      "score": 7,
+      "fact": "Tragédie ve třinácti letech inspirovala Dona McAleana ke skladbě American Pie.",
+      "reason": "Zajímavý osobní detail o slavném skladateli.",
+      "title": "Zemřel Don McLean. Tragédie, která ho zasáhla ve třinácti letech, mu později přinesla světovou slávu",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://magazin.aktualne.cz/don-mclean-zemrel-tragedie-ktera-ho-zasahla-ve-trinacti-letech-mu-pozdeji-prinesla-svetovou-slavu/r~aaa29ff972aca88ad5b943b643d3491d/"
+    },
+    {
+      "score": 7,
+      "fact": "Historik Aleš Seifert se v únoru stane novým ředitelem Národní galerie Praha na šest let.",
+      "reason": "Konkrétní jmenování známé osobnosti na klíčovou kulturní pozici.",
+      "title": "Seifert nastoupí do čela Národní galerie Praha v únoru, oznámil Klempíř",
+      "source": "ČT24",
+      "category": "cz",
+      "url": "https://ct24.ceskatelevize.cz/clanek/kultura/klempir-predstavuje-budouciho-reditele-narodni-galerie-seiferta-380368"
+    },
+    {
+      "score": 7,
+      "fact": "Ministerstvo zdravotnictví plánuje uzavřít 27 ze 83 porodnic v ČR a změny se dotknou všech krajů.",
+      "reason": "Konkrétní číslo a aktuální debata, která se týká běžných lidí.",
+      "title": "Vojtěch nastínil reformu porodnic. Kuba tvrdí, že 27 má skončit",
+      "source": "ČT24",
+      "category": "cz",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/ministerstvo-planuje-uzavrit-27-porodnic-z-83-rekl-hejtman-kuba-380361"
+    },
+    {
+      "score": 7,
+      "fact": "Novým šéfem F1 týmu Aston Martin se od ledna stal Jonathan Wheatley.",
+      "reason": "Konkrétní personální změna ve sportovním světě s jasným jménem.",
+      "title": "Šéfem týmu formule 1 Aston Martin bude Wheatley",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/moto-formule-1-sefem-tymu-formule-1-aston-martin-bude-wheatley-5594417"
+    },
+    {
+      "score": 7,
+      "fact": "FIFA zrušila kontroverzní Cenu míru kvůli politickému tlaku od Trumpa.",
+      "reason": "Zajímavý konflikt mezi sportem a politikou, ale odpověď je poměrně obecná.",
+      "title": "Ostuda ve FIFA. Infantinova „Cena míru“ končí kvůli Trumpovi raději v šuplíku",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/ostuda-ve-fifa-infantinova-cena-miru-konci-kvuli-trumpovi-radeji-v-supliku.A261210_175827_zahranicni_remy"
+    }
+  ]
+}
