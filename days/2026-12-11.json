@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-11",
+  "generated": "2026-12-12T00:27:42+00:00",
+  "stats": {
+    "fetched": 1135,
+    "that_day": 578,
+    "deduped": 517,
+    "scored": 180,
+    "passed": 70,
+    "kept": 20
+  },
+  "facts": [
+    {
+      "score": 10,
+      "fact": "Andrej Babiš před Modi nasadil turban.",
+      "reason": "Český politik v netradičním oblečení, silný vizuál pro kvíz.",
+      "title": "FOTO: Babiš se před večeří s Módím oblékl do indického oděvu, na hlavě měl turban",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/domaci-foto-babis-se-pred-veceri-s-modim-oblekl-do-indickeho-odevu-na-hlave-mel-turban-40613367"
+    },
+    {
+      "score": 9,
+      "fact": "Premiér Modi během návštěvy v Česku nasadil turban.",
+      "reason": "Vizuálně zajímavý moment s konkrétním jménem politiků.",
+      "title": "Pavel přijal na Hradě premiéra Indie. Babiš před Módím nasadil turban",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/zpravy-politika/854676/pavel-prijme-lidra-nejlidnatejsi-zeme-sveta-na-hrade-premier-indie-modi.html"
+    },
+    {
+      "score": 9,
+      "fact": "Šaty princezny Diany propukly za 161 milionů korun, Sotheby’s čekala jen 7 milionů.",
+      "reason": "Rekordní cena za módní kousek s velkým číslem a slabým očekáváním.",
+      "title": "Černý sexy model princezny Diany (†36) zlomil rekord: Šaty pomsty za 161 milionů!",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/celebrity-kralovske-rodiny/854667/cerny-sexy-model-princezny-diany-36-zlomil-rekord-saty-pomsty-za-161-milionu.html"
+    },
+    {
+      "score": 9,
+      "fact": "KIRKBI, rodina vlastníků Lema, převezme plnou kontrolu nad Merlin Entertainments (Madame Tussauds).",
+      "reason": "Řádná korporátní zpráva: Lego vs. Madame Tussauds, vzájemné spojení dvou ikonických značek.",
+      "title": "Lunaparky i Madame Tussauds. Rodina majitelů Lega převezme plnou kontrolu",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/ekonomika/zahranicni/rodina-majitelu-lega-prevezme-plnou-kontrolu-nad-provozovatelem-zabavnich-parku.A261211_172225_zahranicni_tmps"
+    },
+    {
+      "score": 9,
+      "fact": "Hacker zveřejnil pasy Harryho, Meghan a Blaira, úřady ověřují jejich pravost.",
+      "reason": "Specific named celebrities (Harry, Meghan, Blair) involved in a cyber-mystery story.",
+      "title": "Meghan, Harry či Blair. Hacker zveřejnil pasy slavných, úřady ověřují jejich pravost",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/britanie-vysetruje-zavere-data-pasy-vizove-zadosti-miliony-lidi-kyberbezpecnost.A261211_143621_zahranicni_dtt"
+    },
+    {
+      "score": 9,
+      "fact": "V japonské zoo zemřelo virální makak Punch, který nosil plyšáka.",
+      "reason": "Smrt slavného internetového zvířete, citlivý a emotivní téma pro diváky.",
+      "title": "V japonské zoo uhynulo 16měsíční mládě makaka Punch, které našlo druhý domov v náručí plyšáka",
+      "source": "iROZHLAS",
+      "category": "world",
+      "url": "https://www.irozhlas.cz/zpravy-svet/v-japonske-zoo-uhynulo-16mesicni-mlade-makaka-punch-ktere-naslo-druhy-domov-v_2612111213_cen"
+    },
+    {
+      "score": 8,
+      "fact": "Jiří Hanke byl jediným Čechem, který kdy hrál za Barcelonu.",
+      "reason": "Úniková trivia (superlativ) o slavném českém fotbalistovi.",
+      "title": "Jediný Čech v Barce byl hrdina, ale rád si i šplhnul. Drda ho vyškrtl z Němé barikády",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://sport.aktualne.cz/fotbal/jediny-cech-v-barcelone-byl-hrdina-ale-i-splhoun-drda-ho-vys/r~aaa29071c37217066bbd8fe2fa59faf3/"
+    },
+    {
+      "score": 8,
+      "fact": "Dolph Lundgren vysvětlil, že Sylvester Stallone o něj na natáčení Rockyho zuřil.",
+      "reason": "Hollywood legend making a specific, funny, and relatable claim about a movie star icon.",
+      "title": "Stallone to ode mě schytal, vzpomínal v Praze na natáčení Rockyho Dolph Lundgren",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/kultura/film-televize/dolph-dundgren-noc-s-legendou-ivan-drago-rocky-stallone.A261211_105253_liberec-zpravy_jape"
+    },
+    {
+      "score": 8,
+      "fact": "Dolph Lundgren přijel do Prahy po 33 letech.",
+      "reason": "Slavnostní návrat hvězdy (Rocky) s konkrétním časovým odstupem.",
+      "title": "Dolph Lundgren po 33 letech přijel do Prahy. Herec s IQ přes 160 bude vzpomínat na Rockyho",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://magazin.aktualne.cz/kultura/film/dolph-lundgren-po-33-letech-prijel-do-prahy-herec-s-iq-pres-160-bude-vzpominat-na-rockyho/r~aaa291cb5a44cf82455c650d6f234236/"
+    },
+    {
+      "score": 8,
+      "fact": "Slavný opičák Punch, který se proslavil s plyšákem, zemřel v tokijské zoo.",
+      "reason": "Smutné, ale emotivní ukončení virálního příběhu známé opičky.",
+      "title": "Tokijská zoo oznámila zdrcující zprávu: Malý opičák Punch zemřel!",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/zpravy-krimi/854692/tokijska-zoo-oznamila-zdrcujici-zpravu-maly-opicak-punch-zemrel.html"
+    },
+    {
+      "score": 8,
+      "fact": "Zemřel Don McLean, autor hitu American Pie, ve věku 81 let.",
+      "reason": "Úmrtí autora hymny skladby, která je známá díky nahrávce Paula Bobka.",
+      "title": "Zemřel autor megahitu, který přezpívala Madonna i Pavel Bobek. Dojemný konec jen pár týdnů před turné",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/celebrity-svetove-celebrity/854691/zemrel-autor-megahitu-ktery-prezpivala-madonna-i-pavel-bobek-dojemny-konec-jen-par-tydnu-pred-turne.html"
+    },
+    {
+      "score": 8,
+      "fact": "Filip Novák na mněhonický duel pašoval dres Mohameda Salaha v baťohu.",
+      "reason": "Konkrétní, vizuálně zajímavý detail z života známého fotbalisty, který se dobře ptá.",
+      "title": "Dres Salaha pašoval v baťohu. Emočně bylo náročné se vrátit, přiznal Novák",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/fotbal-evropska-konferencni-liga-dres-salaha-pasoval-v-batohu-emocne-bylo-narocne-se-vratit-priznal-novak-5594849"
+    },
+    {
+      "score": 8,
+      "fact": "Babiš držel deštník nad hlavou indického premiéra při přivítání v Praze.",
+      "reason": "Konkrétní politický výstřelek (gaffe) s jasným vizuálním nádechem.",
+      "title": "„To dokáže jen skvělý chlap.“ Indové chválí Babiše, překvapil je nečekaným gestem",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://zpravy.aktualne.cz/domaci/to-dokaze-jen-skvely-chlap-indove-chvali-babise-prekvapil-je-necekanym-gestem/r~aaa29998f8aa2b7be7fc257f7435e84e/"
+    },
+    {
+      "score": 8,
+      "fact": "Herec se rok učil hru na dudy pro nově nastudovanou Strakonického dudáka v Plzni.",
+      "reason": "Odolný fakt s konkrétním časovým údajem a spojnicí herce a dudáka.",
+      "title": "V Plzni oprášili Strakonického dudáka. Herec se kvůli němu rok učil na dudy",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/kultura-strakonicky-dudak-divadlo-jk-tyla-322746"
+    },
+    {
+      "score": 8,
+      "fact": "Zemřela nejstarší člověk na světě Ethel Caterhamová, která odešla z tétoho světa ve věku 117 let.",
+      "reason": "Mileston a zajímavý věk, který si lidé výborně zapamatují.",
+      "title": "Ve věku 117 let zemřela Britka považovaná za nejstaršího člověka na světě",
+      "source": "ČT24",
+      "category": "world",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/ve-veku-117-let-zemrela-britka-povazovana-za-nejstarsiho-cloveka-na-svete-380412"
+    },
+    {
+      "score": 8,
+      "fact": "Bill Gates kritizoval Trumpovu intervenci ve znovujmenování Jensena Huanga do čela Nvidie.",
+      "reason": "Dvě velké celebrity (Gates, Trump) v konfliktu o technologického CEO, silný příběh.",
+      "title": "Bill Gates kritizuje Trumpovu roli ve znovujmenování Huanga do čela Nvidie",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-bill-gates-kritizuje-trumpovu-roli-ve-znovujmenovani-huanga-do-cela-nvidie-322759"
+    },
+    {
+      "score": 8,
+      "fact": "Při lovu utečeného tygra v indické zoo pomáhaly dvě speciálně vycvičené slony.",
+      "reason": "Vizualitní a neobvyklý příběh (sloni loví tygra), klasický 'viral animal story'.",
+      "title": "Video: Indům ze zoo utekl tygr. S jeho naháněním pomáhají i sloni",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-video-indicke-mesto-honi-tygra-s-patranim-pomahaji-vycviceni-sloni-322742"
+    },
+    {
+      "score": 8,
+      "fact": "Firmám jako Pepsi či UniCredit se podařilo zůstat na ruském trhu.",
+      "reason": "Překvapivý byznys fakt o zvládnutí sankcí pomocí obcházejících entit.",
+      "title": "Známé firmy, které dál vydělávají v Rusku. Jejich zboží dobře znáte i z Česka",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/krvava-dan-za-zisk-ktere-zapadni-firmy-zivi-ruskou-valecnou-masinerii-pusobi-i-v-cesku/r~aaa2936807b715bff49a12fe9b8949e4/"
+    },
+    {
+      "score": 7,
+      "fact": "Zemřela nejstarší žena na světě, Britka, ve věku 117 let.",
+      "reason": "Univerzální téma s konkrétním věkem, ale chybí jméno.",
+      "title": "Zemřel nejstarší žijící člověk na světě. Žena z Británie se dožila 117 let",
+      "source": "iROZHLAS",
+      "category": "cz",
+      "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/zemrel-nejstarsi-zijici-clovek-na-svete-zena-z-britanie-se-dozila-117-let_2612112337_tez"
+    },
+    {
+      "score": 7,
+      "fact": "Křetínský se stal předsedou West Hamu a zvýшил podíl na 46 %.",
+      "reason": "Konkrétní česká postava na vrcholu slavného zahraničního klubu.",
+      "title": "Utrápený West Ham převzal Křetínský. V dopise fandům zmiňuje Mikloška i Řepku",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/fotbal-premier-league-kretinsky-vladne-west-hamu-transakce-dokonceny-oznamuje-klub-5595082"
+    }
+  ]
+}
