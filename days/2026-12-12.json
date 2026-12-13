@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-12",
+  "generated": "2026-12-13T22:53:19+00:00",
+  "stats": {
+    "fetched": 994,
+    "that_day": 394,
+    "deduped": 353,
+    "scored": 180,
+    "passed": 79,
+    "kept": 20
+  },
+  "facts": [
+    {
+      "score": 9,
+      "fact": "Úřadujícího kanonýra Josefa Bicana komunistický režim po skončení kariéry donutil chodit na pomocné dělnické práce.",
+      "reason": "Slavná postava + nečekaný kontrast mezi sportovní slávou a ponižujícíprací.",
+      "title": "Spoluhráči Bicana velebili: Dal čtyři góly, vyhrálo se a všichni jsme byli slavní",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://sport.aktualne.cz/fotbal/spoluhraci-bicana-velebili-dal-ctyri-goly-vyhralo-se-a-vsichni-jsme-byli-slavni/r~aaa292ce22587c69026ec85b6e42b0fa/"
+    },
+    {
+      "score": 9,
+      "fact": "V Německu policie chytila na radarové pasti řidiče převléčeného do mikulášského hávu.",
+      "reason": "Vtipný a nečekaný požehnaný příběh, ideální na rychlou otázku.",
+      "title": "V radarové pasti v Německu uvázl Mikuláš. Dopravní policisté mu přestupek neprominou",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/koktejl-v-radarove-pasti-v-nemecku-uvazl-mikulas-dopravni-policiste-mu-prestupek-neprominou-40613467"
+    },
+    {
+      "score": 9,
+      "fact": "Británie plánuje zakázat prodej koší na máslo spolu s noži.",
+      "reason": "Absurdní detail, lehká témata, 'to není Monty Python', ideální kvízková otázka",
+      "title": "To není Monty Python. Británie chce po nožích na máslo i zákaz kuší",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/to-neni-monty-python-britanie-chce-po-nozich-na-maslo-i-zakaz-kusi/r~aaa2936c3a6d31978f506d686ad0253f/"
+    },
+    {
+      "score": 9,
+      "fact": "Andrej Babiš v Indii uvedení turbanem zaujal jako gesto solidarity.",
+      "reason": "Ceský politik v raritní ne?ekávané akci s konkrétním rekvizitem.",
+      "title": "Odvážné gesto, které splnilo účel. Babiš turbanem a deštníkem zaujal v Indii",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-odvazne-gesto-ktere-splnilo-ucel-babis-turbanem-a-destnikem-zaujal-v-indii-322782"
+    },
+    {
+      "score": 9,
+      "fact": "Belgická psychiatrka Jessica Lanciniová utekla z vězení díky výměně šatů s dospívající dcerou.",
+      "reason": "Zlomovrůstky, výměna oblečení s dcerou a útěk z vězení je unikátní a šokující příběh.",
+      "title": "Psychiatrička uvězněná za vraždu si vyměnila šaty s dcerou a utekla z vězení",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-vymenila-si-obleceni-s-dcerou-a-utekla-z-vezeni-belgicanku-hleda-cela-evropa-322781"
+    },
+    {
+      "score": 9,
+      "fact": "Robert Fico na nočním jednání vlády přirovnal kritizované kolegu k „netvorovi v ženské sukni“.",
+      "reason": "Konkrétní a šokující citát českého posluchače přitahujícího pozornost k slovenskému premiérovi.",
+      "title": "Bouřlivé noční jednání na Slovensku. Netvor v ženské sukni, křičel Fico",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-bourlive-nocni-jednani-na-slovensku-netvor-v-zenske-sukni-kricel-fico-322780"
+    },
+    {
+      "score": 8,
+      "fact": "Čeští florbalisté ve finále mistrovství světa po porážce domácích Finů 4:3 v prodloužení.",
+      "reason": "Velká sportovní událost s dramatickým výrazem, vysoce zapamatovatelná.",
+      "title": "Čeští florbalisté budou ve finále mistrovství světa. V semifinále porazili domácí Finy 4:3 v prodloužení",
+      "source": "iROZHLAS",
+      "category": "cz",
+      "url": "https://www.irozhlas.cz/sport/ostatni-sporty/fllorbal-cesko-finsko-mistrovstvi-sveta_2612121831_bvo"
+    },
+    {
+      "score": 8,
+      "fact": "Slavná baby groupie Sable Starr přiznala, že s rockovými hvězdami chodila do postele již od svých 12 let.",
+      "reason": "Konkrétní celebrity, šokující věk a pikantní příběh z historie rocku.",
+      "title": "SEX, STORY, ROKENROL: Baby groupie Sable Starr spala s rockovými esy už od svých dvanácti let",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/kultura-hudba-sex-story-rokenrol-baby-groupie-sable-starr-spala-s-rockovymi-esy-uz-od-svych-dvanacti-let-40613400"
+    },
+    {
+      "score": 8,
+      "fact": "Před 85 lety bránilo britský Hongkong před Japonsky i nenační, vč. Josefa Bidana a Čechoslováka Karla Tomése.",
+      "reason": "Ístnejvícní historie, spojitekt české historie s druhou světovou válkou a exotickou lokalitou.",
+      "title": "Pod japonskou palbou. Před 85 lety bránili Hongkong i Čechoslováci",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://zpravy.aktualne.cz/domaci/pod-japonskou-palbou-pred-85-lety-branili-hongkong-i-cechoslovaci/r~aaa29723308acabb6f0564bb84df9af6/"
+    },
+    {
+      "score": 8,
+      "fact": "17letý odchovanec Slavie Matouš Srb se může na jihu Hověním zájezdem do Bayernu.",
+      "reason": "Šokující evoluce mládě z 2. ligy do áčka Bayernu",
+      "title": "Odchovanec Slavie mezi hvězdami Bayernu! Vezme ho Kompany na duel v Hoffenheimu?",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/fotbal-bundesliga-odchovanec-slavie-mezi-hvezdami-bayernu-vezme-ho-kompany-na-duel-v-hoffenheimu-5595138"
+    },
+    {
+      "score": 8,
+      "fact": "Elektrická divize Harley-Davidson s názvem LiveWire požádala o bankrotovou ochranu.",
+      "reason": "Zajímavý pád velké značky v konkrétním segmentu, čtenáře pobaví a informuje.",
+      "title": "Elektrický sen Harley-Davidsonu končí fiaskem. Značka LiveWire žádá o bankrotovou ochranu",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://zpravy.aktualne.cz/ekonomika/auto/technika-a-design/elektricky-sen-harley-davidsonu-konci-fiaskem-znacka-livewire-zada-o-ochranu-pred-bankrotem/r~aaa294632bb393d39f1c203e9f8dd993/"
+    },
+    {
+      "score": 8,
+      "fact": "U Postoloprt našli při výstavbě lidskou nohu, historik mluví o masové vraždě vojáků.",
+      "reason": "Šokující archeologický nález s makabrárním detailem (noha) a historickým kontextem.",
+      "title": "Po válce vraždila zejména armáda, žádný divoký odsun, říká historik Groman",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-bylo-to-planovane-nikoliv-divoky-odsun-rika-o-povalecnych-masakrech-groman-321077"
+    },
+    {
+      "score": 8,
+      "fact": "Dvojnásobný mistr světa Emerson Fittipaldi, který přežil éru smrti ve F1, nedávno zemřel.",
+      "reason": "Odhodání legendárnípostavy s osobním příběhem, který lze dobře quizzovat.",
+      "title": "Idol Fittipaldi slaví. Ve formuli přežil éru smrti, Česko ho miluje dodnes",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/sport-jezdis-jako-fittipaldi-ve-formuli-prezil-eru-smrti-ted-slavi-osmdesat-322734"
+    },
+    {
+      "score": 8,
+      "fact": "Daniel Křetínský se po koupi 46% podílů stal novým předsedou představenstva West Hamu.",
+      "reason": "Překvapivý tuzemský miliardář přebírá anglický fotbalový klub,",
+      "title": "Utrápený West Ham převzal Křetínský. V dopise fandům zmiňuje Mikloška i Řepku",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/fotbal-premier-league-kretinsky-vladne-west-hamu-transakce-dokonceny-oznamuje-klub-5595082"
+    },
+    {
+      "score": 8,
+      "fact": "Výsledek střetů vlády s presidentem Pavlem za první rok zní jako sportovní skóre 4:2.",
+      "reason": "Konkrétní číslo a sportovní analogie vytvoří jasnou kvízkovou otázku.",
+      "title": "Střety vlády s Pavlem skončily po prvním roce 4:2",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/domaci-strety-vlady-s-pavlem-skoncily-po-prvnim-roce-4-2-40613320"
+    },
+    {
+      "score": 8,
+      "fact": "Richard Genzer přiznal, že zadržel nepatrný šediv Ringo Krala z Velkovy mu je.",
+      "reason": "Výběr z veřejných osobností s řádným nezvládnutým výstrahou na skladbě.",
+      "title": "Přiznání porotce StarDance: Richard Genzer (59) ukradl obraz Ringo Čecha!",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/celebrity-stardance/854735/priznani-porotce-stardance-richard-genzer-59-ukradl-obraz-ringo-cecha.html"
+    },
+    {
+      "score": 8,
+      "fact": "Karel Svoboda napsal muzikál Monte Cristo pro svou milenku Leonu Machálkovou.",
+      "reason": "Pikantní osobní příběh dvou slavných tváří za kulisami.",
+      "title": "Tajemství muzikálu Monte Cristo: Svoboda ho napsal pro milenku",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/celebrity-ceske-celebrity/854402/tajemstvi-muzikalu-monte-cristo-svoboda-ho-napsal-pro-milenku.html"
+    },
+    {
+      "score": 8,
+      "fact": "Carles Puigdemont se po devíti letech exilu v Belgii vrátil do Španělska.",
+      "reason": "Slavná postava, konkrétní číslo let a překvapivý návrat bez zatčení",
+      "title": "Lídr katalánských separatistů se po letech vrátil do vlasti, už mu nehrozí zatčení",
+      "source": "ČT24",
+      "category": "world",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/lidr-katalanskych-separatistu-se-po-letech-vratil-do-vlasti-uz-mu-nehrozi-zatceni-380420"
+    },
+    {
+      "score": 8,
+      "fact": "Osmdesátidvouletá francouzská důchodkyně se díky hře GTA VI stala slávou domova pro seniory.",
+      "reason": "Hra na internetu, důchodkyně hrála GTA, návykovost hry – příjemný prvek s moderním dobovým kontextem.",
+      "title": "Důchodce pohltila hra plná násilí, drog a sexu. Je to skvěle udělané, říkají",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-duchodce-pohltila-hra-plna-nasili-drog-a-sexu-je-to-skvele-udelane-rikaji-322708"
+    },
+    {
+      "score": 8,
+      "fact": "Polská dívka žila 27 let izolovaná v pokoji, sousedům rodiče tvrdili, že se ztratila.",
+      "reason": "Šokující příběh s jedním číslem jako klíčovou odpovědí, dostane diváky.",
+      "title": "Rodiče ji 27 let drželi v jedné místnosti, sousedům tvrdili, že se ztratila",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/polskem-hybe-pripad-zeny-ktera-byla-27-let-zavrena-v-byte-svych-rodicu/r~aaa299b5ecb2ce2431f29e181a7cef5a/"
+    }
+  ]
+}
