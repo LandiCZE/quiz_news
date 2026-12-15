@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-14",
+  "generated": "2026-12-15T03:29:25+00:00",
+  "stats": {
+    "fetched": 1002,
+    "that_day": 639,
+    "deduped": 556,
+    "scored": 180,
+    "passed": 44,
+    "kept": 20
+  },
+  "facts": [
+    {
+      "score": 9,
+      "fact": "Slovenský premiér Fico nazval ministryni Kolíkovou „netvorem v ženské sukni“.",
+      "reason": "Konkrétní český/slovenský politik v šokující a vulgární výpovědi.",
+      "title": "„Netvor v ženské sukni.“ Fico šokoval projevem, mluví se o začátku jeho konce",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/slovensko-robert-fico-projev-maria-kolikova-netvor-v-zenske-sukni-parlament.A261214_091512_zahranicni_kha"
+    },
+    {
+      "score": 8,
+      "fact": "Děti v Bavorsku našly zlatý poklad za 700 tisíc korun a policie jim ho nechala.",
+      "reason": "Zábavný příběh s konkrétní sumou a půvabnými hrdiny (dětmi) ideální pro kvíz.",
+      "title": "Děti našly v lese v Bavorsku zlatý poklad za 700 tisíc korun. Teď si ho smějí nechat",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/deti-nasly-v-lese-v-bavorsku-zlaty-poklad-za-700-tisic-korun-ted-si-ho-smeji-nechat.A261214_141012_zahranicni_wall"
+    },
+    {
+      "score": 8,
+      "fact": "Ředitel mnichovské univerzity radil ruské studentce, ať raději studuje v Íránu.",
+      "reason": "Kontroverzní citace, zarážející srovnání (Evropa = nebezpečná vs. Írán), skvělý conversation piece.",
+      "title": "Evropa je nebezpečná, studujte radši v Íránu. Ředitel školy v Mnichově zaskočil Rusku",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-evropa-je-nebezpecna-studujte-radsi-v-iranu-reditel-skoly-v-mnichove-zaskocil-rusku-40613598"
+    },
+    {
+      "score": 8,
+      "fact": "Warren Buffett věnoval v závěti na charitu akcie za 3,65 bilionu korun.",
+      "reason": "Konkrétní, šokující finanční čislo od zesnulého miliardáře.",
+      "title": "Závěť Warrena Buffetta: Miliony zaměstnancům i novinářkám. Akcie na charitu",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-zavet-warrena-buffetta-miliony-zamestnancum-i-novinarkam-akcie-na-charitu-322936"
+    },
+    {
+      "score": 8,
+      "fact": "Kanye West a Bianca Censoriová plánují obnovit manželský slib v obří kopuli v Beverly Hills.",
+      "reason": "Slavná manželství s nečekaným architektonickým doplňkem, který zaujme publikum.",
+      "title": "Nečekaný krok Kanye Westa: Obří kupole a velké plány s Biancou! Jen 4 roky po svatbě…",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/celebrity-svetove-celebrity/854891/necekany-krok-kanye-westa-obri-kupole-a-velke-plany-s-biancou-jen-4-roky-po-svatbe.html"
+    },
+    {
+      "score": 8,
+      "fact": "Novým policejním prezidentem v Česku se stane Tomáš Kubík, který nahradí Vondráška.",
+      "reason": "Velká nominace v proslulé česko-slovenské politické a policejní scéně jasně definovaná.",
+      "title": "Policejním prezidentem bude Kubík. Metnar přijal Vondráškovu rezignaci",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://zpravy.aktualne.cz/domaci/policejnim-prezidentem-bude-kubik-metnar-prijal-vondraskovu-rezignaci/r~aaa29cd9902cadf384f26e6dce3dddee/"
+    },
+    {
+      "score": 8,
+      "fact": "Mickeyho Mouse pojmenovala Walt Disney sama jeho manželka.",
+      "reason": "Nečekaný původ jména nejznámější postavy světa je skvělé kvízové taháké",
+      "title": "Walt Disney přežil dva bankroty a jeden velký podraz. Slavného Mickeyho pojmenovala jeho žena",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://magazin.aktualne.cz/kultura/film/walt-disney-prezil-dva-bankroty-a-jeden-velky-podraz-slavneho-mickeyho-pojmenovala-jeho-zena/r~aaa29f1a4ede5023f8577a0d2ec1a113/"
+    },
+    {
+      "score": 8,
+      "fact": "Karel Gott shromažďoval knihy o esoterice a viníval jezírka za zemětřesení.",
+      "reason": "Šokující kontrast k veřejnému obrazu legendární zpěváka, láká na zahuštění",
+      "title": "Gott měl knihovnu plnou spisů o iluminátech. Vinil je i ze zemětřesení, říká Horáček",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://magazin.aktualne.cz/gott-mel-knihovnu-plnou-spisu-o-iluminatech-vinil-je-i-ze-zemetreseni-rika-horacek/r~aaa29cd0aa8c3dbeff33eec1713cfeec/"
+    },
+    {
+      "score": 7,
+      "fact": "Ukrajinský veterán Ruslan, který o válce přišel o končetiny, dojel s knižním bestsellerem.",
+      "reason": "Příběh s lidskouドラマtou a spojením s britskou princeznou Annou.",
+      "title": "Ruslan přišel ve válce o ruce i nohy: Nevzdal se, napsal knihu a dojal britskou princeznu",
+      "source": "Blesk",
+      "category": "world",
+      "url": "https://www.blesk.cz/clanek/zpravy-svet-valka-na-ukrajine/854537/ruslan-prisel-ve-valce-o-ruce-i-nohy-nevzdal-se-napsal-knihu-a-dojal-britskou-princeznu.html"
+    },
+    {
+      "score": 7,
+      "fact": "Ruské drony zničila na ostrově Chortycja Muzeum lodní dopravy ukrajinských kozáků.",
+      "reason": "Konkrétní zničení unikátní kulturní památky (kozácké lodi) je citlivé téma.",
+      "title": "Rusové zničili unikátní muzeum lodí ukrajinských kozáků",
+      "source": "ČT24",
+      "category": "world",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/rusove-znicili-unikatni-muzeum-lodi-ukrajinskych-kozaku-380472"
+    },
+    {
+      "score": 7,
+      "fact": "Ruský ministr Lavrov letěl do Miami na summit G20 celých 21 hodin.",
+      "reason": "Konkrétní a nezvyklý fakt s přesným číslem hodin.",
+      "title": "Lavrov letěl do Miami přes 21 hodin",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-amerika-lavrov-letel-do-miami-pres-21-hodin-40613788"
+    },
+    {
+      "score": 7,
+      "fact": "Bývalý šéf srbského generálního štábu tvrdí, že do výbuchu míří stopy do Česka.",
+      "reason": "Nečekané propojení české země s dramatickou zahraniční událostí, jasná odpověď 'Česko'.",
+      "title": "Kreml si po výbuchu v Srbsku mne ruce. Jedna stopa ale míří do Česka",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/kreml-si-po-vybuchu-v-srbsku-mne-ruce-jedna-stopa-ale-miri-do-ceska/r~aaa291cd4d8c9f32e181ac644d237745/"
+    },
+    {
+      "score": 7,
+      "fact": "Rodinova socha Myslitel se našla v ženevském bytě pozůstatků zakladatele agentury Reuters.",
+      "reason": "Silný fakt: ztracená socha se našla po letech, konkrétní místo a jméno.",
+      "title": "Slavnou sochu Myslitele našli v ženevském bytě. Vlastnila ji rodina vlivných novinářů",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/kultura/vytvarne-umeni/slavnou-sochu-myslitele-nasli-v-zenevskem-byte-vlastnila-ji-rodina-vlivnych-novinaru.A261214_090925_vytvarne-umeni_wall"
+    },
+    {
+      "score": 7,
+      "fact": "Michal David oznámil, že jeho turné v roce 2027 bude jeho poslední v důsledku sporu.",
+      "reason": "Veřejně známá osoba oznámila konec kariéry, specifický rok a motiv.",
+      "title": "Michal David šokuje: Oznámil konec! Kvůli válce o Discopříběh!",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/celebrity-ceske-celebrity/854871/michal-david-sokuje-oznamil-konec-kvuli-valce-o-discopribeh.html"
+    },
+    {
+      "score": 7,
+      "fact": "Greta Gerwigová režíruje novou adaptaci Čarodějova synovce, hvězdnou roli hraje Daniel Craig.",
+      "reason": "Kombinace známé režisérky a proslulé hvězdy na válečném hollywoodském poli.",
+      "title": "„A ty na magii věříš?“ Do kin míří film Narnie: Čarodějův synovec s Danielem Craigem",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://magazin.aktualne.cz/kultura/film/a-ty-na-magii-veris-do-kin-miri-film-narnie-carodejuv-synovec-s-danielem-craigem/r~aaa29fcba03c1fc0684b38a1aa3b14ee/"
+    },
+    {
+      "score": 7,
+      "fact": "Šéf Ferrari Frédéric Vasseur rezignoval na pozici manažera z důvodu osobních problémů.",
+      "reason": "Šokující odvolání klíčové osobnosti v motoristickém športu",
+      "title": "Zemětřesení ve Ferrari. Šéf týmu z osobních důvodů rezignoval",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/moto-formule-1-sef-staje-ferrari-z-osobnich-duvodu-konci-5596881"
+    },
+    {
+      "score": 7,
+      "fact": "Lorenzo Lamas ze seriálu Správník přiznal, že měl před šestnácti lety plastiku obličeje.",
+      "reason": "Známost odhalující, že slábnoucí hvězda působí dál",
+      "title": "Hvězda seriálu Odpadlík Lorenzo Lamas přiznal, že byl na plastice obličeje",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/revue/spolecnost/odpadlik-lorenzo-lamas-priznal-plastiku-obliceje-podstoupil-ji-pred-lety.A261208_134218_lidicky_zar"
+    },
+    {
+      "score": 7,
+      "fact": "Tři dny po bezprecedentní výhře Slavie nad Bayernem (5:3) musel tenagger přijmout další prohru v Bundeslize.",
+      "reason": "Silný sportovní úhel s konkrétním skóre a nečekaným sledem událostí.",
+      "title": "Češi znovu sestřelili Bayern! Coufal děkoval Slavii: Vy jste je unavili, my dorazili",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/fotbal-bundesliga-cesi-znovu-sestrelili-bayern-coufal-dekoval-slavii-vy-jste-je-unavili-my-dorazili-5596877"
+    },
+    {
+      "score": 7,
+      "fact": "Tento rok byla antarktická ozonová díra největší za posledních jedenáct let a zanikla za pár dní.",
+      "reason": "Vědecký fakt s konkrétním číslem (11 let) a nečekaným výskytem.",
+      "title": "Obří ozonová díra se letos zacelila během pár dní",
+      "source": "ČT24",
+      "category": "cz",
+      "url": "https://ct24.ceskatelevize.cz/clanek/veda/obri-ozonova-dira-se-letos-zacelila-behem-par-dni-380455"
+    },
+    {
+      "score": 7,
+      "fact": "Dostál už potřetí v řadě nedostal důvěru, ale Anaheim vyhrál.",
+      "reason": "Sportovní statistika s konkrétním číslem (3x) a jmenem.",
+      "title": "Dostál už potřetí v řadě nedostal důvěru, Anaheim bez něj opět vyhrál",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/hokej-nhl-boston-bez-pastrnaka-prohral-v-nhl-druhy-zapas-ve-dvou-dnech-5596859"
+    }
+  ]
+}
