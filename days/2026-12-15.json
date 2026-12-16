@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-15",
+  "generated": "2026-12-16T03:05:51+00:00",
+  "stats": {
+    "fetched": 1180,
+    "that_day": 618,
+    "deduped": 554,
+    "scored": 180,
+    "passed": 50,
+    "kept": 20
+  },
+  "facts": [
+    {
+      "score": 9,
+      "fact": "Ex-pilot F1 Clay Regazzoni po těžké havárii závodil na speciálně upravené Tatre 815.",
+      "reason": "Překvapivý příběh hrdiny s nečekaným spojením (F1 + Tatra + ruční ovládání).",
+      "title": "Regazzoni po těžké havárii vyměnil formuli 1 za Tatru s ručním ovládáním",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://sport.aktualne.cz/ostatni-sporty/motorismus/regazzoni-po-tezke-havarii-vymenil-formuli-1-za-tatru-s-rucnim-ovladanim/r~aaa2998be61c4b15ae10159cb9058e48/"
+    },
+    {
+      "score": 9,
+      "fact": "Benátské bienále 2028 poprvé povede arabská kurátorka Húr al-Kásimí.",
+      "reason": "Historická premiéra s jasným jménem, zajímavá kulturní novinka.",
+      "title": "Benátské bienále bude mít poprvé arabskou kurátorku, uspěla šejkova dcera",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/kultura-benatske-bienale-hur-al-kasimi-kuratorka-322986"
+    },
+    {
+      "score": 8,
+      "fact": "Řidič Land Roveru v Číně po srážce narazil zpáteчкой do střechy auta před sebou.",
+      "reason": "Virusový video příběh s vizuálně zábavným a absurdním výsledkem dopravní nehody.",
+      "title": "Řidič Land Roveru v Číně po bouračce zařadil zpátečku. Zastavil se na střeše vozu za sebou",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/koktejl-ridic-land-roveru-v-cine-po-bouracce-zaradil-zpatecku-zastavil-se-na-strese-vozu-za-sebou-40611915"
+    },
+    {
+      "score": 8,
+      "fact": "Divadlo Bez zábradlí ve Zkuši na scéně uvele hru autora Sběratelky kostí Floriana Zellera.",
+      "reason": "Spojení žijícího slavného dramatika s kontextem Kundera a českým divadlem.",
+      "title": "Kunderův přítel Zeller znovu v Česku. Divadlo Bez zábradlí uvádí jeho Druhou stranu kulis",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/kultura-divadlo-kunderuv-pritel-zeller-znovu-v-cesku-divadlo-bez-zabradli-uvadi-jeho-druhou-stranu-kulis-40613303"
+    },
+    {
+      "score": 8,
+      "fact": "Zemřel Roland Seidler, legendární hvězda z příběhů o Vinnetouovi, ve věku 75 let.",
+      "reason": "Smrt ikonické postavy z české i evropské popkultury, dobrá vědomostní otázka.",
+      "title": "Smutná zpráva pro milovníky mayovek. Zemřel legendární představitel Vinnetoua, bylo mu 75 let",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/celebrity-svetove-celebrity/854967/smutna-zprava-pro-milovniky-mayovek-zemrel-legendarni-predstavitel-vinnetoua-bylo-mu-75-let.html"
+    },
+    {
+      "score": 8,
+      "fact": "Dálniční projekt D35 se po padesáti letech dostaví do zdárného konce.",
+      "reason": "Konkrétní číslo (50 let) v souvislosti s významnou infrastrukturní událostí.",
+      "title": "Největší dálniční projekt v historii ČR: dostavba D35 na leasing začne do Vánoc",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/pardubice/zpravy/dostavba-dalnice-d35-ppp-opatovec-stare-mesto-mohelnice-vialliance35.A261215_084325_pardubice-zpravy_lati"
+    },
+    {
+      "score": 8,
+      "fact": "Šumperské varhany po 150 letech dohrály a hromadně zkolabovaly.",
+      "reason": "Lidská zvěst s překvapivým rozmezím let (téměř 150).",
+      "title": "Po téměř 150 letech dohrály. Farnost v Raponíně na Šumpersku pořádá sbírku na opravu varhan",
+      "source": "iROZHLAS",
+      "category": "cz",
+      "url": "https://www.irozhlas.cz/zpravy-domov/po-temer-150-letech-dohraly-farnost-v-raponine-na-sumpersku-porada-sbirku-na_2612151002_aru"
+    },
+    {
+      "score": 8,
+      "fact": "ChatGPT v zdrojových kódech monitorů odhalil tajné klíče pro odposlech.",
+      "reason": "Nepředvídatelné využití AI k odhalení skryté hrozby.",
+      "title": "Tajné klíče se ukrývaly v monitorech. Našel je ChatGPT",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-tajne-klice-se-ukryvaly-v-monitorech-nasel-je-chatgpt-40613860"
+    },
+    {
+      "score": 8,
+      "fact": "Zápisky Ivana Jonáka odhalily, že po návratu do Prahy dělal Krlu Krylovi osobního ochranku.",
+      "reason": "Slavná celebrita, překvapivá anekdota, širší dostupnost.",
+      "title": "Jonákovy spisky odhalily: Dělal ochranku Karlu Krylovi!",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/celebrity-ceske-celebrity/854942/jonakovy-spisky-odhalily-delal-ochranku-karlu-krylovi.html"
+    },
+    {
+      "score": 8,
+      "fact": "Syn Milorada Dodika se stal nejmladším premiérem Republiky srbské v historii.",
+      "reason": "Koutý konflikt, dynastický převrat a konkrétní rekord s cílem 'nejmladší'.",
+      "title": "Syn Milorada Dodika se stal premiérem Republiky srbské. Je nejmladší v její historii",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/syn-milorada-dodika-se-stal-premierem-republiky-srbske-je-nejmladsi-v-jeji-historii/r~aaa294084de7142f985d709a06b4ff61/"
+    },
+    {
+      "score": 8,
+      "fact": "Celý policejní sbor v malém oklahomském městě hromadně rezignoval kvůli zákroku proti starší ženě.",
+      "reason": "Shokující kolektivní reakce (celý sbor rezignoval), specifický a nečekaný vývoj.",
+      "title": "Celý policejní sbor města v Oklahomě rezignoval po zásahu proti sedmdesátileté řidičce",
+      "source": "ČT24",
+      "category": "world",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/cely-policejni-sbor-mesta-v-oklahome-rezignoval-po-zasahu-proti-sedmdesatilete-ridicce-380487"
+    },
+    {
+      "score": 8,
+      "fact": "Zemřel šedesátiletý brazilský náčelník Raoni Metuktire, známý spolupráce se Stingem.",
+      "reason": "Úmrtí známé světové osobnosti s odkazem na populárního hudebníka.",
+      "title": "„Máte chybný způsob myšlení.“ Slavný náčelník měl jasno, kdo může za ničení planety",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/detstvi-v-izolaci-70-let-aktivismu-i-tour-se-stingem-odesel-nejslavnejsi-amazonsky-nacelnik/r~aaa294c1547865220226e33b999f18c4/"
+    },
+    {
+      "score": 8,
+      "fact": "Lavrov zmatkovat ve francouzštině a Trump spával na summitu G20.",
+      "reason": "Vtipná událost s konkrétními lámeckými okety, fajn tah pro kvíz.",
+      "title": "Hrubý Trump, zmatený Lavrov, uvázlá Meloniová. Summit G20 přinesl vlnu virálů",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/usa-summit-g20-donald-trump-video-erdogan-lavrov-stubb.A261215_104505_zahranicni_kha"
+    },
+    {
+      "score": 8,
+      "fact": "Ruský ministr Lavrov se na G20 setkal s Elonem Muskem i P. D. Vancem.",
+      "reason": "Překvapivé spojení extrémně odlišných personalit (Lavrov a Musk).",
+      "title": "Setkání „starých známých“: Lavrovův večer mezi smetánkou USA. Co řešil s Vancem a Muskem?",
+      "source": "Blesk",
+      "category": "world",
+      "url": "https://www.blesk.cz/clanek/zpravy-svet/854952/setkani-starych-znamych-lavrovuv-vecer-mezi-smetankou-usa-co-resil-s-vancem-a-muskem.html"
+    },
+    {
+      "score": 8,
+      "fact": "Dánští vědci dokážou prokázat požití drogy i dva dny po její konzumaci.",
+      "reason": "Konkrétní lékařský objev s překvapivou časovkou, vhodný pro trivia.",
+      "title": "Dny místo hodin. Vědci hlásí průlom v objasňování sexuálních útoků, kde figurují drogy",
+      "source": "ČT24",
+      "category": "world",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/dny-misto-hodin-vedci-hlasi-prulom-v-objasnovani-sexualnich-utoku-kde-figuruji-drogy-380481"
+    },
+    {
+      "score": 8,
+      "fact": "Trump pozval šéfy technofirem na večeř G20 do Mar-a-Lago, chyběl jen tousek z firmy Nvidia.",
+      "reason": "Kombinace Trumpa, elitní technologické firmy a jeho resortu Mar-a-Lago je atraktivní.",
+      "title": "Trump na večeři s lídry G20 pozval šéfy technofirem. Chyběl jen Huang z Nvidie",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/trump-na-veceri-se-statniky-z-g20-pozval-sefy-technologickych-firem.A261215_061400_zahranicni_tbr"
+    },
+    {
+      "score": 7,
+      "fact": "Mick Jagger a Robert De Niro ztvárnili matku s otcem Panny Marie v pořadu Saturday Night Live.",
+      "reason": "Kombinace slavných hokejek a nečekaný komický kontext.",
+      "title": "V Betlémě nemají vývrtku na víno? divil se Jagger jako blonďatá matka Panny Marie",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/kultura/film-televize/saturday-night-live-mick-jagger-de-niro-scenka-bavi-internet.A261215_144716_filmvideo_ikul"
+    },
+    {
+      "score": 7,
+      "fact": "Rozvod Bohuše a Lucie Matušových trval pouhé 45 minut.",
+      "reason": "Specifický časový údaj a známé jméno (tvář Prodaného).",
+      "title": "Rozvod Bohuše Matuše trval 45 minut: Lucinka se skrývala, on lovil náhradu",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/celebrity-ceske-celebrity/854987/rozvod-bohuse-matuse-lucinka-se-skryvala.html"
+    },
+    {
+      "score": 7,
+      "fact": "Zápal plic prodělaný Václavem Havlem v ostravské sazi mu podlomil zdraví na zbytek života.",
+      "reason": "Konkrétní zdravotní pohled na známou postavu s příčinou poměrně nezvučnou.",
+      "title": "Z ostravské cely až na Hrad. Zápal plic z Heřmanic podlomil Havlovi zdraví na zbytek života",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://magazin.aktualne.cz/z-ostravske-cely-az-na-hrad-zapal-plic-z-hermanic-podlomil-havlovi-zdravi-na-zbytek-zivota/r~aaa295c0dbf2ba118f3516b5744a00ae/"
+    },
+    {
+      "score": 7,
+      "fact": "Sborný trenér Feyenoordu Giovanni van Bronckhorst rezignoval po 11 zápasech bez výhry.",
+      "reason": "Konkrétní číslo a jméno, typický sportovní událost, ale bez absurdního výstřelku.",
+      "title": "Van Bronckhorst skončil po jedenácti zápasech bez výhry na lavičce Feyenoordu",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/fotbal-evropske-ligy-van-bronckhorst-skoncil-po-jedenacti-zapasech-bez-vyhry-na-lavicce-feyenoordu-5597063"
+    }
+  ]
+}
