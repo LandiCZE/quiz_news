@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-16",
+  "generated": "2026-12-17T14:16:15+00:00",
+  "stats": {
+    "fetched": 1326,
+    "that_day": 599,
+    "deduped": 534,
+    "scored": 180,
+    "passed": 57,
+    "kept": 20
+  },
+  "facts": [
+    {
+      "score": 9,
+      "fact": "V pražském kostelním betlémě se objevila figurka prezidenta Pavla na motorce.",
+      "reason": "Vizualizní, absurdní a přímo se vztahuje k celostátnímu prezidentovi.",
+      "title": "Prezident Pavel se nečekaně objevil jako figurka betlému v pražském kostele",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/praha/zpravy/praha-prezident-petr-pavel-betlem-podobizna.A261216_122154_praha-zpravy_pluh"
+    },
+    {
+      "score": 9,
+      "fact": "Sedmnáctiletý Anglo Archie Self vyřadil na MS ve šipkách vyhlášeného favorita v Alexandra Palace.",
+      "reason": "Konkrétní mladý sportovec, velké překvapení, jasný výstřel.",
+      "title": "Sedmnáctiletý teenager šokoval výhrou na MS. Zrodila se hvězda, píší v Anglii",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/ostatni-sedmnactilety-teenager-sokoval-vyhrou-na-ms-zrodila-se-hvezda-pisi-v-anglii-5597223"
+    },
+    {
+      "score": 9,
+      "fact": "Jensen Huang přiznal v Kongresu mimomanželské vztahy, se kterými souvisí kauza o pašování.",
+      "reason": "Konkrétní celebrita, překvapivé přiznání, negativní trestní důsledek",
+      "title": "Šéf Nvidie v Kongresu přiznal několik mimomanželských poměrů s cizinkami",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-sef-nvidie-v-kongresu-priznal-nekolik-mimomanzelskych-pomeru-s-cizinkami-323048"
+    },
+    {
+      "score": 9,
+      "fact": "Česká herecká legenda Václav Vacek zemřel ve 64 letech, přičinou úhodu byl rakovinový nádor, který mu vzal i vzrůstající hlas.",
+      "reason": "Smrt milované celebrity s konkrétním věkem; ověření příčiny je na otázku 'jak zemřel' ideální.",
+      "title": "Smrt hvězdy Copak je to za vojáka Vacka (†64): Zabila ho rakovina! Nejdřív mu vzala hlas…",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/celebrity-ceske-celebrity/855016/smrt-hvezdy-copak-je-to-za-vojaka-vacka-64-zabila-ho-rakovina-nejdriv-mu-vzala-hlas.html"
+    },
+    {
+      "score": 9,
+      "fact": "Putin vtipkoval, že se na textu ruské hymny podílel poté, co zapomněl sloka.",
+      "reason": "Výborný fakt: konkrétní osoba (Putin) + trapas + absurdní komentář (autorský podíl).",
+      "title": "Ruská hymna je i mé dílo, pochlubil se Putin. Dopsal část sloky, kterou zapomněl",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/rusko-vladimir-putin-vers-hymna-autorstvi.A261216_135113_zahranicni_kha"
+    },
+    {
+      "score": 9,
+      "fact": "Šéf Nvidia Jensen Huang přiznal, že měl několik mimomanželských poměrů s cizinkami.",
+      "reason": "High-profile tech celebrity + scandalous personal revelation = perfect pub quiz material.",
+      "title": "Huang se přiznal k několika mimomanželským poměrům s cizinkami, píše Reuters",
+      "source": "ČT24",
+      "category": "world",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/huang-se-priznal-k-nekolika-mimomanzelskym-pomerum-s-cizinkami-pise-reuters-380521"
+    },
+    {
+      "score": 8,
+      "fact": "Pastrňák a Nečas hrají v NHL na All-Star týmu se čtyřmi Ruskými hvězdami.",
+      "reason": "Zmínka jmén známých českých hvězd v kontextu mezinárodního turnaje.",
+      "title": "Kontroverzní tah NHL, Pastrňák s Nečasem mají hrát po boku pěti Rusů",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/hokej-nhl-cesi-s-rusy-v-jednom-dresu-utkani-hvezd-nhl-muze-mit-horkou-pachut-5597286"
+    },
+    {
+      "score": 8,
+      "fact": "V praské Stromovce objevili nový jedlý žampion pojmenovaný po českém mykologu Jiřím Hlaváčkovi.",
+      "reason": "Kombinace místního kontextu, vědy a konkrétního jména, skvělá hudba.",
+      "title": "V pražské Stromovce objevili vědci nový druh jedlého žampionu",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-v-prazske-stromovce-objevili-vedci-novy-druh-jedleho-zampionu-323133"
+    },
+    {
+      "score": 8,
+      "fact": "Lidé zemřeli na vzácnou nemoc po snídku masa nakaženého hrocha.",
+      "reason": "Šokující a neobvyklá kauza s morbidním zájmem.",
+      "title": "Lidé snědli maso nakaženého hrocha: Zemřeli na vzácnou nemoc! Podlehla i dívka (†12)",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/zpravy-krimi/855076/lide-snedli-maso-nakazeneho-hrocha-zemreli-na-vzacnou-nemoc-podlehla-i-divka-12.html"
+    },
+    {
+      "score": 8,
+      "fact": "Režisér Jaroslav Soukup zakázal Michalu Davidovi pojmenovat turné Discopříběh.",
+      "reason": "Konflikt dvou českých hvězd je výbornej pro pubkvíz.",
+      "title": "Dohady o Discopříběh. Poslední turné Michala Davida se ocitlo v problémech",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/kultura/hudba/michal-david-discopribeh-filmovy-archiv-turne-jaroslav-soukup.A261216_084448_hudba_lysa"
+    },
+    {
+      "score": 8,
+      "fact": "Jennifer Lopez vystoupí v květnu 2027 v pražské O2 aréně v rámci turné Space Angel.",
+      "reason": "Globální superstar chystaná na koncert v Praze, konkrétní datum a místo.",
+      "title": "Letní turné Jennifer Lopezové se bude týkat i Prahy. V červnu vystoupí v O2 areně",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/kultura/hudba/letni-turne-jennifer-lopezove-se-bude-tykat-i-prahy-v-cervnu-vystoupi-v-o2-arene.A261216_095313_hudba_jgo"
+    },
+    {
+      "score": 8,
+      "fact": "Na Rock for People 2027 vystoupí Iggy Pop, který oslaví 80. narozeniny.",
+      "reason": "Nicotný bavič na konkrétním českém hudebním festivalu, blízký Jubileum s očividnou číslicí.",
+      "title": "Hned tři jubilea praotce všech punkerů. Na Rock for People vystoupí Iggy Pop",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/kultura/hudba/hned-tri-jubilea-praotce-vsech-punkeru-na-rock-for-people-vystoupi-iggy-pop.A261216_091218_hudba_jgo"
+    },
+    {
+      "score": 8,
+      "fact": "Rozvod zpěváka Bohuše Matuše trval ve soudě jen 45 minut.",
+      "reason": "Slavnostní postava, konkrétní a nápadné číslo (45 minut).",
+      "title": "Bohuš Matuš je rozvedený. Soud ukončil manželství s Lucií za 45 minut",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/revue/vztahy-a-sex/bohus-matus-lucie-matusova-rozvod-rozchod-zpevak-vztah.A261216_082320_sex_sub"
+    },
+    {
+      "score": 7,
+      "fact": "Europoslanec za SPD Ivan David navštívil Moskvu a setkal se s předsedou Státní dumy.",
+      "reason": "Politický skandál v češtině; návštěva Moskvy je náročnější na zkoušku paměti.",
+      "title": "Europoslanec z SPD navštívil Moskvu, Okamura na cestě nevidí nic špatného",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/domaci/europoslanec-ivan-david-spd-navsteva-moskvy.A261216_170118_domaci_jira"
+    },
+    {
+      "score": 7,
+      "fact": "Australská centrální banka po 30 letech prodala 36 tun zlata za 4,7 miliardy dolarů.",
+      "reason": "Míle s číslem a překvapivý krok velké centrální banky.",
+      "title": "„Neobvyklý krok.“ Austrálie se zbavila téměř poloviny zlata",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/ekonomika-neobvykly-krok-australie-se-zbavila-temer-poloviny-zlata-40613960"
+    },
+    {
+      "score": 7,
+      "fact": "Novým prezidentem Evropské centrální banky se stal španělský Guvernér Pavel Hernández de Cos.",
+      "reason": "Důležitá osobní změna na vrcholné finanční pozici, odpovědí je jméno.",
+      "title": "Novým šéfem Evropské centrální banky se stal Španěl Pablo Hernández",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/novym-sefem-evropske-centralni-banky-se-stal-spanel-pablo-hernandez/r~aaa29818d30b7f61959e5b2f42572eef/"
+    },
+    {
+      "score": 7,
+      "fact": "Španěl Pablo Hernández de Cos se stal novým šéfem Evropské centrální banky.",
+      "reason": "Duplicita s článkem 0, ale stále relevantní pro kolo s jmény.",
+      "title": "Lagardeovou v čele evropské banky nahradí Španěl de Cos, potvrdil summit",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-novym-sefem-evropske-banky-bude-spanel-de-cose-40614317"
+    },
+    {
+      "score": 7,
+      "fact": "EU podepsala s Indií dohodu o volném obchodu pokrývající čtvrtinu světového HDP.",
+      "reason": "Velký mezinárodní fakt s určitým počtem, který se hodí na 'číslo' ve kvizu.",
+      "title": "Až čtvrtina světového HDP. EU podepsala s Indií dohodu o volném obchodu",
+      "source": "ČT24",
+      "category": "world",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/az-ctvrtina-svetoveho-hdp-eu-podepsala-s-indii-dohodu-o-volnem-obchodu-380537"
+    },
+    {
+      "score": 7,
+      "fact": "Strana AfD prosadila v Sasku-Anhaltsku vypovězení smluv o veřejnoprávních médiích.",
+      "reason": "Konkrétní politický míleštone s jasným aktérem (AfD) a důsledkem.",
+      "title": "AfD začíná úřadovat. V Sasku-Anhaltsku vypoví smlouvy o veřejnoprávních médiích",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/poslanci-v-sasku-anhaltsku-schvalili-vypovezeni-smluv-o-verejnopravnim-vysilani.A261216_170019_zahranicni_kha"
+    },
+    {
+      "score": 7,
+      "fact": "Surinamské síly zadržely narkoponorku s šesti tunami kokainu, která se pak potopila.",
+      "reason": "Dramatické vyústění (potopení) a vysoký objem drogy dělá z této zprávy dobrý kvíz.",
+      "title": "Triumf surinamských bezpečnostních sil. Zadržely narkoponorku, pak se potopila",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/triumf-surinamskych-bezpecnostnich-sil-zadrzely-narkoponorku-pak-se-potopila.A261216_150802_zahranicni_bro"
+    }
+  ]
+}
