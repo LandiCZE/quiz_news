@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-17",
+  "generated": "2026-12-18T13:56:47+00:00",
+  "stats": {
+    "fetched": 1267,
+    "that_day": 571,
+    "deduped": 506,
+    "scored": 180,
+    "passed": 67,
+    "kept": 20
+  },
+  "facts": [
+    {
+      "score": 9,
+      "fact": "Britský velvyslanec Matt Field si do kufru na Vánoce sbalil kapra a sandály.",
+      "reason": "Šarmantní příběh, konkrétní detail (kapr, sandály) a osoba",
+      "title": "Poslední Vánoce v Česku. Britský velvyslanec do kufru sbalil kapra, salát i sandály",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/domaci/britsky-velvyslanec-matt-field-louceni-bramborovy-salat.A261217_123459_domaci_ikul"
+    },
+    {
+      "score": 9,
+      "fact": "Jennifer Lopez po 14 letech přijede zpět na koncert do Prahy.",
+      "reason": "Velká hvězda, konkrétní město a milník let – typická kvalitní kultura.",
+      "title": "Oslava z jiného světa. Po letech v Praze zazpívá Jennifer Lopez",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/kultura-jennifer-lopez-2027-koncert-323106"
+    },
+    {
+      "score": 9,
+      "fact": "První díl hororové série Vřískut měl premiéru přesně před třiceti lety, částečně v roce 1996.",
+      "reason": "Oslava kultovního jevu (Vřískut) a kulaté výročí (30 let) — klasika",
+      "title": "Před 30 lety měl premiéru první snímek hororové série Vřískot. Celosvětově vydělala přes miliardu dolarů",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://magazin.aktualne.cz/kultura/film/pred-30-lety-mel-premieru-prvni-snimek-hororove-serie-vriskot-celosvetove-vydelala-pres-miliardu-dolaru/r~aaa29c1e36efb61bb193bafd73839f3c/"
+    },
+    {
+      "score": 9,
+      "fact": "Etiopanka Tigist Assefaová vyhrála Berlínský maraton přes nesmírné zdravotní omezení.",
+      "reason": "Šokující lidský výkon zasáhl svět, výjimečný příběh.",
+      "title": "Svět zíral, Etiopanka doběhla maraton, když by ostatní nemohli ani chodit",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/sport-na-hrane-nemozneho-etiopanka-dobehla-maraton-bez-achilovky-323001"
+    },
+    {
+      "score": 9,
+      "fact": "Ukrajina a Rusko vyměnily rekordních 2004 válečných zajatců jednoho druhu.",
+      "reason": "Velké číslo a specifický historický rekord (největší výměna).",
+      "title": "„Zacházeli s námi jako se psy.“ Ukrajinci s Rusy dostali krásný vánoční dárek, míní Trump",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/zachazeli-s-nami-jako-se-psy-ukrajinci-s-rusy-dostali-krasny-vanocni-darek-mini-trump/r~aaa29e23e00c72bdc998493b340ace28/"
+    },
+    {
+      "score": 8,
+      "fact": "Vítkovice rozbily Kladno až 8:0, ačkoliv trénoval opět Miloš Holaň.",
+      "reason": "Šokující výsledek (8:0 v extralize) a návrat známého kouče.",
+      "title": "Největší výprask v sezoně. Kladno schytalo od Vítkovic osm gólů",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://sport.aktualne.cz/hokej/nejvetsi-vyprask-v-sezone-kladno-schytalo-od-vitkovic-osm-golu/r~aaa291cf16851e49fc51ca42fd94de5c/"
+    },
+    {
+      "score": 8,
+      "fact": "Sestra Josefa Abrháma zemřela uvězněna v bytě, jenž prodala, a říkala, že chce za bratrem.",
+      "reason": "Dramatizující příběh milníkového televizního moderátora s konkrétním a šokujícím detailem.",
+      "title": "Smrt sestry Josefa Abrháma (†82) Bocy (†92): Říkala, že chce za bratrem! Odcházela uvězněna v bytě",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/celebrity-ceske-celebrity/855122/smrt-sestry-josefa-abrhama-82-bocy-92-rikala-ze-chce-za-bratrem-odchazela-uveznena-v-byte.html"
+    },
+    {
+      "score": 8,
+      "fact": "Čínský elektromobil Denza Z Racing s výkonem 1600 koní překonal rekord Porsche na Nürburgringu.",
+      "reason": "Konkrétní auto, výkon a překonání slavného rekordu (mh: 8-10)",
+      "title": "Čínský elektromobil přepsal rekord Porsche na Nürburgringu. Má přes 1600 koní",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/auto-cinsky-elektromobil-prepsal-rekord-porsche-na-nurburgringu-ma-pres-1600-koni-40614414"
+    },
+    {
+      "score": 8,
+      "fact": "Mýval v jeslích zabil čtyřměsíční holčičku a nebyl to jeho první útok.",
+      "reason": "Šokující a děsivý příběh s konkrétním zvířetem a obětí",
+      "title": "Mýval v jeslích zabil holčičku (†4 měs.): Neútočil poprvé",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/zpravy-krimi/855060/myval-v-jeslich-zabil-holcicku-4-mes-neutocil-poprve.html"
+    },
+    {
+      "score": 8,
+      "fact": "Dvacetiletá dcera Jolie a Pita žádá o soukromí a odmítá slávu.",
+      "reason": "Slavnostní jména (Jolie/Pitt) a sympatický postoj celebrity.",
+      "title": "Dvacetiletá dcera Angeliny Jolie a Brada Pitta žádá o soukromí. Sláva ji neláká",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/revue/spolecnost/shiloh-jolie-angelina-jolie-brad-pitt-soukromi.A261217_081721_lidicky_sub"
+    },
+    {
+      "score": 8,
+      "fact": "Austrian Airlines se stanou prvními evropskými leteckými společnostmi s přímým spojením do Austrálie.",
+      "reason": "Kolonizující fakt s konkrétními čísly a velkým názvem – ideální pro kolo vědění.",
+      "title": "První evropské aerolinky nabídnou přímé spojení s Austrálií. Těžit z něj budou i Češi",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/cestovani-prvni-evropske-aerolinky-nabidnou-prime-spojeni-s-australii-tezit-z-nej-budou-i-cesi-40614343"
+    },
+    {
+      "score": 8,
+      "fact": "Muzeum Guggenheim v Abú Dhabí se otevřelo až po dvaceti letech čekání od schválení projektu.",
+      "reason": "Prestížní značka (Guggenheim) a specifický časový parametr (20 let), dobrá moderní kultura",
+      "title": "Dvacet let čekání. Guggenheim má muzeum v Abú Dhabí, jinde ale narazil",
+      "source": "ČT24",
+      "category": "cz",
+      "url": "https://ct24.ceskatelevize.cz/clanek/kultura/dvacet-let-cekani-guggenheim-ma-muzeum-v-abu-dhabi-jinde-ale-narazil-380533"
+    },
+    {
+      "score": 8,
+      "fact": "Luka Dončič vstoupil do historie tím, že překonal Kobeho Bryantova rekord.",
+      "reason": "Konkrétní sportovní rekord rozbity slavným basketbalistou.",
+      "title": "Dončič překonal Bryantův rekord a dovedl Lakers k výhře nad Minnesotou",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/basketbal-doncic-prekonal-bryantuv-rekord-a-dovedl-lakers-v-nba-k-vyhre-nad-minnesotou-5597380"
+    },
+    {
+      "score": 8,
+      "fact": "Jakub Babiš se znovu fotil s indickým premiérem Narinderem Modím.",
+      "reason": "Příběh o Babišově důrazné přítomnosti mezinárodních pódii, známo jméno.",
+      "title": "Summit Evropské unie s Indií: Babiš se opět fotil s Modím! A Ukrajina blíže členství v EU?",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/zpravy-politika/855124/summit-evropske-unie-s-indii-babis-se-opet-fotil-s-modim.html"
+    },
+    {
+      "score": 8,
+      "fact": "Poprvé u Trumpa Kongres přebila jeho veto dotyczące souborů Jeppersona.",
+      "reason": "Konkrétní první případ v prezidentově mandátu, silný politický příběh s jasným výsledkem.",
+      "title": "256 proti šesti. Republikáni v Kongresu se vzbouřili proti Trumpovi",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-trump-svym-vetem-popudil-i-republikany-nesmime-chranit-pedofily-zlobi-se-323256"
+    },
+    {
+      "score": 8,
+      "fact": "Starosta Cannes David Lisnard se ve francouzských průzkumech dostal na 2. místo.",
+      "reason": "Nečekaný kandidát (starosta Cannes) soutící s Le Penovou, specifické jméno a místo.",
+      "title": "Už poráží i Le Penovou. Kometa voleb ve Francii si podmaňuje průzkumy",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/francie-prezidentske-volby-2027-david-lisnard-marine-le-pen-jean-luc-melenchon.A261217_142006_zahranicni_jhr"
+    },
+    {
+      "score": 8,
+      "fact": "Britský premiér Andy Burnham chce Sněmovnu lordů nahradit ze zástupců regionů.",
+      "reason": "Velká přemena ve Velké Británii s konkrétním jménem šéfa vlády.",
+      "title": "Pryč se Sněmovnou lordů. Burnham představil desetiletý plán pro Británii",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/britsky-premier-burnham-chce-nahradu-snemovna-lordu-senat.A261217_141803_zahranicni_ikul"
+    },
+    {
+      "score": 8,
+      "fact": "Filipínský Senát sesadil viceprezidentku Saru Duterteovou, protože skrývala nezdaněné a neoznámené majetkové zisku.",
+      "reason": "Politický skandál se specifickým jménem a jasným důvodem odvolání; výborné pro kvíz.",
+      "title": "Filipínský Senát sesadil viceprezidentku Saru Duterteovou, skrývala majetek",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-filipinsky-senat-sesadil-viceprezidentku-saru-duterteovou-skryvala-majetek-323212"
+    },
+    {
+      "score": 8,
+      "fact": "Asistentka slovenského europoslance Erika Kaliňáka je partnerkou hlavního radikála německé strany AfD Maximiliana Krahá.",
+      "reason": "Výrazný politický a personální škandál s konkrétními jmény a politickým kontextem.",
+      "title": "Asistentka slovenského europoslance je partnerkou jednoho z největších radikálů v AfD",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-asistentka-slovenskeho-europoslance-je-partnerkou-jednoho-z-nejvetsich-radikalu-v-afd-40614395"
+    },
+    {
+      "score": 8,
+      "fact": "Španělská policie našla 90 kg kokainu ukrytého ve falešných cibulích.",
+      "reason": "Vtipný vizuál (droga v cibuli), konkrétní číslo a akce.",
+      "title": "Byla to operace o mnoha vrstvách. Španělská policie odhalila 90 kg kokainu v cibuli",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/ekonomika/zahranicni/byla-to-operace-o-mnoha-vrstvach-spanelska-policie-odhalila-90-kg-kokainu-v-cibuli.A261217_100345_eko-zahranicni_jadv"
+    }
+  ]
+}
