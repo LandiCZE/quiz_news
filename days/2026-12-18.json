@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-18",
+  "generated": "2026-12-19T13:14:24+00:00",
+  "stats": {
+    "fetched": 1128,
+    "that_day": 570,
+    "deduped": 492,
+    "scored": 180,
+    "passed": 31,
+    "kept": 20
+  },
+  "facts": [
+    {
+      "score": 9,
+      "fact": "Michelle Obama přiznala, že jí dceři pomáhají vybírat vibrátory pro jejich potřeby.",
+      "reason": "Znetečující a konkrétní výroka celebrity, která funguje jako výborná 'zdradná' otázka.",
+      "title": "Michelle Obama šokovala v podcastu: Dcery mi pomáhají vybírat vibrátory",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/zpravy-pribehy/855165/michelle-obama-sokovala-v-podcastu-dcery-mi-pomahaji-vybirat-vibratory.html"
+    },
+    {
+      "score": 9,
+      "fact": "Bianca Censori v New Yorku odhalila třímetrovou robotickou figuru sebe, u které se Kanye West sklonil k zemi.",
+      "reason": "Slavná párová instalace s vizuálním, humorným detaelem (sklonil se k zemi) a konkrétním názem díla.",
+      "title": "Bianca Censori ukázala robotickou dvojnici, Kanye West před ní musel na kolena",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/revue/vztahy-a-sex/bianca-censori-ukazala-robotickou-dvojnici-kanye-west-pred-ni-musel-na-kolena.A261218_093512_sex_zar"
+    },
+    {
+      "score": 8,
+      "fact": "Expilot formule 1 Adrian Sutil čelí soudu kvůli podezření na miliardový podvod.",
+      "reason": "Neočekávané propojení známého sportovce s vážným trestněprávním spřízněným tématem.",
+      "title": "Nevyhrál žádnou Velkou cenu formule 1, teď čelí soudu kvůli miliardovému podvodu",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://sport.aktualne.cz/ostatni-sporty/motorismus/nevyhral-zadnou-velkou-cenu-formule-1-ted-celi-soudu-kvuli-miliardovemu-podvodu/r~aaa2915777e758f56194e98853891796/"
+    },
+    {
+      "score": 8,
+      "fact": "Dům, kde Taylor Swiftová natáčela album 1989, byl prodán za 145 milionů korun.",
+      "reason": "Spekulativní realitní transakce spojená s celosvětovou hvězdou a konkrétní cenou.",
+      "title": "Dům Taylor Swiftové, kde vznikalo album 1989: Prodal se za více než 145 milionů korun!",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/celebrity-svetove-celebrity/855266/dum-taylor-swiftove-kde-vznikalo-album-1989-prodal-se-za-vice-nez-145-milionu-korun.html"
+    },
+    {
+      "score": 8,
+      "fact": "Kapesní počítač Flipper One vyzábal na Kickstarteru rekordních 639 milionů korun od desitisíců lidí.",
+      "reason": "Konkrétní výrobek s překvapivě vysokým konkretním číslem fundraisingu.",
+      "title": "Vybralo se rekordních 639 milionů korun. Počítač do kapsy zaujal desetitisíce lidí",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/internet-a-pc-hardware-vybralo-se-rekordnich-639-milionu-korun-pocitac-do-kapsy-zaujal-desetitisice-lidi-40614645"
+    },
+    {
+      "score": 8,
+      "fact": "V Jižní Koreji od února příštího roku zakážou prodeje psího masa.",
+      "reason": "Konkrétní datum a překvapivý zákaz pro českého čtenáře.",
+      "title": "Od února konec psího masa v Jižní Koreji. Soul řeší, kam s tisíci zvířat z farem",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/ekonomika/zahranicni/od-unora-konec-psiho-masa-v-jizni-koreji-soul-resi-kam-s-tisici-zvirat-z-farem.A261218_123514_eko-zahranicni_hyk"
+    },
+    {
+      "score": 8,
+      "fact": "Dva vězni unikli z belgického vězení po prostěradlech po přestřižení mříží.",
+      "reason": "Vizuálně zajímavý a neobvyklý příběh s jednoduchou one-word odpovědí.",
+      "title": "Z vězení v Belgii utekli dva vězni po prostěradlech",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-z-vezeni-v-belgii-utekli-dva-vezni-po-prosteradlech-40614692"
+    },
+    {
+      "score": 8,
+      "fact": "Ukrajinská architektka Iryna Terechová, která prchala z Buči, nyní řídí zbrojařskou firmu Fire Point.",
+      "reason": "Silný osobní příběh s konkrétním jménem a dramatickým proměným osudu.",
+      "title": "Prchala z Buči. Teď patří k nejvlivnějším lidem Evropy a Moskvě zatápí",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-navrhovala-nabytek-dnes-vede-jednu-z-nejvetsich-ukrajinskych-zbrojovek-322970"
+    },
+    {
+      "score": 7,
+      "fact": "Volejbalistky z Přerova porazily Prostějov poprvé pod po 27 zápasech.",
+      "reason": "Konkrétní dlouhodobá série (27 zápasů) porušena, typická pro „rozbíječe“ sérií v quizu.",
+      "title": "Přerovské volejbalistky porazily Prostějov po 27 zápasech",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/volejbal-prerovske-volejbalistky-porazily-prostejov-po-27-zapasech-5598394"
+    },
+    {
+      "score": 7,
+      "fact": "Český politik Jan Majer navrhuje umisťovat datová centra na oběžnou dráhu země.",
+      "reason": "Neobvyklý a polémicky náboj vyjádření předního českého politika.",
+      "title": "‚Datová centra na oběžné dráze mají výhody,‘ říká Majer. ‚Krademe oblohu,‘ oponuje astronom",
+      "source": "iROZHLAS",
+      "category": "cz",
+      "url": "https://www.irozhlas.cz/veda-technologie/technologie/datova-centra-na-obezne-draze-maji-vyhody-rika-majer-krademe-oblohu-oponuje_2612181825_adn"
+    },
+    {
+      "score": 7,
+      "fact": "NHL hrající ruský hokejista Alexandr Ovečkin si nechat na bříku „pivní pupík“ kvůli výkonnostnímu bráškovému fýčku.",
+      "reason": "Známe jméno sportovní celebrity spojeno s nezvyklým vizuálním detalem.",
+      "title": "Hvězda s pivním pupkem. V NHL se Ovečkinovi smějí, pro Rusko je hrdina",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/sport-hokej-v-nhl-uz-jen-chradne-pro-rusko-je-ale-oveckin-nejvetsim-z-velikanu-323282"
+    },
+    {
+      "score": 7,
+      "fact": "Matteo Berrettini podruhé po sobě vynechá Australian Open kvůli zranění lokte.",
+      "reason": "Konkrétní celebritní neúspěch s jasným důvodem, běžně známý tenista.",
+      "title": "Berrettini opět vynechá Australian Open",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/tenis-australian-open-berrettini-opet-vynecha-australian-open-5597889"
+    },
+    {
+      "score": 7,
+      "fact": "Politik Plaga se odmítl couvnout od kontroverzního zákona o slučování škol a mateřských dávek.",
+      "reason": "Czech politický kontext se silnými emocemi a konkrétním jménem.",
+      "title": "„Laxní přístup, bizár.“ Školky se slučovat nemají, Plaga couvnul. Kritiku tím neutišil",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/domaci/slouceni-materska-skola-ministr-skolstvi-robert-plaga-zakon.A261217_175828_domaci_krou"
+    },
+    {
+      "score": 7,
+      "fact": "NATO šéf Rutte poslal Andreji Babišovi dopis, v němž Česku vytkl nejsírnější členskou obranu Aliance z ostatních členů.",
+      "reason": "Bezprostředně český politický kontext s neobvytlým nástrojem (osobní dopis) šéfa Aliance, ale dopadem, který se neroší tak snadno.",
+      "title": "Takový dopis jsem nezažil, říká k Rutteho vzkazu pro Česko diplomat Šedivý",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-takovy-dopis-jsem-nezazil-rika-k-rutteho-vzkazu-pro-cesko-diplomat-sedivy-323236"
+    },
+    {
+      "score": 7,
+      "fact": "Exkancléř Gerhard Schröder opustil dozorčí radu ruské síty Globus po necelých třech měsících.",
+      "reason": "Konkrétní herec v rusko-německém příběhu s přesnou dolní hranicí pobytu.",
+      "title": "Německý exkancléř Schröder opustil dozorčí radu ruského Globusu",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/ekonomika-nemecky-exkancler-schroder-opustil-dozorci-radu-ruskeho-globusu-40614551"
+    },
+    {
+      "score": 7,
+      "fact": "Vládní poslanci při hlasování o lex Čapí hnízdo téměř skočili na pírátůvka.",
+      "reason": "Zákeřná politická intriga s náznakem záměrné manipulace a konkrétním jménem zákona.",
+      "title": "Noční tragikomedie. Vládní poslanci v lex Čapí hnízdo málem skočili na lep Pirátům",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://zpravy.aktualne.cz/domaci/k-dalsimu-4-36-chybelo-malo-jak-vladni-vetsina-malem-skocila-na-chytak-piratu/r~aaa2970f0357955ca33bc10c0ed580ca/"
+    },
+    {
+      "score": 7,
+      "fact": "Filmový životopis ukrajinsického prezidenta vytvoří režisér propadáku Supergirl.",
+      "reason": "Celebrity spojité s neúspěšným filmem, dostatečně specifický kontext.",
+      "title": "Vzniká film o Zelenském. Ztvární ho bývalý představitel Trumpa",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-vznika-film-o-zelenskem-ztvarni-ho-byvaly-predstavitel-trumpa-40614458"
+    },
+    {
+      "score": 7,
+      "fact": "Počet obětí explozí v továrně na výbušniny v Srbsku vzrostl na šestnáct.",
+      "reason": "Konkrétní číslo mrtvých u specifické tragédie v sousední zemi.",
+      "title": "Počet mrtvých po explozích v továrně na výbušniny v Bariči vzrostl na 16",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-pocet-mrtvych-po-explozich-v-tovarne-na-vybusniny-v-barici-vzrostl-na-16-323362"
+    },
+    {
+      "score": 7,
+      "fact": "Americký ministr obchodu Lutnick připustil, že část čipů Nvidie do Číny pašovala firma Megaspeed.",
+      "reason": "Konkrétní vyprávění ministra v Senátu, ale jde o technickou záležitost.",
+      "title": "Megaspeed pašovala čipy Nvidie do Číny, připustil Lutnick při slyšení v Senátu USA",
+      "source": "ČT24",
+      "category": "world",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/kauza-nvidie-pokracuje-slysenim-ministra-obchodu-lutnick-v-kongresu-usa-380567"
+    },
+    {
+      "score": 7,
+      "fact": "Ukrajinský marodek Artem si poděkovat Češkům pro složené bionické protézy přijel do Prahy.",
+      "reason": "Slušný lidský příběh s česko-ukrajinským tématem, dobře zapadající do atmosféry kvízu.",
+      "title": "Umělé paže z českých peněz. Mariňák Artem přijel poděkovat do Prahy",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-umele-paze-z-ceskych-penez-marinak-artem-prijel-podekovat-do-prahy-40614464"
+    }
+  ]
+}
