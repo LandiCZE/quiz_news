@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-19",
+  "generated": "2026-12-20T13:19:57+00:00",
+  "stats": {
+    "fetched": 912,
+    "that_day": 356,
+    "deduped": 317,
+    "scored": 180,
+    "passed": 55,
+    "kept": 20
+  },
+  "facts": [
+    {
+      "score": 9,
+      "fact": "Metoděj Jílek je nejmladším vítězem ankety Sportovec roku za posledních 50 let.",
+      "reason": "Konkrétní jméno spojené s rekordní věkovou mezerou (50 let), ideální pro kvíz.",
+      "title": "Sportovec roku má nejmladšího vítěze za posledních 50 let. Anketu ovládl olympijský šampion Jílek",
+      "source": "iROZHLAS",
+      "category": "cz",
+      "url": "https://www.irozhlas.cz/sport/ostatni-sporty/sportovec-roku-metodej-jilek-rychlobrusleni-sport-tenis-linda-noskova-zuzana_2612192310_ssi"
+    },
+    {
+      "score": 9,
+      "fact": "Biznismen Petr Borkovec nabídl Tomiovi Okamurovi červené Porsche a víno Bordeaux za odchod z politiky.",
+      "reason": "Konkrétní a zvláštní nabídka české politické postavičce, skvělé na kvíz.",
+      "title": "Finančník Borkovec nabízí Okamurovi porsche a přísun vína, když opustí politiku",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/domaci/borkovec-okamura-porsche-politika-bordeaux.A261219_153300_domaci_balu"
+    },
+    {
+      "score": 9,
+      "fact": "Miliardář Petr Borkovec nabídl Okamurovi Porsche, Bordeaux a platební přírůstek za politickou stopu.",
+      "reason": "Stejný fakt jako v článku 3, vysoké skóre pro konkrétnost a barevnost.",
+      "title": "Porsche a statisíce měsíčně. Miliardář má pro Okamuru pohádkový dar, chce za to jediné",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://zpravy.aktualne.cz/domaci/porsche-a-statisice-mesicne-miliardar-ma-pro-okamuru-pohadkovy-dar-chce-za-to-jedine/r~aaa2974a0571e3a5404604565bab4d0b/"
+    },
+    {
+      "score": 9,
+      "fact": "Čínské úřady kvůli nepřípustnému kostýmu stáhly z kin celovečerní Duna: Část třetí.",
+      "reason": "Ekzotické a absurdní dramatičení velké franšízy – přesně to, co by diváky v hospůdce dostalo.",
+      "title": "Čína zrušila premiéru třetí Duny, asi kvůli kostýmu inspirovanému dalajlamou",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/kultura-duna-cast-treti-dalajlama-cina-323394"
+    },
+    {
+      "score": 9,
+      "fact": "Krtek žijící na dně propasti Macocha dostal od průvodců jméno Pešek.",
+      "reason": "Viralní zvířecí story se specifickým jménem a lokací, typická pro pub kvíz.",
+      "title": "„Jeden odešel, druhý přišel.“ Krtek z Macochy dostal jméno po průvodci v penzi",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/brno/zpravy/krtek-macocha-jmeno-punkevni-jeskyne-navstevnici-pruvodce-penze.A261219_083741_brno-zpravy_svm"
+    },
+    {
+      "score": 9,
+      "fact": "V Kursku odhalili sochu Brežněvovi, kterou zaplatil otec Putinova asistenta.",
+      "reason": "Zvláštní spojení, věk 120 let a absurdní vzájemnost.",
+      "title": "V Kursku postavili sochu Brežněvovi. Zaplatil ji otec Putinova asistenta",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/leonid-breznev-kursko-rusko-pomnik-sovetsky-svaz-sssr.A261219_131726_zahranicni_aya"
+    },
+    {
+      "score": 9,
+      "fact": "Luigi Mangione dostal za vraždu šéfa UnitedHealthcare trest přes 35 let.",
+      "reason": "Viralní vražda a konkrétní, výrazný právní verdikt",
+      "title": "Mangione dostal za zastřelení šéfa pojišťovny UnitedHealthcare trest víc než 35 let",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-mangione-si-zaslouzi-dozivoti-uvedla-manzelka-zastreleneho-sefa-unitedhealthcare-323370"
+    },
+    {
+      "score": 8,
+      "fact": "Kourtney Kardashian prodala svou značku potravinových doplňků Lemme za jednu miliardu dolarů.",
+      "reason": "Slavná celebrity + obří číslo, jasný a pamatovatelný fakt.",
+      "title": "Kourtney Kardashian prodala za miliardu svou značku potravinových doplňků",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-kourtney-kardashian-prodala-za-miliardu-svou-znacku-potravinovych-doplnku-323231"
+    },
+    {
+      "score": 8,
+      "fact": "Jan Železný pobavil obecenstvo, když finského šampiona napadla skupina útočníků v Africe.",
+      "reason": "Kombinace slavné celebrity, nečekaného konfliktu a příjemného humoru.",
+      "title": "Finského oštěpaře zbili v Africe. Na reakci Železného dodnes vzpomíná",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/atletika-finskeho-ostepare-zbili-v-africe-na-reakci-zelezneho-dodnes-vzpomina-5597381"
+    },
+    {
+      "score": 8,
+      "fact": "Zpěvačka Drew Barrymore poděkovala za pobyt na psychiatrii, kam ji poslala máma ve věku 13 let.",
+      "reason": "Šokující detail z pozadí slavné herečky – často padající téma na popkulturálním kuízu.",
+      "title": "Jsem vděčná za svůj pobyt na psychiatrii ve 13 letech, říká Drew Barrymore",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/revue/spolecnost/jsem-vdecna-za-svuj-pobyt-na-psychiatrii-ve-13-letech-rika-drew-barrymore.A261212_103752_lidicky_nh"
+    },
+    {
+      "score": 8,
+      "fact": "Modelářka Cindy Crawfordová prožívá svůj první vánoční bez zesnulého syna Presleyho.",
+      "reason": "Emoční celebritní moment, který si lidé pamatují (smrt dceři).",
+      "title": "Cítím se úplně zlomená a hledám naději, říká po smrti syna Cindy Crawfordová",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/revue/spolecnost/citim-se-uplne-zlomena-a-hledam-nadeji-rika-po-smrti-syna-cindy-crawfordova.A261217_082847_lidicky_nh"
+    },
+    {
+      "score": 8,
+      "fact": "Novým trenérem americké fotbalové reprezentace se má stát bývalý kouč Belgie Roberto Martínez.",
+      "reason": "Silný šokový efekt: slavný a úspěšný trenér popřel Španělsko/Portugalsko (kontext: byl belgický kouč) a povede USA.",
+      "title": "Novým trenérem fotbalistů USA by se měl stát Španěl Martínez",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/fotbal-novym-trenerem-fotbalistu-usa-by-se-mel-stat-spanel-martinez-5598494"
+    },
+    {
+      "score": 8,
+      "fact": "Krtek na dně Macochy se stal atraktivou pro turisty a dostal jméno Pešek.",
+      "reason": "Doplněk již vyššího skóre, ale stále plní funkce poutavé historky bez podstatného dopadu.",
+      "title": "Krtek na dně propasti Macocha dostal jméno Pešek, stal se atrakcí",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-krtek-na-dne-propasti-macocha-dostal-jmeno-pesek-stal-se-atrakci-323381"
+    },
+    {
+      "score": 8,
+      "fact": "Justin Timberlake přiznal v dokumentu, že byl zneužit již ve školce.",
+      "reason": "Schockující přiznání známé celebrity, pevná odpověď jménem umělce.",
+      "title": "Justin Timberlake prozradil v novém dokumentu, že byl v dětství zneužit",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/revue/spolecnost/justin-timberlake-prozradil-v-novem-dokumentu-ze-byl-v-detstvi-zneuzit.A261218_203014_lidicky_nh"
+    },
+    {
+      "score": 8,
+      "fact": "Do stojícího letadla Ryanairu narazily pašerácké balóny.",
+      "reason": "Absurdní a vizuální situace, ideální pro otázky o podivných jevech.",
+      "title": "Podivná nehoda Ryanairu: Do stojícího letadla narazily pašerácké balony!",
+      "source": "Blesk",
+      "category": "world",
+      "url": "https://www.blesk.cz/clanek/zpravy-svet/855322/podivna-nehoda-ryanairu-do-stojiciho-letadla-narazily-paseracke-balony.html"
+    },
+    {
+      "score": 8,
+      "fact": "V Harbinu staví najvejsí na světě město z ledu, které roztáje.",
+      "reason": "Vizuálně silný úkaz s překvapivou škálou a dočasnou povahou.",
+      "title": "FOTO: Největší město na světě, které za pár měsíců roztaje",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-svet-foto-nejvetsi-mesto-na-svete-ktere-za-par-mesicu-roztaje-40613974"
+    },
+    {
+      "score": 8,
+      "fact": "V ruském městě Kursk odhalili pomník Leonidu Brežněvovi, pod jehož velením proběhlo invaze 68.",
+      "reason": "Absurdní odkaz na Brežněva v kontextu současné války a invaze z roku 1968.",
+      "title": "V ruském Kursku odhalili pomník Brežněvovi",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-v-ruskem-kursku-odhalili-pomnik-breznevovi-40614736"
+    },
+    {
+      "score": 8,
+      "fact": "Bývalá krasobruslařka Taťjana Navková si prohledá sankce a soudí se s EU.",
+      "reason": "Nečekaná kombinace sportovce, politika a právního sporu",
+      "title": "Nemůžu dceři ukázat svět. Manželka mluvčího Kremlu se kvůli sankcím soudí s EU",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-nemuzu-dceri-ukazat-svet-zena-mluvciho-kremlu-se-kvuli-sankcim-soudi-s-eu-40614544"
+    },
+    {
+      "score": 7,
+      "fact": "The New York Times vylovily českého tenistu Jana Kumstáta nadmíru za jeho neobvyklé koníčky.",
+      "reason": "Mezinárodní věnovnost malého českého sportovce, zajímavá pro znalost tenisu.",
+      "title": "„Vycházející hvězda tenisu.“ Nad Kumstátem žasnou v New York Times, baví je i koníčkem",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://sport.aktualne.cz/tenis/vychazejici-hvezda-tenisu-nad-kumstatem-zasnou-v-new-york-times-bavi-je-i-konickem/r~aaa2939c153a42bd48c723bf612fe796/"
+    },
+    {
+      "score": 7,
+      "fact": "Čínsky postavený Pelješický most praská jen čtyři roky po otevření.",
+      "reason": "Korekce nadávky na Číňany a EU, ale méně osobní.",
+      "title": "„Fušeřina století.“ Praská most, přes který jezdí Češi na dovolenou. Postavili ho Číňané za peníze EU",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/fuserina-stoleti-praska-most-pres-ktery-jezdi-cesi-na-dovolenou-postavili-ho-cinane-za-penize-eu/r~aaa293221cd7e87dbb257f08d8b1ad4e/"
+    }
+  ]
+}
