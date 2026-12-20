@@ -1,0 +1,1627 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz News — 2026-12-13 – 2026-12-19</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, sans-serif;
+      background: #f6f8fa;
+      color: #1a1a1a;
+      padding: 2rem 1rem;
+      max-width: 880px;
+      margin: 0 auto;
+    }
+    .masthead { margin-bottom: 1rem; }
+    .masthead h1 { font-size: 1.5rem; font-weight: 700; }
+    .masthead p { color: #555; margin-top: .25rem; font-size: .9rem; }
+
+    .archive {
+      display: flex; flex-wrap: wrap; gap: .3rem; align-items: center;
+      margin: 1rem 0 1.25rem; padding-bottom: 1rem;
+      border-bottom: 1px solid #e1e4e8;
+    }
+    .archive-label {
+      font-size: .74rem; color: #666; margin-right: .3rem;
+      text-transform: uppercase; letter-spacing: .04em;
+    }
+    .wk {
+      font-size: .76rem; padding: .22rem .45rem; border-radius: 4px;
+      text-decoration: none; color: #0969da; background: #fff;
+      border: 1px solid #d8dee4; white-space: nowrap;
+    }
+    .wk:hover { border-color: #0969da; background: #f0f6ff; }
+    .wk.active {
+      background: #1a1a1a; border-color: #1a1a1a; color: #fff; font-weight: 600;
+    }
+
+    .tabs {
+      display: flex; flex-wrap: wrap; gap: .35rem;
+      margin: 0 0 1.5rem;
+    }
+    .tab {
+      display: inline-flex; align-items: center; gap: .4rem;
+      background: #fff; border: 1px solid #d8dee4; color: #333;
+      padding: .45rem .7rem; border-radius: 6px; cursor: pointer;
+      font-size: .85rem; font-family: inherit;
+    }
+    .tab:hover:not(:disabled) { border-color: #0969da; color: #0969da; }
+    .tab.active {
+      background: #0969da; border-color: #0969da; color: #fff; font-weight: 600;
+    }
+    .tab:disabled { opacity: .45; cursor: default; }
+    .tab-n {
+      background: rgba(0,0,0,.08); border-radius: 10px;
+      padding: 0 .4rem; font-size: .75rem; font-weight: 600;
+    }
+    .tab.active .tab-n { background: rgba(255,255,255,.25); }
+
+    .toolbar {
+      display: flex; align-items: center; gap: .75rem;
+      background: #fff; border-radius: 8px; padding: .75rem 1rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,.08);
+      margin-bottom: 1.75rem; font-size: .9rem; color: #555;
+    }
+    .toolbar strong { color: #1a1a1a; }
+    #btn-download {
+      margin-left: auto;
+      background: #0969da; color: #fff; border: none;
+      padding: .45rem 1rem; border-radius: 6px; cursor: pointer;
+      font-size: .88rem; font-weight: 600; font-family: inherit;
+    }
+    #btn-download:hover { background: #0550ae; }
+    #btn-download:disabled { background: #8ab; cursor: default; }
+
+    .panel { display: none; }
+    .panel.active { display: block; }
+    .panel-head { margin-bottom: 1.25rem; }
+    .panel-head h1 { font-size: 1.2rem; font-weight: 700; }
+    .panel-head p { color: #666; font-size: .85rem; margin-top: .2rem; }
+
+    section { margin-bottom: 2.25rem; }
+    h2 { font-size: 1.05rem; font-weight: 600; margin-bottom: .7rem; }
+    .count { color: #888; font-weight: 400; font-size: .85rem; }
+    table { width: 100%; border-collapse: collapse; background: #fff;
+            border-radius: 8px; overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+    tr { border-bottom: 1px solid #eee; transition: background .15s; }
+    tr:last-child { border-bottom: none; }
+    tr.checked { background: #f0fff4; }
+    td { padding: .7rem .9rem; vertical-align: top; }
+    .cb-cell { width: 36px; text-align: center; }
+    .cb-cell input { width: 17px; height: 17px; cursor: pointer; accent-color: #1a7f37; }
+    td:nth-child(2) { width: 60px; text-align: center; }
+    .badge { display: inline-block; color: #fff; font-weight: 700;
+             font-size: .8rem; padding: .2rem .5rem;
+             border-radius: 4px; white-space: nowrap; }
+    .fact { font-size: .97rem; line-height: 1.45; }
+    .fact a { color: #0969da; text-decoration: none; margin-left: .3rem; }
+    .fact a:hover { text-decoration: underline; }
+    .meta { font-size: .8rem; color: #555; width: 160px; }
+    .reason { color: #888; font-style: italic; }
+    .empty { color: #888; font-size: .9rem; background: #fff; padding: 1rem;
+             border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+    footer { margin-top: 3rem; font-size: .8rem; color: #999; text-align: center; }
+    @media (max-width: 600px) { .meta { display: none; } }
+  </style>
+</head>
+<body>
+  <div class="masthead">
+    <h1>Quiz News</h1>
+    <p>2026-12-13 – 2026-12-19</p>
+  </div>
+
+  <nav class="archive"><span class="archive-label">Týdny</span><span class="wk active" title="2026-12-13 – 2026-12-19">W50 &middot; 13.12.</span><a class="wk" href="2026-W49.html" title="2026-12-06 – 2026-12-12">W49 &middot; 6.12.</a><a class="wk" href="2026-W48.html" title="2026-11-29 – 2026-12-05">W48 &middot; 29.11.</a><a class="wk" href="2026-W47.html" title="2026-11-22 – 2026-11-28">W47 &middot; 22.11.</a><a class="wk" href="2026-W46.html" title="2026-11-15 – 2026-11-21">W46 &middot; 15.11.</a><a class="wk" href="2026-W45.html" title="2026-11-08 – 2026-11-14">W45 &middot; 8.11.</a><a class="wk" href="2026-W44.html" title="2026-11-01 – 2026-11-07">W44 &middot; 1.11.</a><a class="wk" href="2026-W43.html" title="2026-10-25 – 2026-10-31">W43 &middot; 25.10.</a><a class="wk" href="2026-W42.html" title="2026-10-18 – 2026-10-24">W42 &middot; 18.10.</a><a class="wk" href="2026-W41.html" title="2026-10-11 – 2026-10-17">W41 &middot; 11.10.</a><a class="wk" href="2026-W40.html" title="2026-10-04 – 2026-10-10">W40 &middot; 4.10.</a><a class="wk" href="2026-W39.html" title="2026-09-27 – 2026-10-03">W39 &middot; 27.9.</a><a class="wk" href="2026-W33.html" title="2026-08-09 – 2026-08-15">W33 &middot; 9.8.</a><a class="wk" href="2026-W32.html" title="2026-08-02 – 2026-08-08">W32 &middot; 2.8.</a><a class="wk" href="2026-W31.html" title="2026-07-26 – 2026-08-01">W31 &middot; 26.7.</a><a class="wk" href="2026-W30.html" title="2026-07-19 – 2026-07-25">W30 &middot; 19.7.</a><a class="wk" href="2026-W29.html" title="2026-07-12 – 2026-07-18">W29 &middot; 12.7.</a><a class="wk" href="2026-W28.html" title="2026-07-05 – 2026-07-11">W28 &middot; 5.7.</a><a class="wk" href="2026-W27.html" title="2026-06-28 – 2026-07-04">W27 &middot; 28.6.</a><a class="wk" href="2026-W26.html" title="2026-06-21 – 2026-06-27">W26 &middot; 21.6.</a><a class="wk" href="2026-W25.html" title="2026-06-14 – 2026-06-20">W25 &middot; 14.6.</a><a class="wk" href="2026-W24.html" title="2026-06-07 – 2026-06-13">W24 &middot; 7.6.</a><a class="wk" href="2026-W23.html" title="2026-05-31 – 2026-06-06">W23 &middot; 31.5.</a><a class="wk" href="2026-W22.html" title="2026-05-24 – 2026-05-30">W22 &middot; 24.5.</a><a class="wk" href="2026-W21.html" title="2026-05-17 – 2026-05-23">W21 &middot; 17.5.</a><a class="wk" href="2026-W20.html" title="2026-05-10 – 2026-05-16">W20 &middot; 10.5.</a><a class="wk" href="2026-W19.html" title="2026-05-03 – 2026-05-09">W19 &middot; 3.5.</a><a class="wk" href="2026-W18.html" title="2026-04-26 – 2026-05-02">W18 &middot; 26.4.</a><a class="wk" href="2026-W17.html" title="2026-04-19 – 2026-04-25">W17 &middot; 19.4.</a><a class="wk" href="2026-W16.html" title="2026-04-12 – 2026-04-18">W16 &middot; 12.4.</a><a class="wk" href="2026-W15.html" title="2026-04-05 – 2026-04-11">W15 &middot; 5.4.</a></nav>
+
+  <nav class="tabs"><button class="tab active" data-tab="week">Týden<span class="tab-n">20</span></button><button class="tab missing" data-tab="2026-12-13" disabled title="no day file">Ne 13.12.<span class="tab-n">–</span></button><button class="tab" data-tab="2026-12-14">Po 14.12.<span class="tab-n">20</span></button><button class="tab" data-tab="2026-12-15">Út 15.12.<span class="tab-n">20</span></button><button class="tab" data-tab="2026-12-16">St 16.12.<span class="tab-n">20</span></button><button class="tab" data-tab="2026-12-17">Čt 17.12.<span class="tab-n">20</span></button><button class="tab" data-tab="2026-12-18">Pá 18.12.<span class="tab-n">20</span></button><button class="tab" data-tab="2026-12-19">So 19.12.<span class="tab-n">20</span></button></nav>
+
+  <div class="toolbar">
+    <span>Tick the facts that were <strong>actually good</strong> for the quiz</span>
+    <span id="checked-count">0 selected</span>
+    <button id="btn-download" disabled>&#11015; Download feedback</button>
+  </div>
+
+  
+      <div class="panel active" data-panel="week">
+        <div class="panel-head">
+          <h1>Týden – nejlepší zprávy</h1>
+          <p>Re-ranked top 20 from 115 candidates · 2026-12-13 – 2026-12-19</p>
+        </div>
+        
+        <section>
+          <h2>🇨🇿 Czech <span class="count">16</span></h2>
+          <table><tbody>
+            <tr data-id="week:1">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="week:1">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Ex-pilot F1 Clay Regazzoni po těžké havárii závodil na speciálně upravené Tatre 815. <a href="https://sport.aktualne.cz/ostatni-sporty/motorismus/regazzoni-po-tezke-havarii-vymenil-formuli-1-za-tatru-s-rucnim-ovladanim/r~aaa2998be61c4b15ae10159cb9058e48/" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Aktuálně.cz<br>
+                  <span class="reason">Překvapivý příběh hrdiny s nečekaným spojením (F1 + Tatra + ruční ovládání).</span></td>
+            </tr>
+            <tr data-id="week:2">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="week:2">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Benátské bienále 2028 poprvé povede arabská kurátorka Húr al-Kásimí. <a href="https://www.seznamzpravy.cz/clanek/kultura-benatske-bienale-hur-al-kasimi-kuratorka-322986" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Seznam Zprávy<br>
+                  <span class="reason">Historická premiéra s jasným jménem, zajímavá kulturní novinka.</span></td>
+            </tr>
+            <tr data-id="week:3">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="week:3">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">V pražském kostelním betlémě se objevila figurka prezidenta Pavla na motorce. <a href="https://www.idnes.cz/praha/zpravy/praha-prezident-petr-pavel-betlem-podobizna.A261216_122154_praha-zpravy_pluh" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Vizualizní, absurdní a přímo se vztahuje k celostátnímu prezidentovi.</span></td>
+            </tr>
+            <tr data-id="week:4">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="week:4">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Sedmnáctiletý Anglo Archie Self vyřadil na MS ve šipkách vyhlášeného favorita v Alexandra Palace. <a href="https://www.sport.cz/clanek/ostatni-sedmnactilety-teenager-sokoval-vyhrou-na-ms-zrodila-se-hvezda-pisi-v-anglii-5597223" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Sport.cz<br>
+                  <span class="reason">Konkrétní mladý sportovec, velké překvapení, jasný výstřel.</span></td>
+            </tr>
+            <tr data-id="week:5">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="week:5">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Jensen Huang přiznal v Kongresu mimomanželské vztahy, se kterými souvisí kauza o pašování. <a href="https://www.seznamzpravy.cz/clanek/ekonomika-sef-nvidie-v-kongresu-priznal-nekolik-mimomanzelskych-pomeru-s-cizinkami-323048" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Seznam Zprávy<br>
+                  <span class="reason">Konkrétní celebrita, překvapivé přiznání, negativní trestní důsledek</span></td>
+            </tr>
+            <tr data-id="week:6">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="week:6">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Česká herecká legenda Václav Vacek zemřel ve 64 letech, přičinou úhodu byl rakovinový nádor, který mu vzal i vzrůstající hlas. <a href="https://www.blesk.cz/clanek/celebrity-ceske-celebrity/855016/smrt-hvezdy-copak-je-to-za-vojaka-vacka-64-zabila-ho-rakovina-nejdriv-mu-vzala-hlas.html" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Blesk<br>
+                  <span class="reason">Smrt milované celebrity s konkrétním věkem; ověření příčiny je na otázku &#x27;jak zemřel&#x27; ideální.</span></td>
+            </tr>
+            <tr data-id="week:9">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="week:9">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Britský velvyslanec Matt Field si do kufru na Vánoce sbalil kapra a sandály. <a href="https://www.idnes.cz/zpravy/domaci/britsky-velvyslanec-matt-field-louceni-bramborovy-salat.A261217_123459_domaci_ikul" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Šarmantní příběh, konkrétní detail (kapr, sandály) a osoba</span></td>
+            </tr>
+            <tr data-id="week:10">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="week:10">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Jennifer Lopez po 14 letech přijede zpět na koncert do Prahy. <a href="https://www.seznamzpravy.cz/clanek/kultura-jennifer-lopez-2027-koncert-323106" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Seznam Zprávy<br>
+                  <span class="reason">Velká hvězda, konkrétní město a milník let – typická kvalitní kultura.</span></td>
+            </tr>
+            <tr data-id="week:11">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="week:11">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">První díl hororové série Vřískut měl premiéru přesně před třiceti lety, částečně v roce 1996. <a href="https://magazin.aktualne.cz/kultura/film/pred-30-lety-mel-premieru-prvni-snimek-hororove-serie-vriskot-celosvetove-vydelala-pres-miliardu-dolaru/r~aaa29c1e36efb61bb193bafd73839f3c/" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Aktuálně.cz<br>
+                  <span class="reason">Oslava kultovního jevu (Vřískut) a kulaté výročí (30 let) — klasika</span></td>
+            </tr>
+            <tr data-id="week:12">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="week:12">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Etiopanka Tigist Assefaová vyhrála Berlínský maraton přes nesmírné zdravotní omezení. <a href="https://www.seznamzpravy.cz/clanek/sport-na-hrane-nemozneho-etiopanka-dobehla-maraton-bez-achilovky-323001" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Seznam Zprávy<br>
+                  <span class="reason">Šokující lidský výkon zasáhl svět, výjimečný příběh.</span></td>
+            </tr>
+            <tr data-id="week:14">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="week:14">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Michelle Obama přiznala, že jí dceři pomáhají vybírat vibrátory pro jejich potřeby. <a href="https://www.blesk.cz/clanek/zpravy-pribehy/855165/michelle-obama-sokovala-v-podcastu-dcery-mi-pomahaji-vybirat-vibratory.html" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Blesk<br>
+                  <span class="reason">Znetečující a konkrétní výroka celebrity, která funguje jako výborná &#x27;zdradná&#x27; otázka.</span></td>
+            </tr>
+            <tr data-id="week:15">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="week:15">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Bianca Censori v New Yorku odhalila třímetrovou robotickou figuru sebe, u které se Kanye West sklonil k zemi. <a href="https://www.idnes.cz/zpravy/revue/vztahy-a-sex/bianca-censori-ukazala-robotickou-dvojnici-kanye-west-pred-ni-musel-na-kolena.A261218_093512_sex_zar" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Slavná párová instalace s vizuálním, humorným detaelem (sklonil se k zemi) a konkrétním názem díla.</span></td>
+            </tr>
+            <tr data-id="week:16">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="week:16">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Metoděj Jílek je nejmladším vítězem ankety Sportovec roku za posledních 50 let. <a href="https://www.irozhlas.cz/sport/ostatni-sporty/sportovec-roku-metodej-jilek-rychlobrusleni-sport-tenis-linda-noskova-zuzana_2612192310_ssi" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iROZHLAS<br>
+                  <span class="reason">Konkrétní jméno spojené s rekordní věkovou mezerou (50 let), ideální pro kvíz.</span></td>
+            </tr>
+            <tr data-id="week:17">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="week:17">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Biznismen Petr Borkovec nabídl Tomiovi Okamurovi červené Porsche a víno Bordeaux za odchod z politiky. <a href="https://www.idnes.cz/zpravy/domaci/borkovec-okamura-porsche-politika-bordeaux.A261219_153300_domaci_balu" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Konkrétní a zvláštní nabídka české politické postavičce, skvělé na kvíz.</span></td>
+            </tr>
+            <tr data-id="week:18">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="week:18">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Čínské úřady kvůli nepřípustnému kostýmu stáhly z kin celovečerní Duna: Část třetí. <a href="https://www.seznamzpravy.cz/clanek/kultura-duna-cast-treti-dalajlama-cina-323394" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Seznam Zprávy<br>
+                  <span class="reason">Ekzotické a absurdní dramatičení velké franšízy – přesně to, co by diváky v hospůdce dostalo.</span></td>
+            </tr>
+            <tr data-id="week:19">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="week:19">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Krtek žijící na dně propasti Macocha dostal od průvodců jméno Pešek. <a href="https://www.idnes.cz/brno/zpravy/krtek-macocha-jmeno-punkevni-jeskyne-navstevnici-pruvodce-penze.A261219_083741_brno-zpravy_svm" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Viralní zvířecí story se specifickým jménem a lokací, typická pro pub kvíz.</span></td>
+            </tr></tbody></table>
+        </section>
+        <section>
+          <h2>🌍 World <span class="count">4</span></h2>
+          <table><tbody>
+            <tr data-id="week:0">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="week:0">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Slovenský premiér Fico nazval ministryni Kolíkovou „netvorem v ženské sukni“. <a href="https://www.idnes.cz/zpravy/zahranicni/slovensko-robert-fico-projev-maria-kolikova-netvor-v-zenske-sukni-parlament.A261214_091512_zahranicni_kha" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Konkrétní český/slovenský politik v šokující a vulgární výpovědi.</span></td>
+            </tr>
+            <tr data-id="week:7">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="week:7">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Putin vtipkoval, že se na textu ruské hymny podílel poté, co zapomněl sloka. <a href="https://www.idnes.cz/zpravy/zahranicni/rusko-vladimir-putin-vers-hymna-autorstvi.A261216_135113_zahranicni_kha" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Výborný fakt: konkrétní osoba (Putin) + trapas + absurdní komentář (autorský podíl).</span></td>
+            </tr>
+            <tr data-id="week:8">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="week:8">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Šéf Nvidia Jensen Huang přiznal, že měl několik mimomanželských poměrů s cizinkami. <a href="https://ct24.ceskatelevize.cz/clanek/svet/huang-se-priznal-k-nekolika-mimomanzelskym-pomerum-s-cizinkami-pise-reuters-380521" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">ČT24<br>
+                  <span class="reason">High-profile tech celebrity + scandalous personal revelation = perfect pub quiz material.</span></td>
+            </tr>
+            <tr data-id="week:13">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="week:13">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Ukrajina a Rusko vyměnily rekordních 2004 válečných zajatců jednoho druhu. <a href="https://zpravy.aktualne.cz/zahranici/zachazeli-s-nami-jako-se-psy-ukrajinci-s-rusy-dostali-krasny-vanocni-darek-mini-trump/r~aaa29e23e00c72bdc998493b340ace28/" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Aktuálně.cz<br>
+                  <span class="reason">Velké číslo a specifický historický rekord (největší výměna).</span></td>
+            </tr></tbody></table>
+        </section>
+      </div>
+      <div class="panel" data-panel="2026-12-13">
+        <div class="panel-head">
+          <h1>Ne 2026-12-13</h1>
+          <p>No day file for this date.</p>
+        </div>
+        <p class="empty">No facts kept for this day.</p>
+      </div>
+      <div class="panel" data-panel="2026-12-14">
+        <div class="panel-head">
+          <h1>Po 2026-12-14</h1>
+          <p>Kept 20 of 180 scored · 639 articles published that day</p>
+        </div>
+        
+        <section>
+          <h2>🇨🇿 Czech <span class="count">13</span></h2>
+          <table><tbody>
+            <tr data-id="2026-12-14:3">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-14:3">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Warren Buffett věnoval v závěti na charitu akcie za 3,65 bilionu korun. <a href="https://www.seznamzpravy.cz/clanek/ekonomika-zavet-warrena-buffetta-miliony-zamestnancum-i-novinarkam-akcie-na-charitu-322936" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Seznam Zprávy<br>
+                  <span class="reason">Konkrétní, šokující finanční čislo od zesnulého miliardáře.</span></td>
+            </tr>
+            <tr data-id="2026-12-14:4">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-14:4">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Kanye West a Bianca Censoriová plánují obnovit manželský slib v obří kopuli v Beverly Hills. <a href="https://www.blesk.cz/clanek/celebrity-svetove-celebrity/854891/necekany-krok-kanye-westa-obri-kupole-a-velke-plany-s-biancou-jen-4-roky-po-svatbe.html" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Blesk<br>
+                  <span class="reason">Slavná manželství s nečekaným architektonickým doplňkem, který zaujme publikum.</span></td>
+            </tr>
+            <tr data-id="2026-12-14:5">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-14:5">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Novým policejním prezidentem v Česku se stane Tomáš Kubík, který nahradí Vondráška. <a href="https://zpravy.aktualne.cz/domaci/policejnim-prezidentem-bude-kubik-metnar-prijal-vondraskovu-rezignaci/r~aaa29cd9902cadf384f26e6dce3dddee/" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Aktuálně.cz<br>
+                  <span class="reason">Velká nominace v proslulé česko-slovenské politické a policejní scéně jasně definovaná.</span></td>
+            </tr>
+            <tr data-id="2026-12-14:6">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-14:6">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Mickeyho Mouse pojmenovala Walt Disney sama jeho manželka. <a href="https://magazin.aktualne.cz/kultura/film/walt-disney-prezil-dva-bankroty-a-jeden-velky-podraz-slavneho-mickeyho-pojmenovala-jeho-zena/r~aaa29f1a4ede5023f8577a0d2ec1a113/" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Aktuálně.cz<br>
+                  <span class="reason">Nečekaný původ jména nejznámější postavy světa je skvělé kvízové taháké</span></td>
+            </tr>
+            <tr data-id="2026-12-14:7">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-14:7">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Karel Gott shromažďoval knihy o esoterice a viníval jezírka za zemětřesení. <a href="https://magazin.aktualne.cz/gott-mel-knihovnu-plnou-spisu-o-iluminatech-vinil-je-i-ze-zemetreseni-rika-horacek/r~aaa29cd0aa8c3dbeff33eec1713cfeec/" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Aktuálně.cz<br>
+                  <span class="reason">Šokující kontrast k veřejnému obrazu legendární zpěváka, láká na zahuštění</span></td>
+            </tr>
+            <tr data-id="2026-12-14:12">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-14:12">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Rodinova socha Myslitel se našla v ženevském bytě pozůstatků zakladatele agentury Reuters. <a href="https://www.idnes.cz/kultura/vytvarne-umeni/slavnou-sochu-myslitele-nasli-v-zenevskem-byte-vlastnila-ji-rodina-vlivnych-novinaru.A261214_090925_vytvarne-umeni_wall" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Silný fakt: ztracená socha se našla po letech, konkrétní místo a jméno.</span></td>
+            </tr>
+            <tr data-id="2026-12-14:13">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-14:13">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Michal David oznámil, že jeho turné v roce 2027 bude jeho poslední v důsledku sporu. <a href="https://www.blesk.cz/clanek/celebrity-ceske-celebrity/854871/michal-david-sokuje-oznamil-konec-kvuli-valce-o-discopribeh.html" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Blesk<br>
+                  <span class="reason">Veřejně známá osoba oznámila konec kariéry, specifický rok a motiv.</span></td>
+            </tr>
+            <tr data-id="2026-12-14:14">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-14:14">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Greta Gerwigová režíruje novou adaptaci Čarodějova synovce, hvězdnou roli hraje Daniel Craig. <a href="https://magazin.aktualne.cz/kultura/film/a-ty-na-magii-veris-do-kin-miri-film-narnie-carodejuv-synovec-s-danielem-craigem/r~aaa29fcba03c1fc0684b38a1aa3b14ee/" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Aktuálně.cz<br>
+                  <span class="reason">Kombinace známé režisérky a proslulé hvězdy na válečném hollywoodském poli.</span></td>
+            </tr>
+            <tr data-id="2026-12-14:15">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-14:15">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Šéf Ferrari Frédéric Vasseur rezignoval na pozici manažera z důvodu osobních problémů. <a href="https://www.sport.cz/clanek/moto-formule-1-sef-staje-ferrari-z-osobnich-duvodu-konci-5596881" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Sport.cz<br>
+                  <span class="reason">Šokující odvolání klíčové osobnosti v motoristickém športu</span></td>
+            </tr>
+            <tr data-id="2026-12-14:16">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-14:16">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Lorenzo Lamas ze seriálu Správník přiznal, že měl před šestnácti lety plastiku obličeje. <a href="https://www.idnes.cz/zpravy/revue/spolecnost/odpadlik-lorenzo-lamas-priznal-plastiku-obliceje-podstoupil-ji-pred-lety.A261208_134218_lidicky_zar" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Známost odhalující, že slábnoucí hvězda působí dál</span></td>
+            </tr>
+            <tr data-id="2026-12-14:17">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-14:17">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Tři dny po bezprecedentní výhře Slavie nad Bayernem (5:3) musel tenagger přijmout další prohru v Bundeslize. <a href="https://www.sport.cz/clanek/fotbal-bundesliga-cesi-znovu-sestrelili-bayern-coufal-dekoval-slavii-vy-jste-je-unavili-my-dorazili-5596877" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Sport.cz<br>
+                  <span class="reason">Silný sportovní úhel s konkrétním skóre a nečekaným sledem událostí.</span></td>
+            </tr>
+            <tr data-id="2026-12-14:18">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-14:18">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Tento rok byla antarktická ozonová díra největší za posledních jedenáct let a zanikla za pár dní. <a href="https://ct24.ceskatelevize.cz/clanek/veda/obri-ozonova-dira-se-letos-zacelila-behem-par-dni-380455" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">ČT24<br>
+                  <span class="reason">Vědecký fakt s konkrétním číslem (11 let) a nečekaným výskytem.</span></td>
+            </tr>
+            <tr data-id="2026-12-14:19">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-14:19">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Dostál už potřetí v řadě nedostal důvěru, ale Anaheim vyhrál. <a href="https://www.sport.cz/clanek/hokej-nhl-boston-bez-pastrnaka-prohral-v-nhl-druhy-zapas-ve-dvou-dnech-5596859" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Sport.cz<br>
+                  <span class="reason">Sportovní statistika s konkrétním číslem (3x) a jmenem.</span></td>
+            </tr></tbody></table>
+        </section>
+        <section>
+          <h2>🌍 World <span class="count">7</span></h2>
+          <table><tbody>
+            <tr data-id="2026-12-14:0">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-14:0">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Slovenský premiér Fico nazval ministryni Kolíkovou „netvorem v ženské sukni“. <a href="https://www.idnes.cz/zpravy/zahranicni/slovensko-robert-fico-projev-maria-kolikova-netvor-v-zenske-sukni-parlament.A261214_091512_zahranicni_kha" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Konkrétní český/slovenský politik v šokující a vulgární výpovědi.</span></td>
+            </tr>
+            <tr data-id="2026-12-14:1">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-14:1">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Děti v Bavorsku našly zlatý poklad za 700 tisíc korun a policie jim ho nechala. <a href="https://www.idnes.cz/zpravy/zahranicni/deti-nasly-v-lese-v-bavorsku-zlaty-poklad-za-700-tisic-korun-ted-si-ho-smeji-nechat.A261214_141012_zahranicni_wall" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Zábavný příběh s konkrétní sumou a půvabnými hrdiny (dětmi) ideální pro kvíz.</span></td>
+            </tr>
+            <tr data-id="2026-12-14:2">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-14:2">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Ředitel mnichovské univerzity radil ruské studentce, ať raději studuje v Íránu. <a href="https://www.novinky.cz/clanek/zahranicni-evropa-evropa-je-nebezpecna-studujte-radsi-v-iranu-reditel-skoly-v-mnichove-zaskocil-rusku-40613598" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Novinky.cz<br>
+                  <span class="reason">Kontroverzní citace, zarážející srovnání (Evropa = nebezpečná vs. Írán), skvělý conversation piece.</span></td>
+            </tr>
+            <tr data-id="2026-12-14:8">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-14:8">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Ukrajinský veterán Ruslan, který o válce přišel o končetiny, dojel s knižním bestsellerem. <a href="https://www.blesk.cz/clanek/zpravy-svet-valka-na-ukrajine/854537/ruslan-prisel-ve-valce-o-ruce-i-nohy-nevzdal-se-napsal-knihu-a-dojal-britskou-princeznu.html" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Blesk<br>
+                  <span class="reason">Příběh s lidskouドラマtou a spojením s britskou princeznou Annou.</span></td>
+            </tr>
+            <tr data-id="2026-12-14:9">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-14:9">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Ruské drony zničila na ostrově Chortycja Muzeum lodní dopravy ukrajinských kozáků. <a href="https://ct24.ceskatelevize.cz/clanek/svet/rusove-znicili-unikatni-muzeum-lodi-ukrajinskych-kozaku-380472" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">ČT24<br>
+                  <span class="reason">Konkrétní zničení unikátní kulturní památky (kozácké lodi) je citlivé téma.</span></td>
+            </tr>
+            <tr data-id="2026-12-14:10">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-14:10">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Ruský ministr Lavrov letěl do Miami na summit G20 celých 21 hodin. <a href="https://www.novinky.cz/clanek/zahranicni-amerika-lavrov-letel-do-miami-pres-21-hodin-40613788" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Novinky.cz<br>
+                  <span class="reason">Konkrétní a nezvyklý fakt s přesným číslem hodin.</span></td>
+            </tr>
+            <tr data-id="2026-12-14:11">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-14:11">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Bývalý šéf srbského generálního štábu tvrdí, že do výbuchu míří stopy do Česka. <a href="https://zpravy.aktualne.cz/zahranici/kreml-si-po-vybuchu-v-srbsku-mne-ruce-jedna-stopa-ale-miri-do-ceska/r~aaa291cd4d8c9f32e181ac644d237745/" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Aktuálně.cz<br>
+                  <span class="reason">Nečekané propojení české země s dramatickou zahraniční událostí, jasná odpověď &#x27;Česko&#x27;.</span></td>
+            </tr></tbody></table>
+        </section>
+      </div>
+      <div class="panel" data-panel="2026-12-15">
+        <div class="panel-head">
+          <h1>Út 2026-12-15</h1>
+          <p>Kept 20 of 180 scored · 618 articles published that day</p>
+        </div>
+        
+        <section>
+          <h2>🇨🇿 Czech <span class="count">13</span></h2>
+          <table><tbody>
+            <tr data-id="2026-12-15:0">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-15:0">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Ex-pilot F1 Clay Regazzoni po těžké havárii závodil na speciálně upravené Tatre 815. <a href="https://sport.aktualne.cz/ostatni-sporty/motorismus/regazzoni-po-tezke-havarii-vymenil-formuli-1-za-tatru-s-rucnim-ovladanim/r~aaa2998be61c4b15ae10159cb9058e48/" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Aktuálně.cz<br>
+                  <span class="reason">Překvapivý příběh hrdiny s nečekaným spojením (F1 + Tatra + ruční ovládání).</span></td>
+            </tr>
+            <tr data-id="2026-12-15:1">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-15:1">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Benátské bienále 2028 poprvé povede arabská kurátorka Húr al-Kásimí. <a href="https://www.seznamzpravy.cz/clanek/kultura-benatske-bienale-hur-al-kasimi-kuratorka-322986" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Seznam Zprávy<br>
+                  <span class="reason">Historická premiéra s jasným jménem, zajímavá kulturní novinka.</span></td>
+            </tr>
+            <tr data-id="2026-12-15:2">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-15:2">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Řidič Land Roveru v Číně po srážce narazil zpáteчкой do střechy auta před sebou. <a href="https://www.novinky.cz/clanek/koktejl-ridic-land-roveru-v-cine-po-bouracce-zaradil-zpatecku-zastavil-se-na-strese-vozu-za-sebou-40611915" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Novinky.cz<br>
+                  <span class="reason">Virusový video příběh s vizuálně zábavným a absurdním výsledkem dopravní nehody.</span></td>
+            </tr>
+            <tr data-id="2026-12-15:3">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-15:3">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Divadlo Bez zábradlí ve Zkuši na scéně uvele hru autora Sběratelky kostí Floriana Zellera. <a href="https://www.novinky.cz/clanek/kultura-divadlo-kunderuv-pritel-zeller-znovu-v-cesku-divadlo-bez-zabradli-uvadi-jeho-druhou-stranu-kulis-40613303" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Novinky.cz<br>
+                  <span class="reason">Spojení žijícího slavného dramatika s kontextem Kundera a českým divadlem.</span></td>
+            </tr>
+            <tr data-id="2026-12-15:4">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-15:4">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Zemřel Roland Seidler, legendární hvězda z příběhů o Vinnetouovi, ve věku 75 let. <a href="https://www.blesk.cz/clanek/celebrity-svetove-celebrity/854967/smutna-zprava-pro-milovniky-mayovek-zemrel-legendarni-predstavitel-vinnetoua-bylo-mu-75-let.html" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Blesk<br>
+                  <span class="reason">Smrt ikonické postavy z české i evropské popkultury, dobrá vědomostní otázka.</span></td>
+            </tr>
+            <tr data-id="2026-12-15:5">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-15:5">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Dálniční projekt D35 se po padesáti letech dostaví do zdárného konce. <a href="https://www.idnes.cz/pardubice/zpravy/dostavba-dalnice-d35-ppp-opatovec-stare-mesto-mohelnice-vialliance35.A261215_084325_pardubice-zpravy_lati" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Konkrétní číslo (50 let) v souvislosti s významnou infrastrukturní událostí.</span></td>
+            </tr>
+            <tr data-id="2026-12-15:6">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-15:6">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Šumperské varhany po 150 letech dohrály a hromadně zkolabovaly. <a href="https://www.irozhlas.cz/zpravy-domov/po-temer-150-letech-dohraly-farnost-v-raponine-na-sumpersku-porada-sbirku-na_2612151002_aru" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iROZHLAS<br>
+                  <span class="reason">Lidská zvěst s překvapivým rozmezím let (téměř 150).</span></td>
+            </tr>
+            <tr data-id="2026-12-15:7">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-15:7">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">ChatGPT v zdrojových kódech monitorů odhalil tajné klíče pro odposlech. <a href="https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-tajne-klice-se-ukryvaly-v-monitorech-nasel-je-chatgpt-40613860" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Novinky.cz<br>
+                  <span class="reason">Nepředvídatelné využití AI k odhalení skryté hrozby.</span></td>
+            </tr>
+            <tr data-id="2026-12-15:8">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-15:8">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Zápisky Ivana Jonáka odhalily, že po návratu do Prahy dělal Krlu Krylovi osobního ochranku. <a href="https://www.blesk.cz/clanek/celebrity-ceske-celebrity/854942/jonakovy-spisky-odhalily-delal-ochranku-karlu-krylovi.html" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Blesk<br>
+                  <span class="reason">Slavná celebrita, překvapivá anekdota, širší dostupnost.</span></td>
+            </tr>
+            <tr data-id="2026-12-15:16">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-15:16">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Mick Jagger a Robert De Niro ztvárnili matku s otcem Panny Marie v pořadu Saturday Night Live. <a href="https://www.idnes.cz/kultura/film-televize/saturday-night-live-mick-jagger-de-niro-scenka-bavi-internet.A261215_144716_filmvideo_ikul" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Kombinace slavných hokejek a nečekaný komický kontext.</span></td>
+            </tr>
+            <tr data-id="2026-12-15:17">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-15:17">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Rozvod Bohuše a Lucie Matušových trval pouhé 45 minut. <a href="https://www.blesk.cz/clanek/celebrity-ceske-celebrity/854987/rozvod-bohuse-matuse-lucinka-se-skryvala.html" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Blesk<br>
+                  <span class="reason">Specifický časový údaj a známé jméno (tvář Prodaného).</span></td>
+            </tr>
+            <tr data-id="2026-12-15:18">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-15:18">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Zápal plic prodělaný Václavem Havlem v ostravské sazi mu podlomil zdraví na zbytek života. <a href="https://magazin.aktualne.cz/z-ostravske-cely-az-na-hrad-zapal-plic-z-hermanic-podlomil-havlovi-zdravi-na-zbytek-zivota/r~aaa295c0dbf2ba118f3516b5744a00ae/" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Aktuálně.cz<br>
+                  <span class="reason">Konkrétní zdravotní pohled na známou postavu s příčinou poměrně nezvučnou.</span></td>
+            </tr>
+            <tr data-id="2026-12-15:19">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-15:19">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Sborný trenér Feyenoordu Giovanni van Bronckhorst rezignoval po 11 zápasech bez výhry. <a href="https://www.sport.cz/clanek/fotbal-evropske-ligy-van-bronckhorst-skoncil-po-jedenacti-zapasech-bez-vyhry-na-lavicce-feyenoordu-5597063" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Sport.cz<br>
+                  <span class="reason">Konkrétní číslo a jméno, typický sportovní událost, ale bez absurdního výstřelku.</span></td>
+            </tr></tbody></table>
+        </section>
+        <section>
+          <h2>🌍 World <span class="count">7</span></h2>
+          <table><tbody>
+            <tr data-id="2026-12-15:9">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-15:9">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Syn Milorada Dodika se stal nejmladším premiérem Republiky srbské v historii. <a href="https://zpravy.aktualne.cz/zahranici/syn-milorada-dodika-se-stal-premierem-republiky-srbske-je-nejmladsi-v-jeji-historii/r~aaa294084de7142f985d709a06b4ff61/" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Aktuálně.cz<br>
+                  <span class="reason">Koutý konflikt, dynastický převrat a konkrétní rekord s cílem &#x27;nejmladší&#x27;.</span></td>
+            </tr>
+            <tr data-id="2026-12-15:10">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-15:10">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Celý policejní sbor v malém oklahomském městě hromadně rezignoval kvůli zákroku proti starší ženě. <a href="https://ct24.ceskatelevize.cz/clanek/svet/cely-policejni-sbor-mesta-v-oklahome-rezignoval-po-zasahu-proti-sedmdesatilete-ridicce-380487" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">ČT24<br>
+                  <span class="reason">Shokující kolektivní reakce (celý sbor rezignoval), specifický a nečekaný vývoj.</span></td>
+            </tr>
+            <tr data-id="2026-12-15:11">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-15:11">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Zemřel šedesátiletý brazilský náčelník Raoni Metuktire, známý spolupráce se Stingem. <a href="https://zpravy.aktualne.cz/zahranici/detstvi-v-izolaci-70-let-aktivismu-i-tour-se-stingem-odesel-nejslavnejsi-amazonsky-nacelnik/r~aaa294c1547865220226e33b999f18c4/" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Aktuálně.cz<br>
+                  <span class="reason">Úmrtí známé světové osobnosti s odkazem na populárního hudebníka.</span></td>
+            </tr>
+            <tr data-id="2026-12-15:12">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-15:12">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Lavrov zmatkovat ve francouzštině a Trump spával na summitu G20. <a href="https://www.idnes.cz/zpravy/zahranicni/usa-summit-g20-donald-trump-video-erdogan-lavrov-stubb.A261215_104505_zahranicni_kha" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Vtipná událost s konkrétními lámeckými okety, fajn tah pro kvíz.</span></td>
+            </tr>
+            <tr data-id="2026-12-15:13">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-15:13">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Ruský ministr Lavrov se na G20 setkal s Elonem Muskem i P. D. Vancem. <a href="https://www.blesk.cz/clanek/zpravy-svet/854952/setkani-starych-znamych-lavrovuv-vecer-mezi-smetankou-usa-co-resil-s-vancem-a-muskem.html" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Blesk<br>
+                  <span class="reason">Překvapivé spojení extrémně odlišných personalit (Lavrov a Musk).</span></td>
+            </tr>
+            <tr data-id="2026-12-15:14">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-15:14">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Dánští vědci dokážou prokázat požití drogy i dva dny po její konzumaci. <a href="https://ct24.ceskatelevize.cz/clanek/svet/dny-misto-hodin-vedci-hlasi-prulom-v-objasnovani-sexualnich-utoku-kde-figuruji-drogy-380481" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">ČT24<br>
+                  <span class="reason">Konkrétní lékařský objev s překvapivou časovkou, vhodný pro trivia.</span></td>
+            </tr>
+            <tr data-id="2026-12-15:15">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-15:15">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Trump pozval šéfy technofirem na večeř G20 do Mar-a-Lago, chyběl jen tousek z firmy Nvidia. <a href="https://www.idnes.cz/zpravy/zahranicni/trump-na-veceri-se-statniky-z-g20-pozval-sefy-technologickych-firem.A261215_061400_zahranicni_tbr" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Kombinace Trumpa, elitní technologické firmy a jeho resortu Mar-a-Lago je atraktivní.</span></td>
+            </tr></tbody></table>
+        </section>
+      </div>
+      <div class="panel" data-panel="2026-12-16">
+        <div class="panel-head">
+          <h1>St 2026-12-16</h1>
+          <p>Kept 20 of 180 scored · 599 articles published that day</p>
+        </div>
+        
+        <section>
+          <h2>🇨🇿 Czech <span class="count">13</span></h2>
+          <table><tbody>
+            <tr data-id="2026-12-16:0">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-16:0">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">V pražském kostelním betlémě se objevila figurka prezidenta Pavla na motorce. <a href="https://www.idnes.cz/praha/zpravy/praha-prezident-petr-pavel-betlem-podobizna.A261216_122154_praha-zpravy_pluh" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Vizualizní, absurdní a přímo se vztahuje k celostátnímu prezidentovi.</span></td>
+            </tr>
+            <tr data-id="2026-12-16:1">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-16:1">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Sedmnáctiletý Anglo Archie Self vyřadil na MS ve šipkách vyhlášeného favorita v Alexandra Palace. <a href="https://www.sport.cz/clanek/ostatni-sedmnactilety-teenager-sokoval-vyhrou-na-ms-zrodila-se-hvezda-pisi-v-anglii-5597223" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Sport.cz<br>
+                  <span class="reason">Konkrétní mladý sportovec, velké překvapení, jasný výstřel.</span></td>
+            </tr>
+            <tr data-id="2026-12-16:2">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-16:2">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Jensen Huang přiznal v Kongresu mimomanželské vztahy, se kterými souvisí kauza o pašování. <a href="https://www.seznamzpravy.cz/clanek/ekonomika-sef-nvidie-v-kongresu-priznal-nekolik-mimomanzelskych-pomeru-s-cizinkami-323048" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Seznam Zprávy<br>
+                  <span class="reason">Konkrétní celebrita, překvapivé přiznání, negativní trestní důsledek</span></td>
+            </tr>
+            <tr data-id="2026-12-16:3">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-16:3">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Česká herecká legenda Václav Vacek zemřel ve 64 letech, přičinou úhodu byl rakovinový nádor, který mu vzal i vzrůstající hlas. <a href="https://www.blesk.cz/clanek/celebrity-ceske-celebrity/855016/smrt-hvezdy-copak-je-to-za-vojaka-vacka-64-zabila-ho-rakovina-nejdriv-mu-vzala-hlas.html" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Blesk<br>
+                  <span class="reason">Smrt milované celebrity s konkrétním věkem; ověření příčiny je na otázku &#x27;jak zemřel&#x27; ideální.</span></td>
+            </tr>
+            <tr data-id="2026-12-16:6">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-16:6">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Pastrňák a Nečas hrají v NHL na All-Star týmu se čtyřmi Ruskými hvězdami. <a href="https://www.sport.cz/clanek/hokej-nhl-cesi-s-rusy-v-jednom-dresu-utkani-hvezd-nhl-muze-mit-horkou-pachut-5597286" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Sport.cz<br>
+                  <span class="reason">Zmínka jmén známých českých hvězd v kontextu mezinárodního turnaje.</span></td>
+            </tr>
+            <tr data-id="2026-12-16:7">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-16:7">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">V praské Stromovce objevili nový jedlý žampion pojmenovaný po českém mykologu Jiřím Hlaváčkovi. <a href="https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-v-prazske-stromovce-objevili-vedci-novy-druh-jedleho-zampionu-323133" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Seznam Zprávy<br>
+                  <span class="reason">Kombinace místního kontextu, vědy a konkrétního jména, skvělá hudba.</span></td>
+            </tr>
+            <tr data-id="2026-12-16:8">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-16:8">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Lidé zemřeli na vzácnou nemoc po snídku masa nakaženého hrocha. <a href="https://www.blesk.cz/clanek/zpravy-krimi/855076/lide-snedli-maso-nakazeneho-hrocha-zemreli-na-vzacnou-nemoc-podlehla-i-divka-12.html" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Blesk<br>
+                  <span class="reason">Šokující a neobvyklá kauza s morbidním zájmem.</span></td>
+            </tr>
+            <tr data-id="2026-12-16:9">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-16:9">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Režisér Jaroslav Soukup zakázal Michalu Davidovi pojmenovat turné Discopříběh. <a href="https://www.idnes.cz/kultura/hudba/michal-david-discopribeh-filmovy-archiv-turne-jaroslav-soukup.A261216_084448_hudba_lysa" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Konflikt dvou českých hvězd je výbornej pro pubkvíz.</span></td>
+            </tr>
+            <tr data-id="2026-12-16:10">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-16:10">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Jennifer Lopez vystoupí v květnu 2027 v pražské O2 aréně v rámci turné Space Angel. <a href="https://www.idnes.cz/kultura/hudba/letni-turne-jennifer-lopezove-se-bude-tykat-i-prahy-v-cervnu-vystoupi-v-o2-arene.A261216_095313_hudba_jgo" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Globální superstar chystaná na koncert v Praze, konkrétní datum a místo.</span></td>
+            </tr>
+            <tr data-id="2026-12-16:11">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-16:11">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Na Rock for People 2027 vystoupí Iggy Pop, který oslaví 80. narozeniny. <a href="https://www.idnes.cz/kultura/hudba/hned-tri-jubilea-praotce-vsech-punkeru-na-rock-for-people-vystoupi-iggy-pop.A261216_091218_hudba_jgo" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Nicotný bavič na konkrétním českém hudebním festivalu, blízký Jubileum s očividnou číslicí.</span></td>
+            </tr>
+            <tr data-id="2026-12-16:12">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-16:12">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Rozvod zpěváka Bohuše Matuše trval ve soudě jen 45 minut. <a href="https://www.idnes.cz/zpravy/revue/vztahy-a-sex/bohus-matus-lucie-matusova-rozvod-rozchod-zpevak-vztah.A261216_082320_sex_sub" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Slavnostní postava, konkrétní a nápadné číslo (45 minut).</span></td>
+            </tr>
+            <tr data-id="2026-12-16:13">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-16:13">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Europoslanec za SPD Ivan David navštívil Moskvu a setkal se s předsedou Státní dumy. <a href="https://www.idnes.cz/zpravy/domaci/europoslanec-ivan-david-spd-navsteva-moskvy.A261216_170118_domaci_jira" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Politický skandál v češtině; návštěva Moskvy je náročnější na zkoušku paměti.</span></td>
+            </tr>
+            <tr data-id="2026-12-16:14">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-16:14">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Australská centrální banka po 30 letech prodala 36 tun zlata za 4,7 miliardy dolarů. <a href="https://www.novinky.cz/clanek/ekonomika-neobvykly-krok-australie-se-zbavila-temer-poloviny-zlata-40613960" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Novinky.cz<br>
+                  <span class="reason">Míle s číslem a překvapivý krok velké centrální banky.</span></td>
+            </tr></tbody></table>
+        </section>
+        <section>
+          <h2>🌍 World <span class="count">7</span></h2>
+          <table><tbody>
+            <tr data-id="2026-12-16:4">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-16:4">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Putin vtipkoval, že se na textu ruské hymny podílel poté, co zapomněl sloka. <a href="https://www.idnes.cz/zpravy/zahranicni/rusko-vladimir-putin-vers-hymna-autorstvi.A261216_135113_zahranicni_kha" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Výborný fakt: konkrétní osoba (Putin) + trapas + absurdní komentář (autorský podíl).</span></td>
+            </tr>
+            <tr data-id="2026-12-16:5">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-16:5">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Šéf Nvidia Jensen Huang přiznal, že měl několik mimomanželských poměrů s cizinkami. <a href="https://ct24.ceskatelevize.cz/clanek/svet/huang-se-priznal-k-nekolika-mimomanzelskym-pomerum-s-cizinkami-pise-reuters-380521" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">ČT24<br>
+                  <span class="reason">High-profile tech celebrity + scandalous personal revelation = perfect pub quiz material.</span></td>
+            </tr>
+            <tr data-id="2026-12-16:15">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-16:15">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Novým prezidentem Evropské centrální banky se stal španělský Guvernér Pavel Hernández de Cos. <a href="https://zpravy.aktualne.cz/zahranici/novym-sefem-evropske-centralni-banky-se-stal-spanel-pablo-hernandez/r~aaa29818d30b7f61959e5b2f42572eef/" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Aktuálně.cz<br>
+                  <span class="reason">Důležitá osobní změna na vrcholné finanční pozici, odpovědí je jméno.</span></td>
+            </tr>
+            <tr data-id="2026-12-16:16">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-16:16">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Španěl Pablo Hernández de Cos se stal novým šéfem Evropské centrální banky. <a href="https://www.novinky.cz/clanek/zahranicni-evropa-novym-sefem-evropske-banky-bude-spanel-de-cose-40614317" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Novinky.cz<br>
+                  <span class="reason">Duplicita s článkem 0, ale stále relevantní pro kolo s jmény.</span></td>
+            </tr>
+            <tr data-id="2026-12-16:17">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-16:17">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">EU podepsala s Indií dohodu o volném obchodu pokrývající čtvrtinu světového HDP. <a href="https://ct24.ceskatelevize.cz/clanek/svet/az-ctvrtina-svetoveho-hdp-eu-podepsala-s-indii-dohodu-o-volnem-obchodu-380537" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">ČT24<br>
+                  <span class="reason">Velký mezinárodní fakt s určitým počtem, který se hodí na &#x27;číslo&#x27; ve kvizu.</span></td>
+            </tr>
+            <tr data-id="2026-12-16:18">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-16:18">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Strana AfD prosadila v Sasku-Anhaltsku vypovězení smluv o veřejnoprávních médiích. <a href="https://www.idnes.cz/zpravy/zahranicni/poslanci-v-sasku-anhaltsku-schvalili-vypovezeni-smluv-o-verejnopravnim-vysilani.A261216_170019_zahranicni_kha" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Konkrétní politický míleštone s jasným aktérem (AfD) a důsledkem.</span></td>
+            </tr>
+            <tr data-id="2026-12-16:19">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-16:19">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Surinamské síly zadržely narkoponorku s šesti tunami kokainu, která se pak potopila. <a href="https://www.idnes.cz/zpravy/zahranicni/triumf-surinamskych-bezpecnostnich-sil-zadrzely-narkoponorku-pak-se-potopila.A261216_150802_zahranicni_bro" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Dramatické vyústění (potopení) a vysoký objem drogy dělá z této zprávy dobrý kvíz.</span></td>
+            </tr></tbody></table>
+        </section>
+      </div>
+      <div class="panel" data-panel="2026-12-17">
+        <div class="panel-head">
+          <h1>Čt 2026-12-17</h1>
+          <p>Kept 20 of 180 scored · 571 articles published that day</p>
+        </div>
+        
+        <section>
+          <h2>🇨🇿 Czech <span class="count">13</span></h2>
+          <table><tbody>
+            <tr data-id="2026-12-17:0">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-17:0">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Britský velvyslanec Matt Field si do kufru na Vánoce sbalil kapra a sandály. <a href="https://www.idnes.cz/zpravy/domaci/britsky-velvyslanec-matt-field-louceni-bramborovy-salat.A261217_123459_domaci_ikul" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Šarmantní příběh, konkrétní detail (kapr, sandály) a osoba</span></td>
+            </tr>
+            <tr data-id="2026-12-17:1">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-17:1">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Jennifer Lopez po 14 letech přijede zpět na koncert do Prahy. <a href="https://www.seznamzpravy.cz/clanek/kultura-jennifer-lopez-2027-koncert-323106" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Seznam Zprávy<br>
+                  <span class="reason">Velká hvězda, konkrétní město a milník let – typická kvalitní kultura.</span></td>
+            </tr>
+            <tr data-id="2026-12-17:2">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-17:2">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">První díl hororové série Vřískut měl premiéru přesně před třiceti lety, částečně v roce 1996. <a href="https://magazin.aktualne.cz/kultura/film/pred-30-lety-mel-premieru-prvni-snimek-hororove-serie-vriskot-celosvetove-vydelala-pres-miliardu-dolaru/r~aaa29c1e36efb61bb193bafd73839f3c/" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Aktuálně.cz<br>
+                  <span class="reason">Oslava kultovního jevu (Vřískut) a kulaté výročí (30 let) — klasika</span></td>
+            </tr>
+            <tr data-id="2026-12-17:3">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-17:3">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Etiopanka Tigist Assefaová vyhrála Berlínský maraton přes nesmírné zdravotní omezení. <a href="https://www.seznamzpravy.cz/clanek/sport-na-hrane-nemozneho-etiopanka-dobehla-maraton-bez-achilovky-323001" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Seznam Zprávy<br>
+                  <span class="reason">Šokující lidský výkon zasáhl svět, výjimečný příběh.</span></td>
+            </tr>
+            <tr data-id="2026-12-17:5">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-17:5">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Vítkovice rozbily Kladno až 8:0, ačkoliv trénoval opět Miloš Holaň. <a href="https://sport.aktualne.cz/hokej/nejvetsi-vyprask-v-sezone-kladno-schytalo-od-vitkovic-osm-golu/r~aaa291cf16851e49fc51ca42fd94de5c/" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Aktuálně.cz<br>
+                  <span class="reason">Šokující výsledek (8:0 v extralize) a návrat známého kouče.</span></td>
+            </tr>
+            <tr data-id="2026-12-17:6">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-17:6">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Sestra Josefa Abrháma zemřela uvězněna v bytě, jenž prodala, a říkala, že chce za bratrem. <a href="https://www.blesk.cz/clanek/celebrity-ceske-celebrity/855122/smrt-sestry-josefa-abrhama-82-bocy-92-rikala-ze-chce-za-bratrem-odchazela-uveznena-v-byte.html" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Blesk<br>
+                  <span class="reason">Dramatizující příběh milníkového televizního moderátora s konkrétním a šokujícím detailem.</span></td>
+            </tr>
+            <tr data-id="2026-12-17:7">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-17:7">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Čínský elektromobil Denza Z Racing s výkonem 1600 koní překonal rekord Porsche na Nürburgringu. <a href="https://www.novinky.cz/clanek/auto-cinsky-elektromobil-prepsal-rekord-porsche-na-nurburgringu-ma-pres-1600-koni-40614414" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Novinky.cz<br>
+                  <span class="reason">Konkrétní auto, výkon a překonání slavného rekordu (mh: 8-10)</span></td>
+            </tr>
+            <tr data-id="2026-12-17:8">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-17:8">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Mýval v jeslích zabil čtyřměsíční holčičku a nebyl to jeho první útok. <a href="https://www.blesk.cz/clanek/zpravy-krimi/855060/myval-v-jeslich-zabil-holcicku-4-mes-neutocil-poprve.html" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Blesk<br>
+                  <span class="reason">Šokující a děsivý příběh s konkrétním zvířetem a obětí</span></td>
+            </tr>
+            <tr data-id="2026-12-17:9">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-17:9">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Dvacetiletá dcera Jolie a Pita žádá o soukromí a odmítá slávu. <a href="https://www.idnes.cz/zpravy/revue/spolecnost/shiloh-jolie-angelina-jolie-brad-pitt-soukromi.A261217_081721_lidicky_sub" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Slavnostní jména (Jolie/Pitt) a sympatický postoj celebrity.</span></td>
+            </tr>
+            <tr data-id="2026-12-17:10">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-17:10">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Austrian Airlines se stanou prvními evropskými leteckými společnostmi s přímým spojením do Austrálie. <a href="https://www.novinky.cz/clanek/cestovani-prvni-evropske-aerolinky-nabidnou-prime-spojeni-s-australii-tezit-z-nej-budou-i-cesi-40614343" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Novinky.cz<br>
+                  <span class="reason">Kolonizující fakt s konkrétními čísly a velkým názvem – ideální pro kolo vědění.</span></td>
+            </tr>
+            <tr data-id="2026-12-17:11">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-17:11">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Muzeum Guggenheim v Abú Dhabí se otevřelo až po dvaceti letech čekání od schválení projektu. <a href="https://ct24.ceskatelevize.cz/clanek/kultura/dvacet-let-cekani-guggenheim-ma-muzeum-v-abu-dhabi-jinde-ale-narazil-380533" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">ČT24<br>
+                  <span class="reason">Prestížní značka (Guggenheim) a specifický časový parametr (20 let), dobrá moderní kultura</span></td>
+            </tr>
+            <tr data-id="2026-12-17:12">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-17:12">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Luka Dončič vstoupil do historie tím, že překonal Kobeho Bryantova rekord. <a href="https://www.sport.cz/clanek/basketbal-doncic-prekonal-bryantuv-rekord-a-dovedl-lakers-v-nba-k-vyhre-nad-minnesotou-5597380" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Sport.cz<br>
+                  <span class="reason">Konkrétní sportovní rekord rozbity slavným basketbalistou.</span></td>
+            </tr>
+            <tr data-id="2026-12-17:13">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-17:13">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Jakub Babiš se znovu fotil s indickým premiérem Narinderem Modím. <a href="https://www.blesk.cz/clanek/zpravy-politika/855124/summit-evropske-unie-s-indii-babis-se-opet-fotil-s-modim.html" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Blesk<br>
+                  <span class="reason">Příběh o Babišově důrazné přítomnosti mezinárodních pódii, známo jméno.</span></td>
+            </tr></tbody></table>
+        </section>
+        <section>
+          <h2>🌍 World <span class="count">7</span></h2>
+          <table><tbody>
+            <tr data-id="2026-12-17:4">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-17:4">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Ukrajina a Rusko vyměnily rekordních 2004 válečných zajatců jednoho druhu. <a href="https://zpravy.aktualne.cz/zahranici/zachazeli-s-nami-jako-se-psy-ukrajinci-s-rusy-dostali-krasny-vanocni-darek-mini-trump/r~aaa29e23e00c72bdc998493b340ace28/" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Aktuálně.cz<br>
+                  <span class="reason">Velké číslo a specifický historický rekord (největší výměna).</span></td>
+            </tr>
+            <tr data-id="2026-12-17:14">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-17:14">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Poprvé u Trumpa Kongres přebila jeho veto dotyczące souborů Jeppersona. <a href="https://www.seznamzpravy.cz/clanek/zahranicni-trump-svym-vetem-popudil-i-republikany-nesmime-chranit-pedofily-zlobi-se-323256" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Seznam Zprávy<br>
+                  <span class="reason">Konkrétní první případ v prezidentově mandátu, silný politický příběh s jasným výsledkem.</span></td>
+            </tr>
+            <tr data-id="2026-12-17:15">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-17:15">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Starosta Cannes David Lisnard se ve francouzských průzkumech dostal na 2. místo. <a href="https://www.idnes.cz/zpravy/zahranicni/francie-prezidentske-volby-2027-david-lisnard-marine-le-pen-jean-luc-melenchon.A261217_142006_zahranicni_jhr" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Nečekaný kandidát (starosta Cannes) soutící s Le Penovou, specifické jméno a místo.</span></td>
+            </tr>
+            <tr data-id="2026-12-17:16">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-17:16">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Britský premiér Andy Burnham chce Sněmovnu lordů nahradit ze zástupců regionů. <a href="https://www.idnes.cz/zpravy/zahranicni/britsky-premier-burnham-chce-nahradu-snemovna-lordu-senat.A261217_141803_zahranicni_ikul" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Velká přemena ve Velké Británii s konkrétním jménem šéfa vlády.</span></td>
+            </tr>
+            <tr data-id="2026-12-17:17">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-17:17">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Filipínský Senát sesadil viceprezidentku Saru Duterteovou, protože skrývala nezdaněné a neoznámené majetkové zisku. <a href="https://www.seznamzpravy.cz/clanek/zahranicni-filipinsky-senat-sesadil-viceprezidentku-saru-duterteovou-skryvala-majetek-323212" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Seznam Zprávy<br>
+                  <span class="reason">Politický skandál se specifickým jménem a jasným důvodem odvolání; výborné pro kvíz.</span></td>
+            </tr>
+            <tr data-id="2026-12-17:18">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-17:18">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Asistentka slovenského europoslance Erika Kaliňáka je partnerkou hlavního radikála německé strany AfD Maximiliana Krahá. <a href="https://www.novinky.cz/clanek/zahranicni-evropa-asistentka-slovenskeho-europoslance-je-partnerkou-jednoho-z-nejvetsich-radikalu-v-afd-40614395" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Novinky.cz<br>
+                  <span class="reason">Výrazný politický a personální škandál s konkrétními jmény a politickým kontextem.</span></td>
+            </tr>
+            <tr data-id="2026-12-17:19">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-17:19">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Španělská policie našla 90 kg kokainu ukrytého ve falešných cibulích. <a href="https://www.idnes.cz/ekonomika/zahranicni/byla-to-operace-o-mnoha-vrstvach-spanelska-policie-odhalila-90-kg-kokainu-v-cibuli.A261217_100345_eko-zahranicni_jadv" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Vtipný vizuál (droga v cibuli), konkrétní číslo a akce.</span></td>
+            </tr></tbody></table>
+        </section>
+      </div>
+      <div class="panel" data-panel="2026-12-18">
+        <div class="panel-head">
+          <h1>Pá 2026-12-18</h1>
+          <p>Kept 20 of 180 scored · 570 articles published that day</p>
+        </div>
+        
+        <section>
+          <h2>🇨🇿 Czech <span class="count">13</span></h2>
+          <table><tbody>
+            <tr data-id="2026-12-18:0">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-18:0">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Michelle Obama přiznala, že jí dceři pomáhají vybírat vibrátory pro jejich potřeby. <a href="https://www.blesk.cz/clanek/zpravy-pribehy/855165/michelle-obama-sokovala-v-podcastu-dcery-mi-pomahaji-vybirat-vibratory.html" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Blesk<br>
+                  <span class="reason">Znetečující a konkrétní výroka celebrity, která funguje jako výborná &#x27;zdradná&#x27; otázka.</span></td>
+            </tr>
+            <tr data-id="2026-12-18:1">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-18:1">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Bianca Censori v New Yorku odhalila třímetrovou robotickou figuru sebe, u které se Kanye West sklonil k zemi. <a href="https://www.idnes.cz/zpravy/revue/vztahy-a-sex/bianca-censori-ukazala-robotickou-dvojnici-kanye-west-pred-ni-musel-na-kolena.A261218_093512_sex_zar" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Slavná párová instalace s vizuálním, humorným detaelem (sklonil se k zemi) a konkrétním názem díla.</span></td>
+            </tr>
+            <tr data-id="2026-12-18:2">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-18:2">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Expilot formule 1 Adrian Sutil čelí soudu kvůli podezření na miliardový podvod. <a href="https://sport.aktualne.cz/ostatni-sporty/motorismus/nevyhral-zadnou-velkou-cenu-formule-1-ted-celi-soudu-kvuli-miliardovemu-podvodu/r~aaa2915777e758f56194e98853891796/" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Aktuálně.cz<br>
+                  <span class="reason">Neočekávané propojení známého sportovce s vážným trestněprávním spřízněným tématem.</span></td>
+            </tr>
+            <tr data-id="2026-12-18:3">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-18:3">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Dům, kde Taylor Swiftová natáčela album 1989, byl prodán za 145 milionů korun. <a href="https://www.blesk.cz/clanek/celebrity-svetove-celebrity/855266/dum-taylor-swiftove-kde-vznikalo-album-1989-prodal-se-za-vice-nez-145-milionu-korun.html" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Blesk<br>
+                  <span class="reason">Spekulativní realitní transakce spojená s celosvětovou hvězdou a konkrétní cenou.</span></td>
+            </tr>
+            <tr data-id="2026-12-18:4">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-18:4">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Kapesní počítač Flipper One vyzábal na Kickstarteru rekordních 639 milionů korun od desitisíců lidí. <a href="https://www.novinky.cz/clanek/internet-a-pc-hardware-vybralo-se-rekordnich-639-milionu-korun-pocitac-do-kapsy-zaujal-desetitisice-lidi-40614645" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Novinky.cz<br>
+                  <span class="reason">Konkrétní výrobek s překvapivě vysokým konkretním číslem fundraisingu.</span></td>
+            </tr>
+            <tr data-id="2026-12-18:8">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-18:8">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Volejbalistky z Přerova porazily Prostějov poprvé pod po 27 zápasech. <a href="https://www.sport.cz/clanek/volejbal-prerovske-volejbalistky-porazily-prostejov-po-27-zapasech-5598394" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Sport.cz<br>
+                  <span class="reason">Konkrétní dlouhodobá série (27 zápasů) porušena, typická pro „rozbíječe“ sérií v quizu.</span></td>
+            </tr>
+            <tr data-id="2026-12-18:9">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-18:9">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Český politik Jan Majer navrhuje umisťovat datová centra na oběžnou dráhu země. <a href="https://www.irozhlas.cz/veda-technologie/technologie/datova-centra-na-obezne-draze-maji-vyhody-rika-majer-krademe-oblohu-oponuje_2612181825_adn" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iROZHLAS<br>
+                  <span class="reason">Neobvyklý a polémicky náboj vyjádření předního českého politika.</span></td>
+            </tr>
+            <tr data-id="2026-12-18:10">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-18:10">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">NHL hrající ruský hokejista Alexandr Ovečkin si nechat na bříku „pivní pupík“ kvůli výkonnostnímu bráškovému fýčku. <a href="https://www.seznamzpravy.cz/clanek/sport-hokej-v-nhl-uz-jen-chradne-pro-rusko-je-ale-oveckin-nejvetsim-z-velikanu-323282" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Seznam Zprávy<br>
+                  <span class="reason">Známe jméno sportovní celebrity spojeno s nezvyklým vizuálním detalem.</span></td>
+            </tr>
+            <tr data-id="2026-12-18:11">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-18:11">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Matteo Berrettini podruhé po sobě vynechá Australian Open kvůli zranění lokte. <a href="https://www.sport.cz/clanek/tenis-australian-open-berrettini-opet-vynecha-australian-open-5597889" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Sport.cz<br>
+                  <span class="reason">Konkrétní celebritní neúspěch s jasným důvodem, běžně známý tenista.</span></td>
+            </tr>
+            <tr data-id="2026-12-18:12">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-18:12">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Politik Plaga se odmítl couvnout od kontroverzního zákona o slučování škol a mateřských dávek. <a href="https://www.idnes.cz/zpravy/domaci/slouceni-materska-skola-ministr-skolstvi-robert-plaga-zakon.A261217_175828_domaci_krou" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Czech politický kontext se silnými emocemi a konkrétním jménem.</span></td>
+            </tr>
+            <tr data-id="2026-12-18:13">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-18:13">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">NATO šéf Rutte poslal Andreji Babišovi dopis, v němž Česku vytkl nejsírnější členskou obranu Aliance z ostatních členů. <a href="https://www.seznamzpravy.cz/clanek/domaci-politika-takovy-dopis-jsem-nezazil-rika-k-rutteho-vzkazu-pro-cesko-diplomat-sedivy-323236" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Seznam Zprávy<br>
+                  <span class="reason">Bezprostředně český politický kontext s neobvytlým nástrojem (osobní dopis) šéfa Aliance, ale dopadem, který se neroší tak snadno.</span></td>
+            </tr>
+            <tr data-id="2026-12-18:14">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-18:14">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Exkancléř Gerhard Schröder opustil dozorčí radu ruské síty Globus po necelých třech měsících. <a href="https://www.novinky.cz/clanek/ekonomika-nemecky-exkancler-schroder-opustil-dozorci-radu-ruskeho-globusu-40614551" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Novinky.cz<br>
+                  <span class="reason">Konkrétní herec v rusko-německém příběhu s přesnou dolní hranicí pobytu.</span></td>
+            </tr>
+            <tr data-id="2026-12-18:15">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-18:15">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Vládní poslanci při hlasování o lex Čapí hnízdo téměř skočili na pírátůvka. <a href="https://zpravy.aktualne.cz/domaci/k-dalsimu-4-36-chybelo-malo-jak-vladni-vetsina-malem-skocila-na-chytak-piratu/r~aaa2970f0357955ca33bc10c0ed580ca/" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Aktuálně.cz<br>
+                  <span class="reason">Zákeřná politická intriga s náznakem záměrné manipulace a konkrétním jménem zákona.</span></td>
+            </tr></tbody></table>
+        </section>
+        <section>
+          <h2>🌍 World <span class="count">7</span></h2>
+          <table><tbody>
+            <tr data-id="2026-12-18:5">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-18:5">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">V Jižní Koreji od února příštího roku zakážou prodeje psího masa. <a href="https://www.idnes.cz/ekonomika/zahranicni/od-unora-konec-psiho-masa-v-jizni-koreji-soul-resi-kam-s-tisici-zvirat-z-farem.A261218_123514_eko-zahranicni_hyk" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Konkrétní datum a překvapivý zákaz pro českého čtenáře.</span></td>
+            </tr>
+            <tr data-id="2026-12-18:6">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-18:6">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Dva vězni unikli z belgického vězení po prostěradlech po přestřižení mříží. <a href="https://www.novinky.cz/clanek/zahranicni-z-vezeni-v-belgii-utekli-dva-vezni-po-prosteradlech-40614692" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Novinky.cz<br>
+                  <span class="reason">Vizuálně zajímavý a neobvyklý příběh s jednoduchou one-word odpovědí.</span></td>
+            </tr>
+            <tr data-id="2026-12-18:7">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-18:7">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Ukrajinská architektka Iryna Terechová, která prchala z Buči, nyní řídí zbrojařskou firmu Fire Point. <a href="https://www.seznamzpravy.cz/clanek/zahranicni-navrhovala-nabytek-dnes-vede-jednu-z-nejvetsich-ukrajinskych-zbrojovek-322970" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Seznam Zprávy<br>
+                  <span class="reason">Silný osobní příběh s konkrétním jménem a dramatickým proměným osudu.</span></td>
+            </tr>
+            <tr data-id="2026-12-18:16">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-18:16">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Filmový životopis ukrajinsického prezidenta vytvoří režisér propadáku Supergirl. <a href="https://www.novinky.cz/clanek/zahranicni-vznika-film-o-zelenskem-ztvarni-ho-byvaly-predstavitel-trumpa-40614458" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Novinky.cz<br>
+                  <span class="reason">Celebrity spojité s neúspěšným filmem, dostatečně specifický kontext.</span></td>
+            </tr>
+            <tr data-id="2026-12-18:17">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-18:17">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Počet obětí explozí v továrně na výbušniny v Srbsku vzrostl na šestnáct. <a href="https://www.seznamzpravy.cz/clanek/zahranicni-pocet-mrtvych-po-explozich-v-tovarne-na-vybusniny-v-barici-vzrostl-na-16-323362" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Seznam Zprávy<br>
+                  <span class="reason">Konkrétní číslo mrtvých u specifické tragédie v sousední zemi.</span></td>
+            </tr>
+            <tr data-id="2026-12-18:18">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-18:18">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Americký ministr obchodu Lutnick připustil, že část čipů Nvidie do Číny pašovala firma Megaspeed. <a href="https://ct24.ceskatelevize.cz/clanek/svet/kauza-nvidie-pokracuje-slysenim-ministra-obchodu-lutnick-v-kongresu-usa-380567" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">ČT24<br>
+                  <span class="reason">Konkrétní vyprávění ministra v Senátu, ale jde o technickou záležitost.</span></td>
+            </tr>
+            <tr data-id="2026-12-18:19">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-18:19">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Ukrajinský marodek Artem si poděkovat Češkům pro složené bionické protézy přijel do Prahy. <a href="https://www.novinky.cz/clanek/zahranicni-umele-paze-z-ceskych-penez-marinak-artem-prijel-podekovat-do-prahy-40614464" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Novinky.cz<br>
+                  <span class="reason">Slušný lidský příběh s česko-ukrajinským tématem, dobře zapadající do atmosféry kvízu.</span></td>
+            </tr></tbody></table>
+        </section>
+      </div>
+      <div class="panel" data-panel="2026-12-19">
+        <div class="panel-head">
+          <h1>So 2026-12-19</h1>
+          <p>Kept 20 of 180 scored · 356 articles published that day</p>
+        </div>
+        
+        <section>
+          <h2>🇨🇿 Czech <span class="count">13</span></h2>
+          <table><tbody>
+            <tr data-id="2026-12-19:0">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-19:0">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Metoděj Jílek je nejmladším vítězem ankety Sportovec roku za posledních 50 let. <a href="https://www.irozhlas.cz/sport/ostatni-sporty/sportovec-roku-metodej-jilek-rychlobrusleni-sport-tenis-linda-noskova-zuzana_2612192310_ssi" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iROZHLAS<br>
+                  <span class="reason">Konkrétní jméno spojené s rekordní věkovou mezerou (50 let), ideální pro kvíz.</span></td>
+            </tr>
+            <tr data-id="2026-12-19:1">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-19:1">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Biznismen Petr Borkovec nabídl Tomiovi Okamurovi červené Porsche a víno Bordeaux za odchod z politiky. <a href="https://www.idnes.cz/zpravy/domaci/borkovec-okamura-porsche-politika-bordeaux.A261219_153300_domaci_balu" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Konkrétní a zvláštní nabídka české politické postavičce, skvělé na kvíz.</span></td>
+            </tr>
+            <tr data-id="2026-12-19:2">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-19:2">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Miliardář Petr Borkovec nabídl Okamurovi Porsche, Bordeaux a platební přírůstek za politickou stopu. <a href="https://zpravy.aktualne.cz/domaci/porsche-a-statisice-mesicne-miliardar-ma-pro-okamuru-pohadkovy-dar-chce-za-to-jedine/r~aaa2974a0571e3a5404604565bab4d0b/" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Aktuálně.cz<br>
+                  <span class="reason">Stejný fakt jako v článku 3, vysoké skóre pro konkrétnost a barevnost.</span></td>
+            </tr>
+            <tr data-id="2026-12-19:3">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-19:3">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Čínské úřady kvůli nepřípustnému kostýmu stáhly z kin celovečerní Duna: Část třetí. <a href="https://www.seznamzpravy.cz/clanek/kultura-duna-cast-treti-dalajlama-cina-323394" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Seznam Zprávy<br>
+                  <span class="reason">Ekzotické a absurdní dramatičení velké franšízy – přesně to, co by diváky v hospůdce dostalo.</span></td>
+            </tr>
+            <tr data-id="2026-12-19:4">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-19:4">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Krtek žijící na dně propasti Macocha dostal od průvodců jméno Pešek. <a href="https://www.idnes.cz/brno/zpravy/krtek-macocha-jmeno-punkevni-jeskyne-navstevnici-pruvodce-penze.A261219_083741_brno-zpravy_svm" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Viralní zvířecí story se specifickým jménem a lokací, typická pro pub kvíz.</span></td>
+            </tr>
+            <tr data-id="2026-12-19:7">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-19:7">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Kourtney Kardashian prodala svou značku potravinových doplňků Lemme za jednu miliardu dolarů. <a href="https://www.seznamzpravy.cz/clanek/ekonomika-firmy-kourtney-kardashian-prodala-za-miliardu-svou-znacku-potravinovych-doplnku-323231" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Seznam Zprávy<br>
+                  <span class="reason">Slavná celebrity + obří číslo, jasný a pamatovatelný fakt.</span></td>
+            </tr>
+            <tr data-id="2026-12-19:8">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-19:8">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Jan Železný pobavil obecenstvo, když finského šampiona napadla skupina útočníků v Africe. <a href="https://www.sport.cz/clanek/atletika-finskeho-ostepare-zbili-v-africe-na-reakci-zelezneho-dodnes-vzpomina-5597381" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Sport.cz<br>
+                  <span class="reason">Kombinace slavné celebrity, nečekaného konfliktu a příjemného humoru.</span></td>
+            </tr>
+            <tr data-id="2026-12-19:9">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-19:9">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Zpěvačka Drew Barrymore poděkovala za pobyt na psychiatrii, kam ji poslala máma ve věku 13 let. <a href="https://www.idnes.cz/zpravy/revue/spolecnost/jsem-vdecna-za-svuj-pobyt-na-psychiatrii-ve-13-letech-rika-drew-barrymore.A261212_103752_lidicky_nh" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Šokující detail z pozadí slavné herečky – často padající téma na popkulturálním kuízu.</span></td>
+            </tr>
+            <tr data-id="2026-12-19:10">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-19:10">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Modelářka Cindy Crawfordová prožívá svůj první vánoční bez zesnulého syna Presleyho. <a href="https://www.idnes.cz/zpravy/revue/spolecnost/citim-se-uplne-zlomena-a-hledam-nadeji-rika-po-smrti-syna-cindy-crawfordova.A261217_082847_lidicky_nh" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Emoční celebritní moment, který si lidé pamatují (smrt dceři).</span></td>
+            </tr>
+            <tr data-id="2026-12-19:11">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-19:11">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Novým trenérem americké fotbalové reprezentace se má stát bývalý kouč Belgie Roberto Martínez. <a href="https://www.sport.cz/clanek/fotbal-novym-trenerem-fotbalistu-usa-by-se-mel-stat-spanel-martinez-5598494" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Sport.cz<br>
+                  <span class="reason">Silný šokový efekt: slavný a úspěšný trenér popřel Španělsko/Portugalsko (kontext: byl belgický kouč) a povede USA.</span></td>
+            </tr>
+            <tr data-id="2026-12-19:12">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-19:12">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Krtek na dně Macochy se stal atraktivou pro turisty a dostal jméno Pešek. <a href="https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-krtek-na-dne-propasti-macocha-dostal-jmeno-pesek-stal-se-atrakci-323381" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Seznam Zprávy<br>
+                  <span class="reason">Doplněk již vyššího skóre, ale stále plní funkce poutavé historky bez podstatného dopadu.</span></td>
+            </tr>
+            <tr data-id="2026-12-19:13">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-19:13">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Justin Timberlake přiznal v dokumentu, že byl zneužit již ve školce. <a href="https://www.idnes.cz/zpravy/revue/spolecnost/justin-timberlake-prozradil-v-novem-dokumentu-ze-byl-v-detstvi-zneuzit.A261218_203014_lidicky_nh" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Schockující přiznání známé celebrity, pevná odpověď jménem umělce.</span></td>
+            </tr>
+            <tr data-id="2026-12-19:18">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-19:18">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">The New York Times vylovily českého tenistu Jana Kumstáta nadmíru za jeho neobvyklé koníčky. <a href="https://sport.aktualne.cz/tenis/vychazejici-hvezda-tenisu-nad-kumstatem-zasnou-v-new-york-times-bavi-je-i-konickem/r~aaa2939c153a42bd48c723bf612fe796/" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Aktuálně.cz<br>
+                  <span class="reason">Mezinárodní věnovnost malého českého sportovce, zajímavá pro znalost tenisu.</span></td>
+            </tr></tbody></table>
+        </section>
+        <section>
+          <h2>🌍 World <span class="count">7</span></h2>
+          <table><tbody>
+            <tr data-id="2026-12-19:5">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-19:5">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">V Kursku odhalili sochu Brežněvovi, kterou zaplatil otec Putinova asistenta. <a href="https://www.idnes.cz/zpravy/zahranicni/leonid-breznev-kursko-rusko-pomnik-sovetsky-svaz-sssr.A261219_131726_zahranicni_aya" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">iDNES<br>
+                  <span class="reason">Zvláštní spojení, věk 120 let a absurdní vzájemnost.</span></td>
+            </tr>
+            <tr data-id="2026-12-19:6">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-19:6">
+              </td>
+              <td><span class="badge" style="background:#1a7f37">9/10</span></td>
+              <td class="fact">Luigi Mangione dostal za vraždu šéfa UnitedHealthcare trest přes 35 let. <a href="https://www.seznamzpravy.cz/clanek/zahranicni-mangione-si-zaslouzi-dozivoti-uvedla-manzelka-zastreleneho-sefa-unitedhealthcare-323370" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Seznam Zprávy<br>
+                  <span class="reason">Viralní vražda a konkrétní, výrazný právní verdikt</span></td>
+            </tr>
+            <tr data-id="2026-12-19:14">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-19:14">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Do stojícího letadla Ryanairu narazily pašerácké balóny. <a href="https://www.blesk.cz/clanek/zpravy-svet/855322/podivna-nehoda-ryanairu-do-stojiciho-letadla-narazily-paseracke-balony.html" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Blesk<br>
+                  <span class="reason">Absurdní a vizuální situace, ideální pro otázky o podivných jevech.</span></td>
+            </tr>
+            <tr data-id="2026-12-19:15">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-19:15">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">V Harbinu staví najvejsí na světě město z ledu, které roztáje. <a href="https://www.novinky.cz/clanek/zahranicni-svet-foto-nejvetsi-mesto-na-svete-ktere-za-par-mesicu-roztaje-40613974" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Novinky.cz<br>
+                  <span class="reason">Vizuálně silný úkaz s překvapivou škálou a dočasnou povahou.</span></td>
+            </tr>
+            <tr data-id="2026-12-19:16">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-19:16">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">V ruském městě Kursk odhalili pomník Leonidu Brežněvovi, pod jehož velením proběhlo invaze 68. <a href="https://www.novinky.cz/clanek/zahranicni-v-ruskem-kursku-odhalili-pomnik-breznevovi-40614736" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Novinky.cz<br>
+                  <span class="reason">Absurdní odkaz na Brežněva v kontextu současné války a invaze z roku 1968.</span></td>
+            </tr>
+            <tr data-id="2026-12-19:17">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-19:17">
+              </td>
+              <td><span class="badge" style="background:#2d8a1e">8/10</span></td>
+              <td class="fact">Bývalá krasobruslařka Taťjana Navková si prohledá sankce a soudí se s EU. <a href="https://www.novinky.cz/clanek/valka-na-ukrajine-nemuzu-dceri-ukazat-svet-zena-mluvciho-kremlu-se-kvuli-sankcim-soudi-s-eu-40614544" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Novinky.cz<br>
+                  <span class="reason">Nečekaná kombinace sportovce, politika a právního sporu</span></td>
+            </tr>
+            <tr data-id="2026-12-19:19">
+              <td class="cb-cell">
+                <input type="checkbox" class="fb-check" data-id="2026-12-19:19">
+              </td>
+              <td><span class="badge" style="background:#5a8a00">7/10</span></td>
+              <td class="fact">Čínsky postavený Pelješický most praská jen čtyři roky po otevření. <a href="https://zpravy.aktualne.cz/zahranici/fuserina-stoleti-praska-most-pres-ktery-jezdi-cesi-na-dovolenou-postavili-ho-cinane-za-penize-eu/r~aaa293221cd7e87dbb257f08d8b1ad4e/" target="_blank" rel="noopener">↗</a></td>
+              <td class="meta">Aktuálně.cz<br>
+                  <span class="reason">Korekce nadávky na Číňany a EU, ale méně osobní.</span></td>
+            </tr></tbody></table>
+        </section>
+      </div>
+
+  <footer>Generated from 2026-W50.json &middot;
+    <a href="https://github.com/LandiCZE/quiz_news">source</a></footer>
+
+  <script>
+    const WEEK_KEY  = "2026-W50";
+    const CATALOGUE = {"week:0": {"score": 9, "fact": "Slovenský premiér Fico nazval ministryni Kolíkovou „netvorem v ženské sukni“.", "reason": "Konkrétní český/slovenský politik v šokující a vulgární výpovědi.", "title": "„Netvor v ženské sukni.“ Fico šokoval projevem, mluví se o začátku jeho konce", "source": "iDNES", "category": "world", "url": "https://www.idnes.cz/zpravy/zahranicni/slovensko-robert-fico-projev-maria-kolikova-netvor-v-zenske-sukni-parlament.A261214_091512_zahranicni_kha", "date": "2026-12-14", "rank": 1, "final_score": 9, "why": "Konkrétní český/slovenský politik v šokující a vulgární výpovědi.", "view": "week"}, "week:1": {"score": 9, "fact": "Ex-pilot F1 Clay Regazzoni po těžké havárii závodil na speciálně upravené Tatre 815.", "reason": "Překvapivý příběh hrdiny s nečekaným spojením (F1 + Tatra + ruční ovládání).", "title": "Regazzoni po těžké havárii vyměnil formuli 1 za Tatru s ručním ovládáním", "source": "Aktuálně.cz", "category": "cz", "url": "https://sport.aktualne.cz/ostatni-sporty/motorismus/regazzoni-po-tezke-havarii-vymenil-formuli-1-za-tatru-s-rucnim-ovladanim/r~aaa2998be61c4b15ae10159cb9058e48/", "date": "2026-12-15", "rank": 2, "final_score": 9, "why": "Překvapivý příběh hrdiny s nečekaným spojením (F1 + Tatra + ruční ovládání).", "view": "week"}, "week:2": {"score": 9, "fact": "Benátské bienále 2028 poprvé povede arabská kurátorka Húr al-Kásimí.", "reason": "Historická premiéra s jasným jménem, zajímavá kulturní novinka.", "title": "Benátské bienále bude mít poprvé arabskou kurátorku, uspěla šejkova dcera", "source": "Seznam Zprávy", "category": "cz", "url": "https://www.seznamzpravy.cz/clanek/kultura-benatske-bienale-hur-al-kasimi-kuratorka-322986", "date": "2026-12-15", "rank": 3, "final_score": 9, "why": "Historická premiéra s jasným jménem, zajímavá kulturní novinka.", "view": "week"}, "week:3": {"score": 9, "fact": "V pražském kostelním betlémě se objevila figurka prezidenta Pavla na motorce.", "reason": "Vizualizní, absurdní a přímo se vztahuje k celostátnímu prezidentovi.", "title": "Prezident Pavel se nečekaně objevil jako figurka betlému v pražském kostele", "source": "iDNES", "category": "cz", "url": "https://www.idnes.cz/praha/zpravy/praha-prezident-petr-pavel-betlem-podobizna.A261216_122154_praha-zpravy_pluh", "date": "2026-12-16", "rank": 4, "final_score": 9, "why": "Vizualizní, absurdní a přímo se vztahuje k celostátnímu prezidentovi.", "view": "week"}, "week:4": {"score": 9, "fact": "Sedmnáctiletý Anglo Archie Self vyřadil na MS ve šipkách vyhlášeného favorita v Alexandra Palace.", "reason": "Konkrétní mladý sportovec, velké překvapení, jasný výstřel.", "title": "Sedmnáctiletý teenager šokoval výhrou na MS. Zrodila se hvězda, píší v Anglii", "source": "Sport.cz", "category": "cz", "url": "https://www.sport.cz/clanek/ostatni-sedmnactilety-teenager-sokoval-vyhrou-na-ms-zrodila-se-hvezda-pisi-v-anglii-5597223", "date": "2026-12-16", "rank": 5, "final_score": 9, "why": "Konkrétní mladý sportovec, velké překvapení, jasný výstřel.", "view": "week"}, "week:5": {"score": 9, "fact": "Jensen Huang přiznal v Kongresu mimomanželské vztahy, se kterými souvisí kauza o pašování.", "reason": "Konkrétní celebrita, překvapivé přiznání, negativní trestní důsledek", "title": "Šéf Nvidie v Kongresu přiznal několik mimomanželských poměrů s cizinkami", "source": "Seznam Zprávy", "category": "cz", "url": "https://www.seznamzpravy.cz/clanek/ekonomika-sef-nvidie-v-kongresu-priznal-nekolik-mimomanzelskych-pomeru-s-cizinkami-323048", "date": "2026-12-16", "rank": 6, "final_score": 9, "why": "Konkrétní celebrita, překvapivé přiznání, negativní trestní důsledek", "view": "week"}, "week:6": {"score": 9, "fact": "Česká herecká legenda Václav Vacek zemřel ve 64 letech, přičinou úhodu byl rakovinový nádor, který mu vzal i vzrůstající hlas.", "reason": "Smrt milované celebrity s konkrétním věkem; ověření příčiny je na otázku 'jak zemřel' ideální.", "title": "Smrt hvězdy Copak je to za vojáka Vacka (†64): Zabila ho rakovina! Nejdřív mu vzala hlas…", "source": "Blesk", "category": "cz", "url": "https://www.blesk.cz/clanek/celebrity-ceske-celebrity/855016/smrt-hvezdy-copak-je-to-za-vojaka-vacka-64-zabila-ho-rakovina-nejdriv-mu-vzala-hlas.html", "date": "2026-12-16", "rank": 7, "final_score": 9, "why": "Smrt milované celebrity s konkrétním věkem; ověření příčiny je na otázku 'jak zemřel' ideální.", "view": "week"}, "week:7": {"score": 9, "fact": "Putin vtipkoval, že se na textu ruské hymny podílel poté, co zapomněl sloka.", "reason": "Výborný fakt: konkrétní osoba (Putin) + trapas + absurdní komentář (autorský podíl).", "title": "Ruská hymna je i mé dílo, pochlubil se Putin. Dopsal část sloky, kterou zapomněl", "source": "iDNES", "category": "world", "url": "https://www.idnes.cz/zpravy/zahranicni/rusko-vladimir-putin-vers-hymna-autorstvi.A261216_135113_zahranicni_kha", "date": "2026-12-16", "rank": 8, "final_score": 9, "why": "Výborný fakt: konkrétní osoba (Putin) + trapas + absurdní komentář (autorský podíl).", "view": "week"}, "week:8": {"score": 9, "fact": "Šéf Nvidia Jensen Huang přiznal, že měl několik mimomanželských poměrů s cizinkami.", "reason": "High-profile tech celebrity + scandalous personal revelation = perfect pub quiz material.", "title": "Huang se přiznal k několika mimomanželským poměrům s cizinkami, píše Reuters", "source": "ČT24", "category": "world", "url": "https://ct24.ceskatelevize.cz/clanek/svet/huang-se-priznal-k-nekolika-mimomanzelskym-pomerum-s-cizinkami-pise-reuters-380521", "date": "2026-12-16", "rank": 9, "final_score": 9, "why": "High-profile tech celebrity + scandalous personal revelation = perfect pub quiz material.", "view": "week"}, "week:9": {"score": 9, "fact": "Britský velvyslanec Matt Field si do kufru na Vánoce sbalil kapra a sandály.", "reason": "Šarmantní příběh, konkrétní detail (kapr, sandály) a osoba", "title": "Poslední Vánoce v Česku. Britský velvyslanec do kufru sbalil kapra, salát i sandály", "source": "iDNES", "category": "cz", "url": "https://www.idnes.cz/zpravy/domaci/britsky-velvyslanec-matt-field-louceni-bramborovy-salat.A261217_123459_domaci_ikul", "date": "2026-12-17", "rank": 10, "final_score": 9, "why": "Šarmantní příběh, konkrétní detail (kapr, sandály) a osoba", "view": "week"}, "week:10": {"score": 9, "fact": "Jennifer Lopez po 14 letech přijede zpět na koncert do Prahy.", "reason": "Velká hvězda, konkrétní město a milník let – typická kvalitní kultura.", "title": "Oslava z jiného světa. Po letech v Praze zazpívá Jennifer Lopez", "source": "Seznam Zprávy", "category": "cz", "url": "https://www.seznamzpravy.cz/clanek/kultura-jennifer-lopez-2027-koncert-323106", "date": "2026-12-17", "rank": 11, "final_score": 9, "why": "Velká hvězda, konkrétní město a milník let – typická kvalitní kultura.", "view": "week"}, "week:11": {"score": 9, "fact": "První díl hororové série Vřískut měl premiéru přesně před třiceti lety, částečně v roce 1996.", "reason": "Oslava kultovního jevu (Vřískut) a kulaté výročí (30 let) — klasika", "title": "Před 30 lety měl premiéru první snímek hororové série Vřískot. Celosvětově vydělala přes miliardu dolarů", "source": "Aktuálně.cz", "category": "cz", "url": "https://magazin.aktualne.cz/kultura/film/pred-30-lety-mel-premieru-prvni-snimek-hororove-serie-vriskot-celosvetove-vydelala-pres-miliardu-dolaru/r~aaa29c1e36efb61bb193bafd73839f3c/", "date": "2026-12-17", "rank": 12, "final_score": 9, "why": "Oslava kultovního jevu (Vřískut) a kulaté výročí (30 let) — klasika", "view": "week"}, "week:12": {"score": 9, "fact": "Etiopanka Tigist Assefaová vyhrála Berlínský maraton přes nesmírné zdravotní omezení.", "reason": "Šokující lidský výkon zasáhl svět, výjimečný příběh.", "title": "Svět zíral, Etiopanka doběhla maraton, když by ostatní nemohli ani chodit", "source": "Seznam Zprávy", "category": "cz", "url": "https://www.seznamzpravy.cz/clanek/sport-na-hrane-nemozneho-etiopanka-dobehla-maraton-bez-achilovky-323001", "date": "2026-12-17", "rank": 13, "final_score": 9, "why": "Šokující lidský výkon zasáhl svět, výjimečný příběh.", "view": "week"}, "week:13": {"score": 9, "fact": "Ukrajina a Rusko vyměnily rekordních 2004 válečných zajatců jednoho druhu.", "reason": "Velké číslo a specifický historický rekord (největší výměna).", "title": "„Zacházeli s námi jako se psy.“ Ukrajinci s Rusy dostali krásný vánoční dárek, míní Trump", "source": "Aktuálně.cz", "category": "world", "url": "https://zpravy.aktualne.cz/zahranici/zachazeli-s-nami-jako-se-psy-ukrajinci-s-rusy-dostali-krasny-vanocni-darek-mini-trump/r~aaa29e23e00c72bdc998493b340ace28/", "date": "2026-12-17", "rank": 14, "final_score": 9, "why": "Velké číslo a specifický historický rekord (největší výměna).", "view": "week"}, "week:14": {"score": 9, "fact": "Michelle Obama přiznala, že jí dceři pomáhají vybírat vibrátory pro jejich potřeby.", "reason": "Znetečující a konkrétní výroka celebrity, která funguje jako výborná 'zdradná' otázka.", "title": "Michelle Obama šokovala v podcastu: Dcery mi pomáhají vybírat vibrátory", "source": "Blesk", "category": "cz", "url": "https://www.blesk.cz/clanek/zpravy-pribehy/855165/michelle-obama-sokovala-v-podcastu-dcery-mi-pomahaji-vybirat-vibratory.html", "date": "2026-12-18", "rank": 15, "final_score": 9, "why": "Znetečující a konkrétní výroka celebrity, která funguje jako výborná 'zdradná' otázka.", "view": "week"}, "week:15": {"score": 9, "fact": "Bianca Censori v New Yorku odhalila třímetrovou robotickou figuru sebe, u které se Kanye West sklonil k zemi.", "reason": "Slavná párová instalace s vizuálním, humorným detaelem (sklonil se k zemi) a konkrétním názem díla.", "title": "Bianca Censori ukázala robotickou dvojnici, Kanye West před ní musel na kolena", "source": "iDNES", "category": "cz", "url": "https://www.idnes.cz/zpravy/revue/vztahy-a-sex/bianca-censori-ukazala-robotickou-dvojnici-kanye-west-pred-ni-musel-na-kolena.A261218_093512_sex_zar", "date": "2026-12-18", "rank": 16, "final_score": 9, "why": "Slavná párová instalace s vizuálním, humorným detaelem (sklonil se k zemi) a konkrétním názem díla.", "view": "week"}, "week:16": {"score": 9, "fact": "Metoděj Jílek je nejmladším vítězem ankety Sportovec roku za posledních 50 let.", "reason": "Konkrétní jméno spojené s rekordní věkovou mezerou (50 let), ideální pro kvíz.", "title": "Sportovec roku má nejmladšího vítěze za posledních 50 let. Anketu ovládl olympijský šampion Jílek", "source": "iROZHLAS", "category": "cz", "url": "https://www.irozhlas.cz/sport/ostatni-sporty/sportovec-roku-metodej-jilek-rychlobrusleni-sport-tenis-linda-noskova-zuzana_2612192310_ssi", "date": "2026-12-19", "rank": 17, "final_score": 9, "why": "Konkrétní jméno spojené s rekordní věkovou mezerou (50 let), ideální pro kvíz.", "view": "week"}, "week:17": {"score": 9, "fact": "Biznismen Petr Borkovec nabídl Tomiovi Okamurovi červené Porsche a víno Bordeaux za odchod z politiky.", "reason": "Konkrétní a zvláštní nabídka české politické postavičce, skvělé na kvíz.", "title": "Finančník Borkovec nabízí Okamurovi porsche a přísun vína, když opustí politiku", "source": "iDNES", "category": "cz", "url": "https://www.idnes.cz/zpravy/domaci/borkovec-okamura-porsche-politika-bordeaux.A261219_153300_domaci_balu", "date": "2026-12-19", "rank": 18, "final_score": 9, "why": "Konkrétní a zvláštní nabídka české politické postavičce, skvělé na kvíz.", "view": "week"}, "week:18": {"score": 9, "fact": "Čínské úřady kvůli nepřípustnému kostýmu stáhly z kin celovečerní Duna: Část třetí.", "reason": "Ekzotické a absurdní dramatičení velké franšízy – přesně to, co by diváky v hospůdce dostalo.", "title": "Čína zrušila premiéru třetí Duny, asi kvůli kostýmu inspirovanému dalajlamou", "source": "Seznam Zprávy", "category": "cz", "url": "https://www.seznamzpravy.cz/clanek/kultura-duna-cast-treti-dalajlama-cina-323394", "date": "2026-12-19", "rank": 19, "final_score": 9, "why": "Ekzotické a absurdní dramatičení velké franšízy – přesně to, co by diváky v hospůdce dostalo.", "view": "week"}, "week:19": {"score": 9, "fact": "Krtek žijící na dně propasti Macocha dostal od průvodců jméno Pešek.", "reason": "Viralní zvířecí story se specifickým jménem a lokací, typická pro pub kvíz.", "title": "„Jeden odešel, druhý přišel.“ Krtek z Macochy dostal jméno po průvodci v penzi", "source": "iDNES", "category": "cz", "url": "https://www.idnes.cz/brno/zpravy/krtek-macocha-jmeno-punkevni-jeskyne-navstevnici-pruvodce-penze.A261219_083741_brno-zpravy_svm", "date": "2026-12-19", "rank": 20, "final_score": 9, "why": "Viralní zvířecí story se specifickým jménem a lokací, typická pro pub kvíz.", "view": "week"}, "2026-12-14:0": {"score": 9, "fact": "Slovenský premiér Fico nazval ministryni Kolíkovou „netvorem v ženské sukni“.", "reason": "Konkrétní český/slovenský politik v šokující a vulgární výpovědi.", "title": "„Netvor v ženské sukni.“ Fico šokoval projevem, mluví se o začátku jeho konce", "source": "iDNES", "category": "world", "url": "https://www.idnes.cz/zpravy/zahranicni/slovensko-robert-fico-projev-maria-kolikova-netvor-v-zenske-sukni-parlament.A261214_091512_zahranicni_kha", "view": "2026-12-14"}, "2026-12-14:1": {"score": 8, "fact": "Děti v Bavorsku našly zlatý poklad za 700 tisíc korun a policie jim ho nechala.", "reason": "Zábavný příběh s konkrétní sumou a půvabnými hrdiny (dětmi) ideální pro kvíz.", "title": "Děti našly v lese v Bavorsku zlatý poklad za 700 tisíc korun. Teď si ho smějí nechat", "source": "iDNES", "category": "world", "url": "https://www.idnes.cz/zpravy/zahranicni/deti-nasly-v-lese-v-bavorsku-zlaty-poklad-za-700-tisic-korun-ted-si-ho-smeji-nechat.A261214_141012_zahranicni_wall", "view": "2026-12-14"}, "2026-12-14:2": {"score": 8, "fact": "Ředitel mnichovské univerzity radil ruské studentce, ať raději studuje v Íránu.", "reason": "Kontroverzní citace, zarážející srovnání (Evropa = nebezpečná vs. Írán), skvělý conversation piece.", "title": "Evropa je nebezpečná, studujte radši v Íránu. Ředitel školy v Mnichově zaskočil Rusku", "source": "Novinky.cz", "category": "world", "url": "https://www.novinky.cz/clanek/zahranicni-evropa-evropa-je-nebezpecna-studujte-radsi-v-iranu-reditel-skoly-v-mnichove-zaskocil-rusku-40613598", "view": "2026-12-14"}, "2026-12-14:3": {"score": 8, "fact": "Warren Buffett věnoval v závěti na charitu akcie za 3,65 bilionu korun.", "reason": "Konkrétní, šokující finanční čislo od zesnulého miliardáře.", "title": "Závěť Warrena Buffetta: Miliony zaměstnancům i novinářkám. Akcie na charitu", "source": "Seznam Zprávy", "category": "cz", "url": "https://www.seznamzpravy.cz/clanek/ekonomika-zavet-warrena-buffetta-miliony-zamestnancum-i-novinarkam-akcie-na-charitu-322936", "view": "2026-12-14"}, "2026-12-14:4": {"score": 8, "fact": "Kanye West a Bianca Censoriová plánují obnovit manželský slib v obří kopuli v Beverly Hills.", "reason": "Slavná manželství s nečekaným architektonickým doplňkem, který zaujme publikum.", "title": "Nečekaný krok Kanye Westa: Obří kupole a velké plány s Biancou! Jen 4 roky po svatbě…", "source": "Blesk", "category": "cz", "url": "https://www.blesk.cz/clanek/celebrity-svetove-celebrity/854891/necekany-krok-kanye-westa-obri-kupole-a-velke-plany-s-biancou-jen-4-roky-po-svatbe.html", "view": "2026-12-14"}, "2026-12-14:5": {"score": 8, "fact": "Novým policejním prezidentem v Česku se stane Tomáš Kubík, který nahradí Vondráška.", "reason": "Velká nominace v proslulé česko-slovenské politické a policejní scéně jasně definovaná.", "title": "Policejním prezidentem bude Kubík. Metnar přijal Vondráškovu rezignaci", "source": "Aktuálně.cz", "category": "cz", "url": "https://zpravy.aktualne.cz/domaci/policejnim-prezidentem-bude-kubik-metnar-prijal-vondraskovu-rezignaci/r~aaa29cd9902cadf384f26e6dce3dddee/", "view": "2026-12-14"}, "2026-12-14:6": {"score": 8, "fact": "Mickeyho Mouse pojmenovala Walt Disney sama jeho manželka.", "reason": "Nečekaný původ jména nejznámější postavy světa je skvělé kvízové taháké", "title": "Walt Disney přežil dva bankroty a jeden velký podraz. Slavného Mickeyho pojmenovala jeho žena", "source": "Aktuálně.cz", "category": "cz", "url": "https://magazin.aktualne.cz/kultura/film/walt-disney-prezil-dva-bankroty-a-jeden-velky-podraz-slavneho-mickeyho-pojmenovala-jeho-zena/r~aaa29f1a4ede5023f8577a0d2ec1a113/", "view": "2026-12-14"}, "2026-12-14:7": {"score": 8, "fact": "Karel Gott shromažďoval knihy o esoterice a viníval jezírka za zemětřesení.", "reason": "Šokující kontrast k veřejnému obrazu legendární zpěváka, láká na zahuštění", "title": "Gott měl knihovnu plnou spisů o iluminátech. Vinil je i ze zemětřesení, říká Horáček", "source": "Aktuálně.cz", "category": "cz", "url": "https://magazin.aktualne.cz/gott-mel-knihovnu-plnou-spisu-o-iluminatech-vinil-je-i-ze-zemetreseni-rika-horacek/r~aaa29cd0aa8c3dbeff33eec1713cfeec/", "view": "2026-12-14"}, "2026-12-14:8": {"score": 7, "fact": "Ukrajinský veterán Ruslan, který o válce přišel o končetiny, dojel s knižním bestsellerem.", "reason": "Příběh s lidskouドラマtou a spojením s britskou princeznou Annou.", "title": "Ruslan přišel ve válce o ruce i nohy: Nevzdal se, napsal knihu a dojal britskou princeznu", "source": "Blesk", "category": "world", "url": "https://www.blesk.cz/clanek/zpravy-svet-valka-na-ukrajine/854537/ruslan-prisel-ve-valce-o-ruce-i-nohy-nevzdal-se-napsal-knihu-a-dojal-britskou-princeznu.html", "view": "2026-12-14"}, "2026-12-14:9": {"score": 7, "fact": "Ruské drony zničila na ostrově Chortycja Muzeum lodní dopravy ukrajinských kozáků.", "reason": "Konkrétní zničení unikátní kulturní památky (kozácké lodi) je citlivé téma.", "title": "Rusové zničili unikátní muzeum lodí ukrajinských kozáků", "source": "ČT24", "category": "world", "url": "https://ct24.ceskatelevize.cz/clanek/svet/rusove-znicili-unikatni-muzeum-lodi-ukrajinskych-kozaku-380472", "view": "2026-12-14"}, "2026-12-14:10": {"score": 7, "fact": "Ruský ministr Lavrov letěl do Miami na summit G20 celých 21 hodin.", "reason": "Konkrétní a nezvyklý fakt s přesným číslem hodin.", "title": "Lavrov letěl do Miami přes 21 hodin", "source": "Novinky.cz", "category": "world", "url": "https://www.novinky.cz/clanek/zahranicni-amerika-lavrov-letel-do-miami-pres-21-hodin-40613788", "view": "2026-12-14"}, "2026-12-14:11": {"score": 7, "fact": "Bývalý šéf srbského generálního štábu tvrdí, že do výbuchu míří stopy do Česka.", "reason": "Nečekané propojení české země s dramatickou zahraniční událostí, jasná odpověď 'Česko'.", "title": "Kreml si po výbuchu v Srbsku mne ruce. Jedna stopa ale míří do Česka", "source": "Aktuálně.cz", "category": "world", "url": "https://zpravy.aktualne.cz/zahranici/kreml-si-po-vybuchu-v-srbsku-mne-ruce-jedna-stopa-ale-miri-do-ceska/r~aaa291cd4d8c9f32e181ac644d237745/", "view": "2026-12-14"}, "2026-12-14:12": {"score": 7, "fact": "Rodinova socha Myslitel se našla v ženevském bytě pozůstatků zakladatele agentury Reuters.", "reason": "Silný fakt: ztracená socha se našla po letech, konkrétní místo a jméno.", "title": "Slavnou sochu Myslitele našli v ženevském bytě. Vlastnila ji rodina vlivných novinářů", "source": "iDNES", "category": "cz", "url": "https://www.idnes.cz/kultura/vytvarne-umeni/slavnou-sochu-myslitele-nasli-v-zenevskem-byte-vlastnila-ji-rodina-vlivnych-novinaru.A261214_090925_vytvarne-umeni_wall", "view": "2026-12-14"}, "2026-12-14:13": {"score": 7, "fact": "Michal David oznámil, že jeho turné v roce 2027 bude jeho poslední v důsledku sporu.", "reason": "Veřejně známá osoba oznámila konec kariéry, specifický rok a motiv.", "title": "Michal David šokuje: Oznámil konec! Kvůli válce o Discopříběh!", "source": "Blesk", "category": "cz", "url": "https://www.blesk.cz/clanek/celebrity-ceske-celebrity/854871/michal-david-sokuje-oznamil-konec-kvuli-valce-o-discopribeh.html", "view": "2026-12-14"}, "2026-12-14:14": {"score": 7, "fact": "Greta Gerwigová režíruje novou adaptaci Čarodějova synovce, hvězdnou roli hraje Daniel Craig.", "reason": "Kombinace známé režisérky a proslulé hvězdy na válečném hollywoodském poli.", "title": "„A ty na magii věříš?“ Do kin míří film Narnie: Čarodějův synovec s Danielem Craigem", "source": "Aktuálně.cz", "category": "cz", "url": "https://magazin.aktualne.cz/kultura/film/a-ty-na-magii-veris-do-kin-miri-film-narnie-carodejuv-synovec-s-danielem-craigem/r~aaa29fcba03c1fc0684b38a1aa3b14ee/", "view": "2026-12-14"}, "2026-12-14:15": {"score": 7, "fact": "Šéf Ferrari Frédéric Vasseur rezignoval na pozici manažera z důvodu osobních problémů.", "reason": "Šokující odvolání klíčové osobnosti v motoristickém športu", "title": "Zemětřesení ve Ferrari. Šéf týmu z osobních důvodů rezignoval", "source": "Sport.cz", "category": "cz", "url": "https://www.sport.cz/clanek/moto-formule-1-sef-staje-ferrari-z-osobnich-duvodu-konci-5596881", "view": "2026-12-14"}, "2026-12-14:16": {"score": 7, "fact": "Lorenzo Lamas ze seriálu Správník přiznal, že měl před šestnácti lety plastiku obličeje.", "reason": "Známost odhalující, že slábnoucí hvězda působí dál", "title": "Hvězda seriálu Odpadlík Lorenzo Lamas přiznal, že byl na plastice obličeje", "source": "iDNES", "category": "cz", "url": "https://www.idnes.cz/zpravy/revue/spolecnost/odpadlik-lorenzo-lamas-priznal-plastiku-obliceje-podstoupil-ji-pred-lety.A261208_134218_lidicky_zar", "view": "2026-12-14"}, "2026-12-14:17": {"score": 7, "fact": "Tři dny po bezprecedentní výhře Slavie nad Bayernem (5:3) musel tenagger přijmout další prohru v Bundeslize.", "reason": "Silný sportovní úhel s konkrétním skóre a nečekaným sledem událostí.", "title": "Češi znovu sestřelili Bayern! Coufal děkoval Slavii: Vy jste je unavili, my dorazili", "source": "Sport.cz", "category": "cz", "url": "https://www.sport.cz/clanek/fotbal-bundesliga-cesi-znovu-sestrelili-bayern-coufal-dekoval-slavii-vy-jste-je-unavili-my-dorazili-5596877", "view": "2026-12-14"}, "2026-12-14:18": {"score": 7, "fact": "Tento rok byla antarktická ozonová díra největší za posledních jedenáct let a zanikla za pár dní.", "reason": "Vědecký fakt s konkrétním číslem (11 let) a nečekaným výskytem.", "title": "Obří ozonová díra se letos zacelila během pár dní", "source": "ČT24", "category": "cz", "url": "https://ct24.ceskatelevize.cz/clanek/veda/obri-ozonova-dira-se-letos-zacelila-behem-par-dni-380455", "view": "2026-12-14"}, "2026-12-14:19": {"score": 7, "fact": "Dostál už potřetí v řadě nedostal důvěru, ale Anaheim vyhrál.", "reason": "Sportovní statistika s konkrétním číslem (3x) a jmenem.", "title": "Dostál už potřetí v řadě nedostal důvěru, Anaheim bez něj opět vyhrál", "source": "Sport.cz", "category": "cz", "url": "https://www.sport.cz/clanek/hokej-nhl-boston-bez-pastrnaka-prohral-v-nhl-druhy-zapas-ve-dvou-dnech-5596859", "view": "2026-12-14"}, "2026-12-15:0": {"score": 9, "fact": "Ex-pilot F1 Clay Regazzoni po těžké havárii závodil na speciálně upravené Tatre 815.", "reason": "Překvapivý příběh hrdiny s nečekaným spojením (F1 + Tatra + ruční ovládání).", "title": "Regazzoni po těžké havárii vyměnil formuli 1 za Tatru s ručním ovládáním", "source": "Aktuálně.cz", "category": "cz", "url": "https://sport.aktualne.cz/ostatni-sporty/motorismus/regazzoni-po-tezke-havarii-vymenil-formuli-1-za-tatru-s-rucnim-ovladanim/r~aaa2998be61c4b15ae10159cb9058e48/", "view": "2026-12-15"}, "2026-12-15:1": {"score": 9, "fact": "Benátské bienále 2028 poprvé povede arabská kurátorka Húr al-Kásimí.", "reason": "Historická premiéra s jasným jménem, zajímavá kulturní novinka.", "title": "Benátské bienále bude mít poprvé arabskou kurátorku, uspěla šejkova dcera", "source": "Seznam Zprávy", "category": "cz", "url": "https://www.seznamzpravy.cz/clanek/kultura-benatske-bienale-hur-al-kasimi-kuratorka-322986", "view": "2026-12-15"}, "2026-12-15:2": {"score": 8, "fact": "Řidič Land Roveru v Číně po srážce narazil zpáteчкой do střechy auta před sebou.", "reason": "Virusový video příběh s vizuálně zábavným a absurdním výsledkem dopravní nehody.", "title": "Řidič Land Roveru v Číně po bouračce zařadil zpátečku. Zastavil se na střeše vozu za sebou", "source": "Novinky.cz", "category": "cz", "url": "https://www.novinky.cz/clanek/koktejl-ridic-land-roveru-v-cine-po-bouracce-zaradil-zpatecku-zastavil-se-na-strese-vozu-za-sebou-40611915", "view": "2026-12-15"}, "2026-12-15:3": {"score": 8, "fact": "Divadlo Bez zábradlí ve Zkuši na scéně uvele hru autora Sběratelky kostí Floriana Zellera.", "reason": "Spojení žijícího slavného dramatika s kontextem Kundera a českým divadlem.", "title": "Kunderův přítel Zeller znovu v Česku. Divadlo Bez zábradlí uvádí jeho Druhou stranu kulis", "source": "Novinky.cz", "category": "cz", "url": "https://www.novinky.cz/clanek/kultura-divadlo-kunderuv-pritel-zeller-znovu-v-cesku-divadlo-bez-zabradli-uvadi-jeho-druhou-stranu-kulis-40613303", "view": "2026-12-15"}, "2026-12-15:4": {"score": 8, "fact": "Zemřel Roland Seidler, legendární hvězda z příběhů o Vinnetouovi, ve věku 75 let.", "reason": "Smrt ikonické postavy z české i evropské popkultury, dobrá vědomostní otázka.", "title": "Smutná zpráva pro milovníky mayovek. Zemřel legendární představitel Vinnetoua, bylo mu 75 let", "source": "Blesk", "category": "cz", "url": "https://www.blesk.cz/clanek/celebrity-svetove-celebrity/854967/smutna-zprava-pro-milovniky-mayovek-zemrel-legendarni-predstavitel-vinnetoua-bylo-mu-75-let.html", "view": "2026-12-15"}, "2026-12-15:5": {"score": 8, "fact": "Dálniční projekt D35 se po padesáti letech dostaví do zdárného konce.", "reason": "Konkrétní číslo (50 let) v souvislosti s významnou infrastrukturní událostí.", "title": "Největší dálniční projekt v historii ČR: dostavba D35 na leasing začne do Vánoc", "source": "iDNES", "category": "cz", "url": "https://www.idnes.cz/pardubice/zpravy/dostavba-dalnice-d35-ppp-opatovec-stare-mesto-mohelnice-vialliance35.A261215_084325_pardubice-zpravy_lati", "view": "2026-12-15"}, "2026-12-15:6": {"score": 8, "fact": "Šumperské varhany po 150 letech dohrály a hromadně zkolabovaly.", "reason": "Lidská zvěst s překvapivým rozmezím let (téměř 150).", "title": "Po téměř 150 letech dohrály. Farnost v Raponíně na Šumpersku pořádá sbírku na opravu varhan", "source": "iROZHLAS", "category": "cz", "url": "https://www.irozhlas.cz/zpravy-domov/po-temer-150-letech-dohraly-farnost-v-raponine-na-sumpersku-porada-sbirku-na_2612151002_aru", "view": "2026-12-15"}, "2026-12-15:7": {"score": 8, "fact": "ChatGPT v zdrojových kódech monitorů odhalil tajné klíče pro odposlech.", "reason": "Nepředvídatelné využití AI k odhalení skryté hrozby.", "title": "Tajné klíče se ukrývaly v monitorech. Našel je ChatGPT", "source": "Novinky.cz", "category": "cz", "url": "https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-tajne-klice-se-ukryvaly-v-monitorech-nasel-je-chatgpt-40613860", "view": "2026-12-15"}, "2026-12-15:8": {"score": 8, "fact": "Zápisky Ivana Jonáka odhalily, že po návratu do Prahy dělal Krlu Krylovi osobního ochranku.", "reason": "Slavná celebrita, překvapivá anekdota, širší dostupnost.", "title": "Jonákovy spisky odhalily: Dělal ochranku Karlu Krylovi!", "source": "Blesk", "category": "cz", "url": "https://www.blesk.cz/clanek/celebrity-ceske-celebrity/854942/jonakovy-spisky-odhalily-delal-ochranku-karlu-krylovi.html", "view": "2026-12-15"}, "2026-12-15:9": {"score": 8, "fact": "Syn Milorada Dodika se stal nejmladším premiérem Republiky srbské v historii.", "reason": "Koutý konflikt, dynastický převrat a konkrétní rekord s cílem 'nejmladší'.", "title": "Syn Milorada Dodika se stal premiérem Republiky srbské. Je nejmladší v její historii", "source": "Aktuálně.cz", "category": "world", "url": "https://zpravy.aktualne.cz/zahranici/syn-milorada-dodika-se-stal-premierem-republiky-srbske-je-nejmladsi-v-jeji-historii/r~aaa294084de7142f985d709a06b4ff61/", "view": "2026-12-15"}, "2026-12-15:10": {"score": 8, "fact": "Celý policejní sbor v malém oklahomském městě hromadně rezignoval kvůli zákroku proti starší ženě.", "reason": "Shokující kolektivní reakce (celý sbor rezignoval), specifický a nečekaný vývoj.", "title": "Celý policejní sbor města v Oklahomě rezignoval po zásahu proti sedmdesátileté řidičce", "source": "ČT24", "category": "world", "url": "https://ct24.ceskatelevize.cz/clanek/svet/cely-policejni-sbor-mesta-v-oklahome-rezignoval-po-zasahu-proti-sedmdesatilete-ridicce-380487", "view": "2026-12-15"}, "2026-12-15:11": {"score": 8, "fact": "Zemřel šedesátiletý brazilský náčelník Raoni Metuktire, známý spolupráce se Stingem.", "reason": "Úmrtí známé světové osobnosti s odkazem na populárního hudebníka.", "title": "„Máte chybný způsob myšlení.“ Slavný náčelník měl jasno, kdo může za ničení planety", "source": "Aktuálně.cz", "category": "world", "url": "https://zpravy.aktualne.cz/zahranici/detstvi-v-izolaci-70-let-aktivismu-i-tour-se-stingem-odesel-nejslavnejsi-amazonsky-nacelnik/r~aaa294c1547865220226e33b999f18c4/", "view": "2026-12-15"}, "2026-12-15:12": {"score": 8, "fact": "Lavrov zmatkovat ve francouzštině a Trump spával na summitu G20.", "reason": "Vtipná událost s konkrétními lámeckými okety, fajn tah pro kvíz.", "title": "Hrubý Trump, zmatený Lavrov, uvázlá Meloniová. Summit G20 přinesl vlnu virálů", "source": "iDNES", "category": "world", "url": "https://www.idnes.cz/zpravy/zahranicni/usa-summit-g20-donald-trump-video-erdogan-lavrov-stubb.A261215_104505_zahranicni_kha", "view": "2026-12-15"}, "2026-12-15:13": {"score": 8, "fact": "Ruský ministr Lavrov se na G20 setkal s Elonem Muskem i P. D. Vancem.", "reason": "Překvapivé spojení extrémně odlišných personalit (Lavrov a Musk).", "title": "Setkání „starých známých“: Lavrovův večer mezi smetánkou USA. Co řešil s Vancem a Muskem?", "source": "Blesk", "category": "world", "url": "https://www.blesk.cz/clanek/zpravy-svet/854952/setkani-starych-znamych-lavrovuv-vecer-mezi-smetankou-usa-co-resil-s-vancem-a-muskem.html", "view": "2026-12-15"}, "2026-12-15:14": {"score": 8, "fact": "Dánští vědci dokážou prokázat požití drogy i dva dny po její konzumaci.", "reason": "Konkrétní lékařský objev s překvapivou časovkou, vhodný pro trivia.", "title": "Dny místo hodin. Vědci hlásí průlom v objasňování sexuálních útoků, kde figurují drogy", "source": "ČT24", "category": "world", "url": "https://ct24.ceskatelevize.cz/clanek/svet/dny-misto-hodin-vedci-hlasi-prulom-v-objasnovani-sexualnich-utoku-kde-figuruji-drogy-380481", "view": "2026-12-15"}, "2026-12-15:15": {"score": 8, "fact": "Trump pozval šéfy technofirem na večeř G20 do Mar-a-Lago, chyběl jen tousek z firmy Nvidia.", "reason": "Kombinace Trumpa, elitní technologické firmy a jeho resortu Mar-a-Lago je atraktivní.", "title": "Trump na večeři s lídry G20 pozval šéfy technofirem. Chyběl jen Huang z Nvidie", "source": "iDNES", "category": "world", "url": "https://www.idnes.cz/zpravy/zahranicni/trump-na-veceri-se-statniky-z-g20-pozval-sefy-technologickych-firem.A261215_061400_zahranicni_tbr", "view": "2026-12-15"}, "2026-12-15:16": {"score": 7, "fact": "Mick Jagger a Robert De Niro ztvárnili matku s otcem Panny Marie v pořadu Saturday Night Live.", "reason": "Kombinace slavných hokejek a nečekaný komický kontext.", "title": "V Betlémě nemají vývrtku na víno? divil se Jagger jako blonďatá matka Panny Marie", "source": "iDNES", "category": "cz", "url": "https://www.idnes.cz/kultura/film-televize/saturday-night-live-mick-jagger-de-niro-scenka-bavi-internet.A261215_144716_filmvideo_ikul", "view": "2026-12-15"}, "2026-12-15:17": {"score": 7, "fact": "Rozvod Bohuše a Lucie Matušových trval pouhé 45 minut.", "reason": "Specifický časový údaj a známé jméno (tvář Prodaného).", "title": "Rozvod Bohuše Matuše trval 45 minut: Lucinka se skrývala, on lovil náhradu", "source": "Blesk", "category": "cz", "url": "https://www.blesk.cz/clanek/celebrity-ceske-celebrity/854987/rozvod-bohuse-matuse-lucinka-se-skryvala.html", "view": "2026-12-15"}, "2026-12-15:18": {"score": 7, "fact": "Zápal plic prodělaný Václavem Havlem v ostravské sazi mu podlomil zdraví na zbytek života.", "reason": "Konkrétní zdravotní pohled na známou postavu s příčinou poměrně nezvučnou.", "title": "Z ostravské cely až na Hrad. Zápal plic z Heřmanic podlomil Havlovi zdraví na zbytek života", "source": "Aktuálně.cz", "category": "cz", "url": "https://magazin.aktualne.cz/z-ostravske-cely-az-na-hrad-zapal-plic-z-hermanic-podlomil-havlovi-zdravi-na-zbytek-zivota/r~aaa295c0dbf2ba118f3516b5744a00ae/", "view": "2026-12-15"}, "2026-12-15:19": {"score": 7, "fact": "Sborný trenér Feyenoordu Giovanni van Bronckhorst rezignoval po 11 zápasech bez výhry.", "reason": "Konkrétní číslo a jméno, typický sportovní událost, ale bez absurdního výstřelku.", "title": "Van Bronckhorst skončil po jedenácti zápasech bez výhry na lavičce Feyenoordu", "source": "Sport.cz", "category": "cz", "url": "https://www.sport.cz/clanek/fotbal-evropske-ligy-van-bronckhorst-skoncil-po-jedenacti-zapasech-bez-vyhry-na-lavicce-feyenoordu-5597063", "view": "2026-12-15"}, "2026-12-16:0": {"score": 9, "fact": "V pražském kostelním betlémě se objevila figurka prezidenta Pavla na motorce.", "reason": "Vizualizní, absurdní a přímo se vztahuje k celostátnímu prezidentovi.", "title": "Prezident Pavel se nečekaně objevil jako figurka betlému v pražském kostele", "source": "iDNES", "category": "cz", "url": "https://www.idnes.cz/praha/zpravy/praha-prezident-petr-pavel-betlem-podobizna.A261216_122154_praha-zpravy_pluh", "view": "2026-12-16"}, "2026-12-16:1": {"score": 9, "fact": "Sedmnáctiletý Anglo Archie Self vyřadil na MS ve šipkách vyhlášeného favorita v Alexandra Palace.", "reason": "Konkrétní mladý sportovec, velké překvapení, jasný výstřel.", "title": "Sedmnáctiletý teenager šokoval výhrou na MS. Zrodila se hvězda, píší v Anglii", "source": "Sport.cz", "category": "cz", "url": "https://www.sport.cz/clanek/ostatni-sedmnactilety-teenager-sokoval-vyhrou-na-ms-zrodila-se-hvezda-pisi-v-anglii-5597223", "view": "2026-12-16"}, "2026-12-16:2": {"score": 9, "fact": "Jensen Huang přiznal v Kongresu mimomanželské vztahy, se kterými souvisí kauza o pašování.", "reason": "Konkrétní celebrita, překvapivé přiznání, negativní trestní důsledek", "title": "Šéf Nvidie v Kongresu přiznal několik mimomanželských poměrů s cizinkami", "source": "Seznam Zprávy", "category": "cz", "url": "https://www.seznamzpravy.cz/clanek/ekonomika-sef-nvidie-v-kongresu-priznal-nekolik-mimomanzelskych-pomeru-s-cizinkami-323048", "view": "2026-12-16"}, "2026-12-16:3": {"score": 9, "fact": "Česká herecká legenda Václav Vacek zemřel ve 64 letech, přičinou úhodu byl rakovinový nádor, který mu vzal i vzrůstající hlas.", "reason": "Smrt milované celebrity s konkrétním věkem; ověření příčiny je na otázku 'jak zemřel' ideální.", "title": "Smrt hvězdy Copak je to za vojáka Vacka (†64): Zabila ho rakovina! Nejdřív mu vzala hlas…", "source": "Blesk", "category": "cz", "url": "https://www.blesk.cz/clanek/celebrity-ceske-celebrity/855016/smrt-hvezdy-copak-je-to-za-vojaka-vacka-64-zabila-ho-rakovina-nejdriv-mu-vzala-hlas.html", "view": "2026-12-16"}, "2026-12-16:4": {"score": 9, "fact": "Putin vtipkoval, že se na textu ruské hymny podílel poté, co zapomněl sloka.", "reason": "Výborný fakt: konkrétní osoba (Putin) + trapas + absurdní komentář (autorský podíl).", "title": "Ruská hymna je i mé dílo, pochlubil se Putin. Dopsal část sloky, kterou zapomněl", "source": "iDNES", "category": "world", "url": "https://www.idnes.cz/zpravy/zahranicni/rusko-vladimir-putin-vers-hymna-autorstvi.A261216_135113_zahranicni_kha", "view": "2026-12-16"}, "2026-12-16:5": {"score": 9, "fact": "Šéf Nvidia Jensen Huang přiznal, že měl několik mimomanželských poměrů s cizinkami.", "reason": "High-profile tech celebrity + scandalous personal revelation = perfect pub quiz material.", "title": "Huang se přiznal k několika mimomanželským poměrům s cizinkami, píše Reuters", "source": "ČT24", "category": "world", "url": "https://ct24.ceskatelevize.cz/clanek/svet/huang-se-priznal-k-nekolika-mimomanzelskym-pomerum-s-cizinkami-pise-reuters-380521", "view": "2026-12-16"}, "2026-12-16:6": {"score": 8, "fact": "Pastrňák a Nečas hrají v NHL na All-Star týmu se čtyřmi Ruskými hvězdami.", "reason": "Zmínka jmén známých českých hvězd v kontextu mezinárodního turnaje.", "title": "Kontroverzní tah NHL, Pastrňák s Nečasem mají hrát po boku pěti Rusů", "source": "Sport.cz", "category": "cz", "url": "https://www.sport.cz/clanek/hokej-nhl-cesi-s-rusy-v-jednom-dresu-utkani-hvezd-nhl-muze-mit-horkou-pachut-5597286", "view": "2026-12-16"}, "2026-12-16:7": {"score": 8, "fact": "V praské Stromovce objevili nový jedlý žampion pojmenovaný po českém mykologu Jiřím Hlaváčkovi.", "reason": "Kombinace místního kontextu, vědy a konkrétního jména, skvělá hudba.", "title": "V pražské Stromovce objevili vědci nový druh jedlého žampionu", "source": "Seznam Zprávy", "category": "cz", "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-v-prazske-stromovce-objevili-vedci-novy-druh-jedleho-zampionu-323133", "view": "2026-12-16"}, "2026-12-16:8": {"score": 8, "fact": "Lidé zemřeli na vzácnou nemoc po snídku masa nakaženého hrocha.", "reason": "Šokující a neobvyklá kauza s morbidním zájmem.", "title": "Lidé snědli maso nakaženého hrocha: Zemřeli na vzácnou nemoc! Podlehla i dívka (†12)", "source": "Blesk", "category": "cz", "url": "https://www.blesk.cz/clanek/zpravy-krimi/855076/lide-snedli-maso-nakazeneho-hrocha-zemreli-na-vzacnou-nemoc-podlehla-i-divka-12.html", "view": "2026-12-16"}, "2026-12-16:9": {"score": 8, "fact": "Režisér Jaroslav Soukup zakázal Michalu Davidovi pojmenovat turné Discopříběh.", "reason": "Konflikt dvou českých hvězd je výbornej pro pubkvíz.", "title": "Dohady o Discopříběh. Poslední turné Michala Davida se ocitlo v problémech", "source": "iDNES", "category": "cz", "url": "https://www.idnes.cz/kultura/hudba/michal-david-discopribeh-filmovy-archiv-turne-jaroslav-soukup.A261216_084448_hudba_lysa", "view": "2026-12-16"}, "2026-12-16:10": {"score": 8, "fact": "Jennifer Lopez vystoupí v květnu 2027 v pražské O2 aréně v rámci turné Space Angel.", "reason": "Globální superstar chystaná na koncert v Praze, konkrétní datum a místo.", "title": "Letní turné Jennifer Lopezové se bude týkat i Prahy. V červnu vystoupí v O2 areně", "source": "iDNES", "category": "cz", "url": "https://www.idnes.cz/kultura/hudba/letni-turne-jennifer-lopezove-se-bude-tykat-i-prahy-v-cervnu-vystoupi-v-o2-arene.A261216_095313_hudba_jgo", "view": "2026-12-16"}, "2026-12-16:11": {"score": 8, "fact": "Na Rock for People 2027 vystoupí Iggy Pop, který oslaví 80. narozeniny.", "reason": "Nicotný bavič na konkrétním českém hudebním festivalu, blízký Jubileum s očividnou číslicí.", "title": "Hned tři jubilea praotce všech punkerů. Na Rock for People vystoupí Iggy Pop", "source": "iDNES", "category": "cz", "url": "https://www.idnes.cz/kultura/hudba/hned-tri-jubilea-praotce-vsech-punkeru-na-rock-for-people-vystoupi-iggy-pop.A261216_091218_hudba_jgo", "view": "2026-12-16"}, "2026-12-16:12": {"score": 8, "fact": "Rozvod zpěváka Bohuše Matuše trval ve soudě jen 45 minut.", "reason": "Slavnostní postava, konkrétní a nápadné číslo (45 minut).", "title": "Bohuš Matuš je rozvedený. Soud ukončil manželství s Lucií za 45 minut", "source": "iDNES", "category": "cz", "url": "https://www.idnes.cz/zpravy/revue/vztahy-a-sex/bohus-matus-lucie-matusova-rozvod-rozchod-zpevak-vztah.A261216_082320_sex_sub", "view": "2026-12-16"}, "2026-12-16:13": {"score": 7, "fact": "Europoslanec za SPD Ivan David navštívil Moskvu a setkal se s předsedou Státní dumy.", "reason": "Politický skandál v češtině; návštěva Moskvy je náročnější na zkoušku paměti.", "title": "Europoslanec z SPD navštívil Moskvu, Okamura na cestě nevidí nic špatného", "source": "iDNES", "category": "cz", "url": "https://www.idnes.cz/zpravy/domaci/europoslanec-ivan-david-spd-navsteva-moskvy.A261216_170118_domaci_jira", "view": "2026-12-16"}, "2026-12-16:14": {"score": 7, "fact": "Australská centrální banka po 30 letech prodala 36 tun zlata za 4,7 miliardy dolarů.", "reason": "Míle s číslem a překvapivý krok velké centrální banky.", "title": "„Neobvyklý krok.“ Austrálie se zbavila téměř poloviny zlata", "source": "Novinky.cz", "category": "cz", "url": "https://www.novinky.cz/clanek/ekonomika-neobvykly-krok-australie-se-zbavila-temer-poloviny-zlata-40613960", "view": "2026-12-16"}, "2026-12-16:15": {"score": 7, "fact": "Novým prezidentem Evropské centrální banky se stal španělský Guvernér Pavel Hernández de Cos.", "reason": "Důležitá osobní změna na vrcholné finanční pozici, odpovědí je jméno.", "title": "Novým šéfem Evropské centrální banky se stal Španěl Pablo Hernández", "source": "Aktuálně.cz", "category": "world", "url": "https://zpravy.aktualne.cz/zahranici/novym-sefem-evropske-centralni-banky-se-stal-spanel-pablo-hernandez/r~aaa29818d30b7f61959e5b2f42572eef/", "view": "2026-12-16"}, "2026-12-16:16": {"score": 7, "fact": "Španěl Pablo Hernández de Cos se stal novým šéfem Evropské centrální banky.", "reason": "Duplicita s článkem 0, ale stále relevantní pro kolo s jmény.", "title": "Lagardeovou v čele evropské banky nahradí Španěl de Cos, potvrdil summit", "source": "Novinky.cz", "category": "world", "url": "https://www.novinky.cz/clanek/zahranicni-evropa-novym-sefem-evropske-banky-bude-spanel-de-cose-40614317", "view": "2026-12-16"}, "2026-12-16:17": {"score": 7, "fact": "EU podepsala s Indií dohodu o volném obchodu pokrývající čtvrtinu světového HDP.", "reason": "Velký mezinárodní fakt s určitým počtem, který se hodí na 'číslo' ve kvizu.", "title": "Až čtvrtina světového HDP. EU podepsala s Indií dohodu o volném obchodu", "source": "ČT24", "category": "world", "url": "https://ct24.ceskatelevize.cz/clanek/svet/az-ctvrtina-svetoveho-hdp-eu-podepsala-s-indii-dohodu-o-volnem-obchodu-380537", "view": "2026-12-16"}, "2026-12-16:18": {"score": 7, "fact": "Strana AfD prosadila v Sasku-Anhaltsku vypovězení smluv o veřejnoprávních médiích.", "reason": "Konkrétní politický míleštone s jasným aktérem (AfD) a důsledkem.", "title": "AfD začíná úřadovat. V Sasku-Anhaltsku vypoví smlouvy o veřejnoprávních médiích", "source": "iDNES", "category": "world", "url": "https://www.idnes.cz/zpravy/zahranicni/poslanci-v-sasku-anhaltsku-schvalili-vypovezeni-smluv-o-verejnopravnim-vysilani.A261216_170019_zahranicni_kha", "view": "2026-12-16"}, "2026-12-16:19": {"score": 7, "fact": "Surinamské síly zadržely narkoponorku s šesti tunami kokainu, která se pak potopila.", "reason": "Dramatické vyústění (potopení) a vysoký objem drogy dělá z této zprávy dobrý kvíz.", "title": "Triumf surinamských bezpečnostních sil. Zadržely narkoponorku, pak se potopila", "source": "iDNES", "category": "world", "url": "https://www.idnes.cz/zpravy/zahranicni/triumf-surinamskych-bezpecnostnich-sil-zadrzely-narkoponorku-pak-se-potopila.A261216_150802_zahranicni_bro", "view": "2026-12-16"}, "2026-12-17:0": {"score": 9, "fact": "Britský velvyslanec Matt Field si do kufru na Vánoce sbalil kapra a sandály.", "reason": "Šarmantní příběh, konkrétní detail (kapr, sandály) a osoba", "title": "Poslední Vánoce v Česku. Britský velvyslanec do kufru sbalil kapra, salát i sandály", "source": "iDNES", "category": "cz", "url": "https://www.idnes.cz/zpravy/domaci/britsky-velvyslanec-matt-field-louceni-bramborovy-salat.A261217_123459_domaci_ikul", "view": "2026-12-17"}, "2026-12-17:1": {"score": 9, "fact": "Jennifer Lopez po 14 letech přijede zpět na koncert do Prahy.", "reason": "Velká hvězda, konkrétní město a milník let – typická kvalitní kultura.", "title": "Oslava z jiného světa. Po letech v Praze zazpívá Jennifer Lopez", "source": "Seznam Zprávy", "category": "cz", "url": "https://www.seznamzpravy.cz/clanek/kultura-jennifer-lopez-2027-koncert-323106", "view": "2026-12-17"}, "2026-12-17:2": {"score": 9, "fact": "První díl hororové série Vřískut měl premiéru přesně před třiceti lety, částečně v roce 1996.", "reason": "Oslava kultovního jevu (Vřískut) a kulaté výročí (30 let) — klasika", "title": "Před 30 lety měl premiéru první snímek hororové série Vřískot. Celosvětově vydělala přes miliardu dolarů", "source": "Aktuálně.cz", "category": "cz", "url": "https://magazin.aktualne.cz/kultura/film/pred-30-lety-mel-premieru-prvni-snimek-hororove-serie-vriskot-celosvetove-vydelala-pres-miliardu-dolaru/r~aaa29c1e36efb61bb193bafd73839f3c/", "view": "2026-12-17"}, "2026-12-17:3": {"score": 9, "fact": "Etiopanka Tigist Assefaová vyhrála Berlínský maraton přes nesmírné zdravotní omezení.", "reason": "Šokující lidský výkon zasáhl svět, výjimečný příběh.", "title": "Svět zíral, Etiopanka doběhla maraton, když by ostatní nemohli ani chodit", "source": "Seznam Zprávy", "category": "cz", "url": "https://www.seznamzpravy.cz/clanek/sport-na-hrane-nemozneho-etiopanka-dobehla-maraton-bez-achilovky-323001", "view": "2026-12-17"}, "2026-12-17:4": {"score": 9, "fact": "Ukrajina a Rusko vyměnily rekordních 2004 válečných zajatců jednoho druhu.", "reason": "Velké číslo a specifický historický rekord (největší výměna).", "title": "„Zacházeli s námi jako se psy.“ Ukrajinci s Rusy dostali krásný vánoční dárek, míní Trump", "source": "Aktuálně.cz", "category": "world", "url": "https://zpravy.aktualne.cz/zahranici/zachazeli-s-nami-jako-se-psy-ukrajinci-s-rusy-dostali-krasny-vanocni-darek-mini-trump/r~aaa29e23e00c72bdc998493b340ace28/", "view": "2026-12-17"}, "2026-12-17:5": {"score": 8, "fact": "Vítkovice rozbily Kladno až 8:0, ačkoliv trénoval opět Miloš Holaň.", "reason": "Šokující výsledek (8:0 v extralize) a návrat známého kouče.", "title": "Největší výprask v sezoně. Kladno schytalo od Vítkovic osm gólů", "source": "Aktuálně.cz", "category": "cz", "url": "https://sport.aktualne.cz/hokej/nejvetsi-vyprask-v-sezone-kladno-schytalo-od-vitkovic-osm-golu/r~aaa291cf16851e49fc51ca42fd94de5c/", "view": "2026-12-17"}, "2026-12-17:6": {"score": 8, "fact": "Sestra Josefa Abrháma zemřela uvězněna v bytě, jenž prodala, a říkala, že chce za bratrem.", "reason": "Dramatizující příběh milníkového televizního moderátora s konkrétním a šokujícím detailem.", "title": "Smrt sestry Josefa Abrháma (†82) Bocy (†92): Říkala, že chce za bratrem! Odcházela uvězněna v bytě", "source": "Blesk", "category": "cz", "url": "https://www.blesk.cz/clanek/celebrity-ceske-celebrity/855122/smrt-sestry-josefa-abrhama-82-bocy-92-rikala-ze-chce-za-bratrem-odchazela-uveznena-v-byte.html", "view": "2026-12-17"}, "2026-12-17:7": {"score": 8, "fact": "Čínský elektromobil Denza Z Racing s výkonem 1600 koní překonal rekord Porsche na Nürburgringu.", "reason": "Konkrétní auto, výkon a překonání slavného rekordu (mh: 8-10)", "title": "Čínský elektromobil přepsal rekord Porsche na Nürburgringu. Má přes 1600 koní", "source": "Novinky.cz", "category": "cz", "url": "https://www.novinky.cz/clanek/auto-cinsky-elektromobil-prepsal-rekord-porsche-na-nurburgringu-ma-pres-1600-koni-40614414", "view": "2026-12-17"}, "2026-12-17:8": {"score": 8, "fact": "Mýval v jeslích zabil čtyřměsíční holčičku a nebyl to jeho první útok.", "reason": "Šokující a děsivý příběh s konkrétním zvířetem a obětí", "title": "Mýval v jeslích zabil holčičku (†4 měs.): Neútočil poprvé", "source": "Blesk", "category": "cz", "url": "https://www.blesk.cz/clanek/zpravy-krimi/855060/myval-v-jeslich-zabil-holcicku-4-mes-neutocil-poprve.html", "view": "2026-12-17"}, "2026-12-17:9": {"score": 8, "fact": "Dvacetiletá dcera Jolie a Pita žádá o soukromí a odmítá slávu.", "reason": "Slavnostní jména (Jolie/Pitt) a sympatický postoj celebrity.", "title": "Dvacetiletá dcera Angeliny Jolie a Brada Pitta žádá o soukromí. Sláva ji neláká", "source": "iDNES", "category": "cz", "url": "https://www.idnes.cz/zpravy/revue/spolecnost/shiloh-jolie-angelina-jolie-brad-pitt-soukromi.A261217_081721_lidicky_sub", "view": "2026-12-17"}, "2026-12-17:10": {"score": 8, "fact": "Austrian Airlines se stanou prvními evropskými leteckými společnostmi s přímým spojením do Austrálie.", "reason": "Kolonizující fakt s konkrétními čísly a velkým názvem – ideální pro kolo vědění.", "title": "První evropské aerolinky nabídnou přímé spojení s Austrálií. Těžit z něj budou i Češi", "source": "Novinky.cz", "category": "cz", "url": "https://www.novinky.cz/clanek/cestovani-prvni-evropske-aerolinky-nabidnou-prime-spojeni-s-australii-tezit-z-nej-budou-i-cesi-40614343", "view": "2026-12-17"}, "2026-12-17:11": {"score": 8, "fact": "Muzeum Guggenheim v Abú Dhabí se otevřelo až po dvaceti letech čekání od schválení projektu.", "reason": "Prestížní značka (Guggenheim) a specifický časový parametr (20 let), dobrá moderní kultura", "title": "Dvacet let čekání. Guggenheim má muzeum v Abú Dhabí, jinde ale narazil", "source": "ČT24", "category": "cz", "url": "https://ct24.ceskatelevize.cz/clanek/kultura/dvacet-let-cekani-guggenheim-ma-muzeum-v-abu-dhabi-jinde-ale-narazil-380533", "view": "2026-12-17"}, "2026-12-17:12": {"score": 8, "fact": "Luka Dončič vstoupil do historie tím, že překonal Kobeho Bryantova rekord.", "reason": "Konkrétní sportovní rekord rozbity slavným basketbalistou.", "title": "Dončič překonal Bryantův rekord a dovedl Lakers k výhře nad Minnesotou", "source": "Sport.cz", "category": "cz", "url": "https://www.sport.cz/clanek/basketbal-doncic-prekonal-bryantuv-rekord-a-dovedl-lakers-v-nba-k-vyhre-nad-minnesotou-5597380", "view": "2026-12-17"}, "2026-12-17:13": {"score": 8, "fact": "Jakub Babiš se znovu fotil s indickým premiérem Narinderem Modím.", "reason": "Příběh o Babišově důrazné přítomnosti mezinárodních pódii, známo jméno.", "title": "Summit Evropské unie s Indií: Babiš se opět fotil s Modím! A Ukrajina blíže členství v EU?", "source": "Blesk", "category": "cz", "url": "https://www.blesk.cz/clanek/zpravy-politika/855124/summit-evropske-unie-s-indii-babis-se-opet-fotil-s-modim.html", "view": "2026-12-17"}, "2026-12-17:14": {"score": 8, "fact": "Poprvé u Trumpa Kongres přebila jeho veto dotyczące souborů Jeppersona.", "reason": "Konkrétní první případ v prezidentově mandátu, silný politický příběh s jasným výsledkem.", "title": "256 proti šesti. Republikáni v Kongresu se vzbouřili proti Trumpovi", "source": "Seznam Zprávy", "category": "world", "url": "https://www.seznamzpravy.cz/clanek/zahranicni-trump-svym-vetem-popudil-i-republikany-nesmime-chranit-pedofily-zlobi-se-323256", "view": "2026-12-17"}, "2026-12-17:15": {"score": 8, "fact": "Starosta Cannes David Lisnard se ve francouzských průzkumech dostal na 2. místo.", "reason": "Nečekaný kandidát (starosta Cannes) soutící s Le Penovou, specifické jméno a místo.", "title": "Už poráží i Le Penovou. Kometa voleb ve Francii si podmaňuje průzkumy", "source": "iDNES", "category": "world", "url": "https://www.idnes.cz/zpravy/zahranicni/francie-prezidentske-volby-2027-david-lisnard-marine-le-pen-jean-luc-melenchon.A261217_142006_zahranicni_jhr", "view": "2026-12-17"}, "2026-12-17:16": {"score": 8, "fact": "Britský premiér Andy Burnham chce Sněmovnu lordů nahradit ze zástupců regionů.", "reason": "Velká přemena ve Velké Británii s konkrétním jménem šéfa vlády.", "title": "Pryč se Sněmovnou lordů. Burnham představil desetiletý plán pro Británii", "source": "iDNES", "category": "world", "url": "https://www.idnes.cz/zpravy/zahranicni/britsky-premier-burnham-chce-nahradu-snemovna-lordu-senat.A261217_141803_zahranicni_ikul", "view": "2026-12-17"}, "2026-12-17:17": {"score": 8, "fact": "Filipínský Senát sesadil viceprezidentku Saru Duterteovou, protože skrývala nezdaněné a neoznámené majetkové zisku.", "reason": "Politický skandál se specifickým jménem a jasným důvodem odvolání; výborné pro kvíz.", "title": "Filipínský Senát sesadil viceprezidentku Saru Duterteovou, skrývala majetek", "source": "Seznam Zprávy", "category": "world", "url": "https://www.seznamzpravy.cz/clanek/zahranicni-filipinsky-senat-sesadil-viceprezidentku-saru-duterteovou-skryvala-majetek-323212", "view": "2026-12-17"}, "2026-12-17:18": {"score": 8, "fact": "Asistentka slovenského europoslance Erika Kaliňáka je partnerkou hlavního radikála německé strany AfD Maximiliana Krahá.", "reason": "Výrazný politický a personální škandál s konkrétními jmény a politickým kontextem.", "title": "Asistentka slovenského europoslance je partnerkou jednoho z největších radikálů v AfD", "source": "Novinky.cz", "category": "world", "url": "https://www.novinky.cz/clanek/zahranicni-evropa-asistentka-slovenskeho-europoslance-je-partnerkou-jednoho-z-nejvetsich-radikalu-v-afd-40614395", "view": "2026-12-17"}, "2026-12-17:19": {"score": 8, "fact": "Španělská policie našla 90 kg kokainu ukrytého ve falešných cibulích.", "reason": "Vtipný vizuál (droga v cibuli), konkrétní číslo a akce.", "title": "Byla to operace o mnoha vrstvách. Španělská policie odhalila 90 kg kokainu v cibuli", "source": "iDNES", "category": "world", "url": "https://www.idnes.cz/ekonomika/zahranicni/byla-to-operace-o-mnoha-vrstvach-spanelska-policie-odhalila-90-kg-kokainu-v-cibuli.A261217_100345_eko-zahranicni_jadv", "view": "2026-12-17"}, "2026-12-18:0": {"score": 9, "fact": "Michelle Obama přiznala, že jí dceři pomáhají vybírat vibrátory pro jejich potřeby.", "reason": "Znetečující a konkrétní výroka celebrity, která funguje jako výborná 'zdradná' otázka.", "title": "Michelle Obama šokovala v podcastu: Dcery mi pomáhají vybírat vibrátory", "source": "Blesk", "category": "cz", "url": "https://www.blesk.cz/clanek/zpravy-pribehy/855165/michelle-obama-sokovala-v-podcastu-dcery-mi-pomahaji-vybirat-vibratory.html", "view": "2026-12-18"}, "2026-12-18:1": {"score": 9, "fact": "Bianca Censori v New Yorku odhalila třímetrovou robotickou figuru sebe, u které se Kanye West sklonil k zemi.", "reason": "Slavná párová instalace s vizuálním, humorným detaelem (sklonil se k zemi) a konkrétním názem díla.", "title": "Bianca Censori ukázala robotickou dvojnici, Kanye West před ní musel na kolena", "source": "iDNES", "category": "cz", "url": "https://www.idnes.cz/zpravy/revue/vztahy-a-sex/bianca-censori-ukazala-robotickou-dvojnici-kanye-west-pred-ni-musel-na-kolena.A261218_093512_sex_zar", "view": "2026-12-18"}, "2026-12-18:2": {"score": 8, "fact": "Expilot formule 1 Adrian Sutil čelí soudu kvůli podezření na miliardový podvod.", "reason": "Neočekávané propojení známého sportovce s vážným trestněprávním spřízněným tématem.", "title": "Nevyhrál žádnou Velkou cenu formule 1, teď čelí soudu kvůli miliardovému podvodu", "source": "Aktuálně.cz", "category": "cz", "url": "https://sport.aktualne.cz/ostatni-sporty/motorismus/nevyhral-zadnou-velkou-cenu-formule-1-ted-celi-soudu-kvuli-miliardovemu-podvodu/r~aaa2915777e758f56194e98853891796/", "view": "2026-12-18"}, "2026-12-18:3": {"score": 8, "fact": "Dům, kde Taylor Swiftová natáčela album 1989, byl prodán za 145 milionů korun.", "reason": "Spekulativní realitní transakce spojená s celosvětovou hvězdou a konkrétní cenou.", "title": "Dům Taylor Swiftové, kde vznikalo album 1989: Prodal se za více než 145 milionů korun!", "source": "Blesk", "category": "cz", "url": "https://www.blesk.cz/clanek/celebrity-svetove-celebrity/855266/dum-taylor-swiftove-kde-vznikalo-album-1989-prodal-se-za-vice-nez-145-milionu-korun.html", "view": "2026-12-18"}, "2026-12-18:4": {"score": 8, "fact": "Kapesní počítač Flipper One vyzábal na Kickstarteru rekordních 639 milionů korun od desitisíců lidí.", "reason": "Konkrétní výrobek s překvapivě vysokým konkretním číslem fundraisingu.", "title": "Vybralo se rekordních 639 milionů korun. Počítač do kapsy zaujal desetitisíce lidí", "source": "Novinky.cz", "category": "cz", "url": "https://www.novinky.cz/clanek/internet-a-pc-hardware-vybralo-se-rekordnich-639-milionu-korun-pocitac-do-kapsy-zaujal-desetitisice-lidi-40614645", "view": "2026-12-18"}, "2026-12-18:5": {"score": 8, "fact": "V Jižní Koreji od února příštího roku zakážou prodeje psího masa.", "reason": "Konkrétní datum a překvapivý zákaz pro českého čtenáře.", "title": "Od února konec psího masa v Jižní Koreji. Soul řeší, kam s tisíci zvířat z farem", "source": "iDNES", "category": "world", "url": "https://www.idnes.cz/ekonomika/zahranicni/od-unora-konec-psiho-masa-v-jizni-koreji-soul-resi-kam-s-tisici-zvirat-z-farem.A261218_123514_eko-zahranicni_hyk", "view": "2026-12-18"}, "2026-12-18:6": {"score": 8, "fact": "Dva vězni unikli z belgického vězení po prostěradlech po přestřižení mříží.", "reason": "Vizuálně zajímavý a neobvyklý příběh s jednoduchou one-word odpovědí.", "title": "Z vězení v Belgii utekli dva vězni po prostěradlech", "source": "Novinky.cz", "category": "world", "url": "https://www.novinky.cz/clanek/zahranicni-z-vezeni-v-belgii-utekli-dva-vezni-po-prosteradlech-40614692", "view": "2026-12-18"}, "2026-12-18:7": {"score": 8, "fact": "Ukrajinská architektka Iryna Terechová, která prchala z Buči, nyní řídí zbrojařskou firmu Fire Point.", "reason": "Silný osobní příběh s konkrétním jménem a dramatickým proměným osudu.", "title": "Prchala z Buči. Teď patří k nejvlivnějším lidem Evropy a Moskvě zatápí", "source": "Seznam Zprávy", "category": "world", "url": "https://www.seznamzpravy.cz/clanek/zahranicni-navrhovala-nabytek-dnes-vede-jednu-z-nejvetsich-ukrajinskych-zbrojovek-322970", "view": "2026-12-18"}, "2026-12-18:8": {"score": 7, "fact": "Volejbalistky z Přerova porazily Prostějov poprvé pod po 27 zápasech.", "reason": "Konkrétní dlouhodobá série (27 zápasů) porušena, typická pro „rozbíječe“ sérií v quizu.", "title": "Přerovské volejbalistky porazily Prostějov po 27 zápasech", "source": "Sport.cz", "category": "cz", "url": "https://www.sport.cz/clanek/volejbal-prerovske-volejbalistky-porazily-prostejov-po-27-zapasech-5598394", "view": "2026-12-18"}, "2026-12-18:9": {"score": 7, "fact": "Český politik Jan Majer navrhuje umisťovat datová centra na oběžnou dráhu země.", "reason": "Neobvyklý a polémicky náboj vyjádření předního českého politika.", "title": "‚Datová centra na oběžné dráze mají výhody,‘ říká Majer. ‚Krademe oblohu,‘ oponuje astronom", "source": "iROZHLAS", "category": "cz", "url": "https://www.irozhlas.cz/veda-technologie/technologie/datova-centra-na-obezne-draze-maji-vyhody-rika-majer-krademe-oblohu-oponuje_2612181825_adn", "view": "2026-12-18"}, "2026-12-18:10": {"score": 7, "fact": "NHL hrající ruský hokejista Alexandr Ovečkin si nechat na bříku „pivní pupík“ kvůli výkonnostnímu bráškovému fýčku.", "reason": "Známe jméno sportovní celebrity spojeno s nezvyklým vizuálním detalem.", "title": "Hvězda s pivním pupkem. V NHL se Ovečkinovi smějí, pro Rusko je hrdina", "source": "Seznam Zprávy", "category": "cz", "url": "https://www.seznamzpravy.cz/clanek/sport-hokej-v-nhl-uz-jen-chradne-pro-rusko-je-ale-oveckin-nejvetsim-z-velikanu-323282", "view": "2026-12-18"}, "2026-12-18:11": {"score": 7, "fact": "Matteo Berrettini podruhé po sobě vynechá Australian Open kvůli zranění lokte.", "reason": "Konkrétní celebritní neúspěch s jasným důvodem, běžně známý tenista.", "title": "Berrettini opět vynechá Australian Open", "source": "Sport.cz", "category": "cz", "url": "https://www.sport.cz/clanek/tenis-australian-open-berrettini-opet-vynecha-australian-open-5597889", "view": "2026-12-18"}, "2026-12-18:12": {"score": 7, "fact": "Politik Plaga se odmítl couvnout od kontroverzního zákona o slučování škol a mateřských dávek.", "reason": "Czech politický kontext se silnými emocemi a konkrétním jménem.", "title": "„Laxní přístup, bizár.“ Školky se slučovat nemají, Plaga couvnul. Kritiku tím neutišil", "source": "iDNES", "category": "cz", "url": "https://www.idnes.cz/zpravy/domaci/slouceni-materska-skola-ministr-skolstvi-robert-plaga-zakon.A261217_175828_domaci_krou", "view": "2026-12-18"}, "2026-12-18:13": {"score": 7, "fact": "NATO šéf Rutte poslal Andreji Babišovi dopis, v němž Česku vytkl nejsírnější členskou obranu Aliance z ostatních členů.", "reason": "Bezprostředně český politický kontext s neobvytlým nástrojem (osobní dopis) šéfa Aliance, ale dopadem, který se neroší tak snadno.", "title": "Takový dopis jsem nezažil, říká k Rutteho vzkazu pro Česko diplomat Šedivý", "source": "Seznam Zprávy", "category": "cz", "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-takovy-dopis-jsem-nezazil-rika-k-rutteho-vzkazu-pro-cesko-diplomat-sedivy-323236", "view": "2026-12-18"}, "2026-12-18:14": {"score": 7, "fact": "Exkancléř Gerhard Schröder opustil dozorčí radu ruské síty Globus po necelých třech měsících.", "reason": "Konkrétní herec v rusko-německém příběhu s přesnou dolní hranicí pobytu.", "title": "Německý exkancléř Schröder opustil dozorčí radu ruského Globusu", "source": "Novinky.cz", "category": "cz", "url": "https://www.novinky.cz/clanek/ekonomika-nemecky-exkancler-schroder-opustil-dozorci-radu-ruskeho-globusu-40614551", "view": "2026-12-18"}, "2026-12-18:15": {"score": 7, "fact": "Vládní poslanci při hlasování o lex Čapí hnízdo téměř skočili na pírátůvka.", "reason": "Zákeřná politická intriga s náznakem záměrné manipulace a konkrétním jménem zákona.", "title": "Noční tragikomedie. Vládní poslanci v lex Čapí hnízdo málem skočili na lep Pirátům", "source": "Aktuálně.cz", "category": "cz", "url": "https://zpravy.aktualne.cz/domaci/k-dalsimu-4-36-chybelo-malo-jak-vladni-vetsina-malem-skocila-na-chytak-piratu/r~aaa2970f0357955ca33bc10c0ed580ca/", "view": "2026-12-18"}, "2026-12-18:16": {"score": 7, "fact": "Filmový životopis ukrajinsického prezidenta vytvoří režisér propadáku Supergirl.", "reason": "Celebrity spojité s neúspěšným filmem, dostatečně specifický kontext.", "title": "Vzniká film o Zelenském. Ztvární ho bývalý představitel Trumpa", "source": "Novinky.cz", "category": "world", "url": "https://www.novinky.cz/clanek/zahranicni-vznika-film-o-zelenskem-ztvarni-ho-byvaly-predstavitel-trumpa-40614458", "view": "2026-12-18"}, "2026-12-18:17": {"score": 7, "fact": "Počet obětí explozí v továrně na výbušniny v Srbsku vzrostl na šestnáct.", "reason": "Konkrétní číslo mrtvých u specifické tragédie v sousední zemi.", "title": "Počet mrtvých po explozích v továrně na výbušniny v Bariči vzrostl na 16", "source": "Seznam Zprávy", "category": "world", "url": "https://www.seznamzpravy.cz/clanek/zahranicni-pocet-mrtvych-po-explozich-v-tovarne-na-vybusniny-v-barici-vzrostl-na-16-323362", "view": "2026-12-18"}, "2026-12-18:18": {"score": 7, "fact": "Americký ministr obchodu Lutnick připustil, že část čipů Nvidie do Číny pašovala firma Megaspeed.", "reason": "Konkrétní vyprávění ministra v Senátu, ale jde o technickou záležitost.", "title": "Megaspeed pašovala čipy Nvidie do Číny, připustil Lutnick při slyšení v Senátu USA", "source": "ČT24", "category": "world", "url": "https://ct24.ceskatelevize.cz/clanek/svet/kauza-nvidie-pokracuje-slysenim-ministra-obchodu-lutnick-v-kongresu-usa-380567", "view": "2026-12-18"}, "2026-12-18:19": {"score": 7, "fact": "Ukrajinský marodek Artem si poděkovat Češkům pro složené bionické protézy přijel do Prahy.", "reason": "Slušný lidský příběh s česko-ukrajinským tématem, dobře zapadající do atmosféry kvízu.", "title": "Umělé paže z českých peněz. Mariňák Artem přijel poděkovat do Prahy", "source": "Novinky.cz", "category": "world", "url": "https://www.novinky.cz/clanek/zahranicni-umele-paze-z-ceskych-penez-marinak-artem-prijel-podekovat-do-prahy-40614464", "view": "2026-12-18"}, "2026-12-19:0": {"score": 9, "fact": "Metoděj Jílek je nejmladším vítězem ankety Sportovec roku za posledních 50 let.", "reason": "Konkrétní jméno spojené s rekordní věkovou mezerou (50 let), ideální pro kvíz.", "title": "Sportovec roku má nejmladšího vítěze za posledních 50 let. Anketu ovládl olympijský šampion Jílek", "source": "iROZHLAS", "category": "cz", "url": "https://www.irozhlas.cz/sport/ostatni-sporty/sportovec-roku-metodej-jilek-rychlobrusleni-sport-tenis-linda-noskova-zuzana_2612192310_ssi", "view": "2026-12-19"}, "2026-12-19:1": {"score": 9, "fact": "Biznismen Petr Borkovec nabídl Tomiovi Okamurovi červené Porsche a víno Bordeaux za odchod z politiky.", "reason": "Konkrétní a zvláštní nabídka české politické postavičce, skvělé na kvíz.", "title": "Finančník Borkovec nabízí Okamurovi porsche a přísun vína, když opustí politiku", "source": "iDNES", "category": "cz", "url": "https://www.idnes.cz/zpravy/domaci/borkovec-okamura-porsche-politika-bordeaux.A261219_153300_domaci_balu", "view": "2026-12-19"}, "2026-12-19:2": {"score": 9, "fact": "Miliardář Petr Borkovec nabídl Okamurovi Porsche, Bordeaux a platební přírůstek za politickou stopu.", "reason": "Stejný fakt jako v článku 3, vysoké skóre pro konkrétnost a barevnost.", "title": "Porsche a statisíce měsíčně. Miliardář má pro Okamuru pohádkový dar, chce za to jediné", "source": "Aktuálně.cz", "category": "cz", "url": "https://zpravy.aktualne.cz/domaci/porsche-a-statisice-mesicne-miliardar-ma-pro-okamuru-pohadkovy-dar-chce-za-to-jedine/r~aaa2974a0571e3a5404604565bab4d0b/", "view": "2026-12-19"}, "2026-12-19:3": {"score": 9, "fact": "Čínské úřady kvůli nepřípustnému kostýmu stáhly z kin celovečerní Duna: Část třetí.", "reason": "Ekzotické a absurdní dramatičení velké franšízy – přesně to, co by diváky v hospůdce dostalo.", "title": "Čína zrušila premiéru třetí Duny, asi kvůli kostýmu inspirovanému dalajlamou", "source": "Seznam Zprávy", "category": "cz", "url": "https://www.seznamzpravy.cz/clanek/kultura-duna-cast-treti-dalajlama-cina-323394", "view": "2026-12-19"}, "2026-12-19:4": {"score": 9, "fact": "Krtek žijící na dně propasti Macocha dostal od průvodců jméno Pešek.", "reason": "Viralní zvířecí story se specifickým jménem a lokací, typická pro pub kvíz.", "title": "„Jeden odešel, druhý přišel.“ Krtek z Macochy dostal jméno po průvodci v penzi", "source": "iDNES", "category": "cz", "url": "https://www.idnes.cz/brno/zpravy/krtek-macocha-jmeno-punkevni-jeskyne-navstevnici-pruvodce-penze.A261219_083741_brno-zpravy_svm", "view": "2026-12-19"}, "2026-12-19:5": {"score": 9, "fact": "V Kursku odhalili sochu Brežněvovi, kterou zaplatil otec Putinova asistenta.", "reason": "Zvláštní spojení, věk 120 let a absurdní vzájemnost.", "title": "V Kursku postavili sochu Brežněvovi. Zaplatil ji otec Putinova asistenta", "source": "iDNES", "category": "world", "url": "https://www.idnes.cz/zpravy/zahranicni/leonid-breznev-kursko-rusko-pomnik-sovetsky-svaz-sssr.A261219_131726_zahranicni_aya", "view": "2026-12-19"}, "2026-12-19:6": {"score": 9, "fact": "Luigi Mangione dostal za vraždu šéfa UnitedHealthcare trest přes 35 let.", "reason": "Viralní vražda a konkrétní, výrazný právní verdikt", "title": "Mangione dostal za zastřelení šéfa pojišťovny UnitedHealthcare trest víc než 35 let", "source": "Seznam Zprávy", "category": "world", "url": "https://www.seznamzpravy.cz/clanek/zahranicni-mangione-si-zaslouzi-dozivoti-uvedla-manzelka-zastreleneho-sefa-unitedhealthcare-323370", "view": "2026-12-19"}, "2026-12-19:7": {"score": 8, "fact": "Kourtney Kardashian prodala svou značku potravinových doplňků Lemme za jednu miliardu dolarů.", "reason": "Slavná celebrity + obří číslo, jasný a pamatovatelný fakt.", "title": "Kourtney Kardashian prodala za miliardu svou značku potravinových doplňků", "source": "Seznam Zprávy", "category": "cz", "url": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-kourtney-kardashian-prodala-za-miliardu-svou-znacku-potravinovych-doplnku-323231", "view": "2026-12-19"}, "2026-12-19:8": {"score": 8, "fact": "Jan Železný pobavil obecenstvo, když finského šampiona napadla skupina útočníků v Africe.", "reason": "Kombinace slavné celebrity, nečekaného konfliktu a příjemného humoru.", "title": "Finského oštěpaře zbili v Africe. Na reakci Železného dodnes vzpomíná", "source": "Sport.cz", "category": "cz", "url": "https://www.sport.cz/clanek/atletika-finskeho-ostepare-zbili-v-africe-na-reakci-zelezneho-dodnes-vzpomina-5597381", "view": "2026-12-19"}, "2026-12-19:9": {"score": 8, "fact": "Zpěvačka Drew Barrymore poděkovala za pobyt na psychiatrii, kam ji poslala máma ve věku 13 let.", "reason": "Šokující detail z pozadí slavné herečky – často padající téma na popkulturálním kuízu.", "title": "Jsem vděčná za svůj pobyt na psychiatrii ve 13 letech, říká Drew Barrymore", "source": "iDNES", "category": "cz", "url": "https://www.idnes.cz/zpravy/revue/spolecnost/jsem-vdecna-za-svuj-pobyt-na-psychiatrii-ve-13-letech-rika-drew-barrymore.A261212_103752_lidicky_nh", "view": "2026-12-19"}, "2026-12-19:10": {"score": 8, "fact": "Modelářka Cindy Crawfordová prožívá svůj první vánoční bez zesnulého syna Presleyho.", "reason": "Emoční celebritní moment, který si lidé pamatují (smrt dceři).", "title": "Cítím se úplně zlomená a hledám naději, říká po smrti syna Cindy Crawfordová", "source": "iDNES", "category": "cz", "url": "https://www.idnes.cz/zpravy/revue/spolecnost/citim-se-uplne-zlomena-a-hledam-nadeji-rika-po-smrti-syna-cindy-crawfordova.A261217_082847_lidicky_nh", "view": "2026-12-19"}, "2026-12-19:11": {"score": 8, "fact": "Novým trenérem americké fotbalové reprezentace se má stát bývalý kouč Belgie Roberto Martínez.", "reason": "Silný šokový efekt: slavný a úspěšný trenér popřel Španělsko/Portugalsko (kontext: byl belgický kouč) a povede USA.", "title": "Novým trenérem fotbalistů USA by se měl stát Španěl Martínez", "source": "Sport.cz", "category": "cz", "url": "https://www.sport.cz/clanek/fotbal-novym-trenerem-fotbalistu-usa-by-se-mel-stat-spanel-martinez-5598494", "view": "2026-12-19"}, "2026-12-19:12": {"score": 8, "fact": "Krtek na dně Macochy se stal atraktivou pro turisty a dostal jméno Pešek.", "reason": "Doplněk již vyššího skóre, ale stále plní funkce poutavé historky bez podstatného dopadu.", "title": "Krtek na dně propasti Macocha dostal jméno Pešek, stal se atrakcí", "source": "Seznam Zprávy", "category": "cz", "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-krtek-na-dne-propasti-macocha-dostal-jmeno-pesek-stal-se-atrakci-323381", "view": "2026-12-19"}, "2026-12-19:13": {"score": 8, "fact": "Justin Timberlake přiznal v dokumentu, že byl zneužit již ve školce.", "reason": "Schockující přiznání známé celebrity, pevná odpověď jménem umělce.", "title": "Justin Timberlake prozradil v novém dokumentu, že byl v dětství zneužit", "source": "iDNES", "category": "cz", "url": "https://www.idnes.cz/zpravy/revue/spolecnost/justin-timberlake-prozradil-v-novem-dokumentu-ze-byl-v-detstvi-zneuzit.A261218_203014_lidicky_nh", "view": "2026-12-19"}, "2026-12-19:14": {"score": 8, "fact": "Do stojícího letadla Ryanairu narazily pašerácké balóny.", "reason": "Absurdní a vizuální situace, ideální pro otázky o podivných jevech.", "title": "Podivná nehoda Ryanairu: Do stojícího letadla narazily pašerácké balony!", "source": "Blesk", "category": "world", "url": "https://www.blesk.cz/clanek/zpravy-svet/855322/podivna-nehoda-ryanairu-do-stojiciho-letadla-narazily-paseracke-balony.html", "view": "2026-12-19"}, "2026-12-19:15": {"score": 8, "fact": "V Harbinu staví najvejsí na světě město z ledu, které roztáje.", "reason": "Vizuálně silný úkaz s překvapivou škálou a dočasnou povahou.", "title": "FOTO: Největší město na světě, které za pár měsíců roztaje", "source": "Novinky.cz", "category": "world", "url": "https://www.novinky.cz/clanek/zahranicni-svet-foto-nejvetsi-mesto-na-svete-ktere-za-par-mesicu-roztaje-40613974", "view": "2026-12-19"}, "2026-12-19:16": {"score": 8, "fact": "V ruském městě Kursk odhalili pomník Leonidu Brežněvovi, pod jehož velením proběhlo invaze 68.", "reason": "Absurdní odkaz na Brežněva v kontextu současné války a invaze z roku 1968.", "title": "V ruském Kursku odhalili pomník Brežněvovi", "source": "Novinky.cz", "category": "world", "url": "https://www.novinky.cz/clanek/zahranicni-v-ruskem-kursku-odhalili-pomnik-breznevovi-40614736", "view": "2026-12-19"}, "2026-12-19:17": {"score": 8, "fact": "Bývalá krasobruslařka Taťjana Navková si prohledá sankce a soudí se s EU.", "reason": "Nečekaná kombinace sportovce, politika a právního sporu", "title": "Nemůžu dceři ukázat svět. Manželka mluvčího Kremlu se kvůli sankcím soudí s EU", "source": "Novinky.cz", "category": "world", "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-nemuzu-dceri-ukazat-svet-zena-mluvciho-kremlu-se-kvuli-sankcim-soudi-s-eu-40614544", "view": "2026-12-19"}, "2026-12-19:18": {"score": 7, "fact": "The New York Times vylovily českého tenistu Jana Kumstáta nadmíru za jeho neobvyklé koníčky.", "reason": "Mezinárodní věnovnost malého českého sportovce, zajímavá pro znalost tenisu.", "title": "„Vycházející hvězda tenisu.“ Nad Kumstátem žasnou v New York Times, baví je i koníčkem", "source": "Aktuálně.cz", "category": "cz", "url": "https://sport.aktualne.cz/tenis/vychazejici-hvezda-tenisu-nad-kumstatem-zasnou-v-new-york-times-bavi-je-i-konickem/r~aaa2939c153a42bd48c723bf612fe796/", "view": "2026-12-19"}, "2026-12-19:19": {"score": 7, "fact": "Čínsky postavený Pelješický most praská jen čtyři roky po otevření.", "reason": "Korekce nadávky na Číňany a EU, ale méně osobní.", "title": "„Fušeřina století.“ Praská most, přes který jezdí Češi na dovolenou. Postavili ho Číňané za peníze EU", "source": "Aktuálně.cz", "category": "world", "url": "https://zpravy.aktualne.cz/zahranici/fuserina-stoleti-praska-most-pres-ktery-jezdi-cesi-na-dovolenou-postavili-ho-cinane-za-penize-eu/r~aaa293221cd7e87dbb257f08d8b1ad4e/", "view": "2026-12-19"}};
+    const TAB_KEY   = WEEK_KEY + ':tab';
+
+    // --- tabs ---
+    const tabs = document.querySelectorAll('.tab');
+    const panels = document.querySelectorAll('.panel');
+
+    function showTab(name) {
+      let found = false;
+      panels.forEach(p => {
+        const on = p.dataset.panel === name;
+        p.classList.toggle('active', on);
+        if (on) found = true;
+      });
+      if (!found) return false;
+      tabs.forEach(t => t.classList.toggle('active', t.dataset.tab === name));
+      try { localStorage.setItem(TAB_KEY, name); } catch (e) {}
+      return true;
+    }
+
+    tabs.forEach(t => t.addEventListener('click', () => showTab(t.dataset.tab)));
+
+    // Reopen whichever tab was last viewed. Storage can be empty or throw in a
+    // private window, so the week view stays the fallback.
+    try {
+      const last = localStorage.getItem(TAB_KEY);
+      if (last) showTab(last);
+    } catch (e) {}
+
+    // --- feedback selection, shared across every view ---
+    let checked = new Set();
+    try {
+      checked = new Set(JSON.parse(localStorage.getItem(WEEK_KEY) || '[]'));
+    } catch (e) {}
+
+    function save() {
+      try { localStorage.setItem(WEEK_KEY, JSON.stringify([...checked])); } catch (e) {}
+    }
+
+    // A story selected in both the week view and its day view occupies two ids,
+    // so count distinct facts — otherwise one tick reads as "2 selected".
+    function factKey(fact) {
+      return fact.url || fact.fact;
+    }
+
+    function distinctChecked() {
+      const keys = new Set();
+      for (const id of checked) {
+        const fact = CATALOGUE[id];
+        if (fact) keys.add(factKey(fact));
+      }
+      return keys;
+    }
+
+    function updateUI() {
+      const n = distinctChecked().size;
+      document.getElementById('checked-count').textContent =
+        n === 0 ? '0 selected' : n + ' selected';
+      document.getElementById('btn-download').disabled = n === 0;
+    }
+
+    // The same story can appear in the week view and in its day view. Ticking
+    // either marks both, so the download never contains it twice.
+    function sameFactIds(id) {
+      const fact = CATALOGUE[id];
+      if (!fact) return [id];
+      const key = factKey(fact);
+      return Object.keys(CATALOGUE).filter(
+        other => factKey(CATALOGUE[other]) === key);
+    }
+
+    function paint() {
+      document.querySelectorAll('.fb-check').forEach(cb => {
+        const on = checked.has(cb.dataset.id);
+        cb.checked = on;
+        cb.closest('tr').classList.toggle('checked', on);
+      });
+    }
+
+    document.querySelectorAll('.fb-check').forEach(cb => {
+      cb.addEventListener('change', () => {
+        const ids = sameFactIds(cb.dataset.id);
+        if (cb.checked) ids.forEach(i => checked.add(i));
+        else ids.forEach(i => checked.delete(i));
+        save();
+        paint();
+        updateUI();
+      });
+    });
+
+    paint();
+    updateUI();
+
+    // --- download feedback JSON (consumed by learn.py) ---
+    document.getElementById('btn-download').addEventListener('click', () => {
+      const seen = new Set();
+      const selected = [];
+      for (const id of checked) {
+        const f = CATALOGUE[id];
+        if (!f) continue;
+        const key = factKey(f);
+        if (seen.has(key)) continue;
+        seen.add(key);
+        selected.push({
+          week:     WEEK_KEY,
+          day:      f.date || '',
+          fact:     f.fact,
+          source:   f.source,
+          category: f.category,
+          score:    f.final_score || f.score,
+          url:      f.url || '',
+        });
+      }
+      const blob = new Blob([JSON.stringify(selected, null, 2)],
+                            {type: 'application/json'});
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'feedback_' + WEEK_KEY + '.json';
+      a.click();
+    });
+  </script>
+</body>
+</html>
