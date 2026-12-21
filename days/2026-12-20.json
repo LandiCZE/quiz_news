@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-20",
+  "generated": "2026-12-21T16:56:40+00:00",
+  "stats": {
+    "fetched": 936,
+    "that_day": 324,
+    "deduped": 292,
+    "scored": 180,
+    "passed": 58,
+    "kept": 20
+  },
+  "facts": [
+    {
+      "score": 9,
+      "fact": "Tomio Okamura odmítl nabídku miliardáře Petra Borkovce na luxusní automobile a víno za opustění politiky.",
+      "reason": "Specifický, směšný a politicky zajímavý příběh s jasným aktérem.",
+      "title": "„Pán si spletl adresáta.“ Okamura odmítl nabídku miliardáře za odchod z politiky",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/domaci/tomio-okamura-petr-borkovec-politka-odchod-spd-partners-banka-miliardar-porsche-vino-bordeaux.A261220_141454_domaci_svm"
+    },
+    {
+      "score": 9,
+      "fact": "Sylvester Stallone v pamětech prozradil, že ho matka nikdy nechtěla a přála si jeho smrt.",
+      "reason": "Velká hvězda (Stallone) + šokující osobní uznání v nové knize.",
+      "title": "Přála si, abych zemřel, prohlásil Stallone o své slávou posedlé matce",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/revue/spolecnost/prala-si-abych-zemrel-prohlasil-stallone-o-sve-slavou-posedle-matce.A261220_110921_lidicky_nh"
+    },
+    {
+      "score": 9,
+      "fact": "Václav Havel si na lůžku smrti pral od ošetřovatelek způsobil ještě poslední cigaretu.",
+      "reason": "Dojemný a lidský detail z života ikony, ideální pro emotivní otázku.",
+      "title": "„Ještě jednu cigaretu, prosím.“ Poslední chvíle Václava Havla v paměti ošetřovatelek",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://nazory.aktualne.cz/jeste-jednu-cigaretu-prosim-posledni-chvile-vaclava-havla-v-pameti-osetrovatelek/r~aaa29c23cb5f6993e6c66e9812d7abb9/"
+    },
+    {
+      "score": 9,
+      "fact": "Nick Cannon má dvanáct dětí od šesti partnerek žijících v polyamorním svazku.",
+      "reason": "Čísla i životní styl slavného zpěváka vyvolávají okamžité údiv a debatu.",
+      "title": "Uživit 11 dětí a několik partnerek je těžké. Cannona to dostalo do nemocnice",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/revue/spolecnost/uzivit-11-deti-a-nekolik-partnerek-je-tezke-cannona-to-dostalo-do-nemocnice.A261219_193644_lidicky_nh"
+    },
+    {
+      "score": 9,
+      "fact": "Kanaďan se měnícími cestovkami vydával za pilota a zdarma létal po světě 245 let.",
+      "reason": "Příběh jako ze filmu (Catch Me If You Can) s konkrétním počtem letů.",
+      "title": "Podvod jako ze Spielbergova filmu. Muž se vydával za pilota a zadarmo létal po světě",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/dallas-pokornik-chyt-me-kdyz-to-dokazes-podvod-falesny-pilot.A261217_184008_zahranicni_krou"
+    },
+    {
+      "score": 8,
+      "fact": "V 43 letech zemřel Antti Niemi, držitel Stanley Cupu za hrůznou domácí nehodu.",
+      "reason": "Smutná, ale silná skupina s konkrétním jménem a věkem.",
+      "title": "Tragédie! Ve 43 letech zemřel vítěz Stanley Cupu Niemi. Měl doma nehodu, tvrdí manželka",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/hokej-nhl-sok-ve-43-letech-zemrel-vitez-stanley-cupu-niemi-5598888"
+    },
+    {
+      "score": 8,
+      "fact": "Před 35 lety omezoval ministry státní ceny kaprů kvůli obavám z podrazů.",
+      "reason": "Komická a nostalgická událost, konkrétní číslo a léto s jasným zážitkem.",
+      "title": "Před 35 lety vláda zastropovala ceny kaprů",
+      "source": "ČT24",
+      "category": "cz",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/pred-35-lety-vlada-zastropovala-ceny-kapru-380633"
+    },
+    {
+      "score": 8,
+      "fact": "Francouz vyrobil dvojité piano s 216 klávesami, které tu nebylo sto let.",
+      "reason": "Unikátní řemeslný kousek s konkrétním číslem kláves a lety.",
+      "title": "2 × 108 kláves. Poprvé zaznělo dvojité piano, které se vyrábělo 10 let",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-byznys-2-x-108-klaves-poprve-zaznelo-dvojite-piano-ktere-se-vyrabelo-10-let-323369"
+    },
+    {
+      "score": 8,
+      "fact": "Americký herec Charlie Sheen oficiálně změnil své jméno na Aasim Farid.",
+      "reason": "Známy celebritní akt s konkrétním a pamatovatelným novým jménem.",
+      "title": "Nejslavnější vánočku Česka peče Monika Absolonová. Gott ji zbožňoval",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/celebrity-ceske-celebrity/512128/nejslavnejsi-vanocku-ceska-pece-monika-absolonova-gott-ji-zboznoval.html"
+    },
+    {
+      "score": 8,
+      "fact": "Kytaristovi Milanu BÁTOROVI operoval srdce uznávaný básník.",
+      "reason": "Zajímavá osobní anekdota spojující dvě umělecké odvětví.",
+      "title": "Kytaristovi v Ostravě operoval srdce uznávaný básník, zkušenost pomohla vzniku alba Heart Code",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/kultura-kytaristovi-v-ostrave-operoval-srdce-uznavany-basnik-zkusenost-pomohla-vzniku-alba-heart-code-40613049"
+    },
+    {
+      "score": 8,
+      "fact": "Předseda Zdeněk Kalista si oblíbil přidávání chilli papríček do bramborového salátu.",
+      "reason": "Státní činitel (prezident) + nestandardní kuchyňský zvyk = dobrý fanklor.",
+      "title": "Bramborový salát podle Pražského hradu. Prezident Pavel sáhl po neobvyklé ingredienci",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://magazin.aktualne.cz/bramborovy-salat-podle-prazskeho-hradu-prezident-pavel-sahl-po-neobvykle-ingredienci/r~aaa295c0ce1a0eb31406080ea2512b68/"
+    },
+    {
+      "score": 8,
+      "fact": "Jedna česká pětikoruna z roku 2000 se na dražbě prodala za 1679 korun.",
+      "reason": "Zajímavý poměr hodnoty u běžné mince, konkrétní číslo a rok.",
+      "title": "Obyčejná pětikoruna se vydražila za 1679 korun",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/koktejl-obycejna-petikoruna-se-vydrazila-za-1679-korun-40614472"
+    },
+    {
+      "score": 8,
+      "fact": "Herec Dylan Sprouse prohlásil ve svém podcastu, že s bratrem jsou dětmi incestu.",
+      "reason": "Shokující a nečekané prohlášení známé celebrity, ideální na rychlou otázku.",
+      "title": "Jsme děti incestu, prohlásil o sobě a bratrovi Dylan Sprouse po studiu rodokmenu",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/revue/spolecnost/jsme-deti-incestu-prohlasil-o-sobe-a-bratrovi-dylan-sprouse-po-studiu-rodokmenu.A261212_113815_lidicky_nh"
+    },
+    {
+      "score": 8,
+      "fact": "Na okupovaném Záporoží byl schválen zákon povolení sňatků od 14 let.",
+      "reason": "Šokující a konkrétní číslo (14 let) v kontextu války.",
+      "title": "Svatba ve čtrnácti. Rusové na okupovaném Záporoží povolili sňatky dětí",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/svatba-ve-ctrnacti-rusove-na-okupovanem-zaporozi-povolili-snatky-deti/r~aaa293adfa590ce9145299ed5b405cb5/"
+    },
+    {
+      "score": 8,
+      "fact": "Francouzka Johanna Clermontová polonahá pózovala s puškou u jelena na zakázaném místě.",
+      "reason": "Viral story with a specific name and weird behavior.",
+      "title": "Kdo jí zařídil „královský“ lov? Francouzka skolila jelena na zakázaném místě, Ukrajinci zuří",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/kdo-ji-zaridil-kralovsky-lov-francouzka-skolila-jelena-na-zakazanem-miste-ukrajinci-zuri/r~aaa297e4a6d87288e1723de4f5b0a0b0/"
+    },
+    {
+      "score": 8,
+      "fact": "Nové rakety Sentinel nahradí Minutemany, Amerika na ně minuje až 185 miliard dolarů.",
+      "reason": "Výrazné číslo investice a specifiká název nástrojů, ideální na otázku typu 'Kolik to stálo dohromady?'",
+      "title": "Americký prezident dostane nové jaderné tlačítko. Vyjde na čtyři biliony korun",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/americky-prezident-dostane-nove-jaderne-tlacitko-vyjde-na-ctyri-biliony-korun/r~aaa298477eefaf86781f79ff2cf4bf44/"
+    },
+    {
+      "score": 8,
+      "fact": "Za požár s 138 mrtvými v Chile si udarí 38 let a jeden den vězení.",
+      "reason": "Ekzoterická a nečekané číslo – '38 let a jeden den' je skvělá pomůcka na zapamatovanie.",
+      "title": "Z požárů chtěli mít práci. Za tragédii se 138 mrtvými padly v Chile tresty až 38 let",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-amerika-z-pozaru-chteli-mit-praci-za-tragedii-se-138-mrtvymi-padly-v-chile-tresty-az-38-let-40614767"
+    },
+    {
+      "score": 7,
+      "fact": "Šestice elitních finských klubů začne od příští sezony hrát v nové hokejové lize.",
+      "reason": "Shokující reorganizace sportovní soutěže, silný příběh.",
+      "title": "Revolta ve Finsku. Šestice elitních klubů šokovala, spustí novou hokejovou soutěž",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/hokej-evropske-ligy-revolta-ve-finsku-sestice-elitnich-klubu-sokovala-spusti-novou-hokejovou-soutez-5599906"
+    },
+    {
+      "score": 7,
+      "fact": "Ukrajina je hlavním centrem podvodných call center s fiktivní FSB.",
+      "reason": "Překvapivé spojení Ukrajiny s role-playing scamem.",
+      "title": "Falešná kancelář FSB i tvář Keanu Reevese. Ukrajina je líheň podvodných telefonátů",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/falesna-kancelar-fsb-i-tvar-keanu-reevese-ukrajina-je-lihen-podvodnych-telefonatu.A261217_100637_zahranicni_kha"
+    },
+    {
+      "score": 7,
+      "fact": "V německé restauraci Omagerichte vaří pro hosty výhradně nadšené seniorky.",
+      "reason": "Zajímavý lokální příběh s jiným konceptem, vhodný do kruhu o cizích zemích.",
+      "title": "Večeře doslova jako od babičky. Německá restaurace zaujala netradičním konceptem",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/ekonomika/zahranicni/nemecko-restaurace-senior-kuchar-jidlo.A261209_151643_eko-zahranicni_elsy"
+    }
+  ]
+}
