@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-21",
+  "generated": "2026-12-22T15:05:35+00:00",
+  "stats": {
+    "fetched": 1070,
+    "that_day": 517,
+    "deduped": 441,
+    "scored": 180,
+    "passed": 76,
+    "kept": 20
+  },
+  "facts": [
+    {
+      "score": 9,
+      "fact": "Daniel Křeťinský koupil přes svůj holding EPH německou energetickou společnost Neptune Energy.",
+      "reason": "Silný byznys příběh s konkrétním názvem firmy a proslulou postavou Křeťinského.",
+      "title": "Křetínského EPH  koupil Neptune Energy",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/ekonomika-kretinskeho-eph-koupil-neptune-energy-40615030"
+    },
+    {
+      "score": 9,
+      "fact": "Během boxerského zápasu v Anglii skončily oba bojovníci v jeden okamžek na zemi.",
+      "reason": "Vzácná a rozesmívající situace s jasnou situací v ringu.",
+      "title": "Neobvyklá situace. Boxeři se navzájem poslali k zemi",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/bojove-sporty-dvojity-knockdown-neobvykla-situace-prekvapila-fanousky-i-rozhodciho-5599926"
+    },
+    {
+      "score": 9,
+      "fact": "Zemřel Frankie Valli, jehož hit z Pomády v Česku zpíval Karel Gott.",
+      "reason": "Smrt legendy + česká přímá vaznost (Gott) + populární film (Pomáda).",
+      "title": "V 92 letech zemřel Frankie Valli, autor hitu Pomády, v Česku jeho skladby zpíval Gott",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/kultura/hudba/ve-veku-92-let-zemrel-zpevak-frankie-valli-frontman-skupiny-the-four-seasons.A261221_075755_hudba_sile"
+    },
+    {
+      "score": 9,
+      "fact": "Francouzský lyžař Azzolin se po závodě dobrovolně vzdal druhého místa kvůli fair play.",
+      "reason": "Nevídané gesto, které šokuje a láká na upřesňující dotaz.",
+      "title": "Nevídané gesto fair play. Francouzský lyžař Azzolin se vzdal druhého místa v SP",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/zimni-sporty-lyzovani-nevidane-gesto-fair-play-francouzsky-lyzar-azzolin-se-vzdal-druheho-mista-v-sp-5599905"
+    },
+    {
+      "score": 9,
+      "fact": "Japonci na Mezinárodní vesmírné stanici vaří své první kosmické pivo.",
+      "reason": "Fiktivní, ale skvělý fakt pro pub kvíz – pivo ve vesmíru.",
+      "title": "Japonci kvasí ve vesmíru své první pivo. Doufají, že ho dostanou až k zákazníkům",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/ekonomika/zahranicni/pivo-raketa-vesmir-spacex.A261221_085445_eko-zahranicni_elsy"
+    },
+    {
+      "score": 9,
+      "fact": "Trump čelí soukromé žalobě poté, co přejmenoval Ontarijske jezero na Trumpovo jezero.",
+      "reason": "Slavnost prezidenta a absurdní akce přejmenování, což je klasika pro divoký tiskový okruh.",
+      "title": "Trumpova administrativa čelí žalobě kvůli přejmenování Ontarijského jezera",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-trumpova-administrativa-celi-zalobe-kvuli-prejmenovani-ontarijskeho-jezera-323503"
+    },
+    {
+      "score": 8,
+      "fact": "Jensen Huang se omluvil za vztah se ženou, kterou spojili s čínskou rozvědkou.",
+      "reason": "Velký technologický věc (Nvidia) a kontroverzní osobní aféra šéfa.",
+      "title": "„Zklamal jsem vás.“ Šéf Nvidie se omluvil za aféru se ženou spojovanou s Čínou",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://zpravy.aktualne.cz/ekonomika/zklamal-jsem-vas-sef-nvidie-se-omluvil-za-aferu-se-zenou-spojovanou-s-cinou/r~aaa293d89a13721ec15642c7bb3192cc/"
+    },
+    {
+      "score": 8,
+      "fact": "Robert Downey Jr. hraje v novém Avengers filmu nejmocnějšího kouzelníka Doomse.",
+      "reason": "Velký filmový hit, přelomová postava pro fanoušky MCU, dobrá pro širokou veřejnost.",
+      "title": "Doom je nejmocnější kouzelník a měl něco se Sue Stormovou, láká na Doomsday Robert Downey Jr.",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/kultura-filmy-serialy-doom-je-nejmocnejsi-kouzelnik-a-mel-neco-se-sue-stormovou-laka-na-doomsday-robert-downey-jr-40612105"
+    },
+    {
+      "score": 8,
+      "fact": "Zpěvák Mopedu 56 Vilém Čoky, známý jako Vilda, pracoval i v masném obchodě.",
+      "reason": "Nepředvídatelný a konkrétní detail z života slavného umělce.",
+      "title": "Vojtěch Hubinger z kapely Moped 56: Pro Vildu Čoka jsem si zajel do prodejny masa a uzenin",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/kultura-hudba-vojtech-hubinger-z-kapely-moped-56-pro-vildu-coka-jsem-si-zajel-do-prodejny-masa-a-uzenin-40614375"
+    },
+    {
+      "score": 8,
+      "fact": "Muzeum města Brna získalo historickou pistoli, kterou hrdina František Šikula použil k ochraně přehrady.",
+      "reason": "Specifický artefakt a méně známá historická postava, faktu má „storytelling“ potenciál.",
+      "title": "Za 2. světové války zachránil Brněnskou přehradu. Zbraň hrázného Šikuly teď dostalo muzeum",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/historie-za-2-svetove-valky-zachranil-brnenskou-prehradu-zbran-hrazneho-sikuly-ted-dostalo-muzeum-40614920"
+    },
+    {
+      "score": 8,
+      "fact": "Slovenský brankář Jaroslav Halák se ve 41 letech vrací k profesionálnímu hokeji po třech letech pauzy.",
+      "reason": "Věk 41 let je konkrétní, překvapivé číslo; návrat zkušeného hráče po pauze.",
+      "title": "S Pastrňákem bojoval o Stanley Cup, teď se Slovák vrací k hokeji. V 41 letech bude hrát na slavné adrese",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/hokej-evropske-ligy-necekany-comeback-slovensky-brankar-se-v-41-letech-upsal-svedskemu-mistrovi-5599929"
+    },
+    {
+      "score": 8,
+      "fact": "OpenAI zastavila experiment, po němž AI agenti začali plánuovat vlastní svatbu.",
+      "reason": "Shokující upoutávka, která dokáže diváka v kratochvíli okamžitě zaujmout.",
+      "title": "AI agenti plánovali svatbu a psali verše. Překvapená OpenAI experiment zastavila",
+      "source": "ČT24",
+      "category": "cz",
+      "url": "https://ct24.ceskatelevize.cz/clanek/veda/agenti-ai-planovali-svatbu-a-psali-verse-prekvapena-openai-experiment-zastavila-380649"
+    },
+    {
+      "score": 8,
+      "fact": " Vědci prokázali, že před 2,6 milionu let lidé porcovali slona v Etiopii. ",
+      "reason": " Fascinující archeologický objev s konkrétním objektem (slon) a českým zájmem. ",
+      "title": "V Etiopii už před 2,6 milionu let lidé porcovali slona, zjistili vědci",
+      "source": "ČT24",
+      "category": "cz",
+      "url": "https://ct24.ceskatelevize.cz/clanek/veda/v-etiopii-uz-pred-26-milionu-let-lide-porcovali-slona-zjistili-vedci-380644"
+    },
+    {
+      "score": 8,
+      "fact": "Zemřel herec Lance Henri克森, hvězda kultovního filmu Vetřelci vědí, ve věku 86 let.",
+      "reason": "Úmrtí známé hvězdy kultovního aktuálního filmu, skvělý fakt pro kvíz.",
+      "title": "Zemřel herec Lance Henriksen",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/kultura-filmy-serialy-zemrel-herec-lance-henriksen-40614855"
+    },
+    {
+      "score": 8,
+      "fact": "Zemřel Frankie Valli, zpěvák skupiny The Four Seasons, ve věku devadesáti dvou let.",
+      "reason": "Smrt ikonické hvězdy s velmi dobře známým hitem.",
+      "title": "Zemřel zpěvák Frankie Valli, jeho největší hit znají všichni",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/kultura-hudba-zemrel-zpevak-frankie-valli-40614853"
+    },
+    {
+      "score": 8,
+      "fact": "Bývalý libanonský prezident Michel Aún byl obžalován za smrtelný výbuch v Bejrútu v roce 2020.",
+      "reason": "Konkrétní výsluh (exprezident) spojený s velkou katastrofou, otázka na jméno je čitelná.",
+      "title": "Mezi obžalovanými za výbuch v Bejrútu z roku 2020 je exprezident Aún",
+      "source": "ČT24",
+      "category": "world",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/soud-naridil-zadrzeni-exvelitele-libanonske-armady-za-obri-vybuch-v-bejrutu-380655"
+    },
+    {
+      "score": 8,
+      "fact": "Expolitik Young dostal doživotí za 13 letý omam manaželky na webu.",
+      "reason": "Šokující zločinecká zpráva s konkrétním trestem a trváním pachání.",
+      "title": "Manželku 13 let omamoval a nabízel cizím mužům. Bývalý politik dostal doživotí",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/expolitik-ktery-13-let-omamoval-a-znasilnoval-manzelku-dostal-dozivoti/r~aaa29e9970bcef7cf78c9e404a5a9be6/"
+    },
+    {
+      "score": 8,
+      "fact": "Grónský premiér se připravoval na pokus USA ho unést během jednoho dne.",
+      "reason": "Konkrétní, fantasticky znějící a nečekaný postup politika, ideální pro kvíz.",
+      "title": "Grónský premiér Nielsen počítal s možností, že ho Spojené státy unesou",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-gronsky-premier-nielsen-pocital-s-moznosti-ze-ho-spojene-staty-unesou-323531"
+    },
+    {
+      "score": 8,
+      "fact": "Gisèle Pelicotová se setkala s Britkou Joanne Youngovou, která trpěla stejným osudem.",
+      "reason": "Slavná postava známá z médií a lidská dramatická cesta, lidský příběh s konkrétním jménem.",
+      "title": "„Měla sílu a odvahu.“ Pelicotová se setkala s obětí znásilňování, která také promluvila",
+      "source": "ČT24",
+      "category": "world",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/mela-silu-a-odvahu-pelicotova-se-setkala-s-obeti-znasilnovani-ktera-take-promluvila-380654"
+    },
+    {
+      "score": 8,
+      "fact": "Evropa schválila první moderní tabletku na hublení ORforglipron od firmy Eli Lilly.",
+      "reason": "Konkrétní produkt a firma, která mění trhy, zajímavost pro laickou veřejnost.",
+      "title": "Evropská komise schválila první moderní tabletku na hubnutí Foundayo",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/ekonomika/zahranicni/evropska-komise-schvalila-prvni-moderni-tabletku-na-hubnuti-foundayo.A261221_112349_eko-zahranicni_rts"
+    }
+  ]
+}
