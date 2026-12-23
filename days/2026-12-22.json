@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-22",
+  "generated": "2026-12-23T14:57:06+00:00",
+  "stats": {
+    "fetched": 1139,
+    "that_day": 521,
+    "deduped": 468,
+    "scored": 180,
+    "passed": 58,
+    "kept": 20
+  },
+  "facts": [
+    {
+      "score": 9,
+      "fact": "Muž zemřel přesně v den, kdy mu měl být udělen rekordiní zápis manželství.",
+      "reason": "Emoční a lidský příběh s netradičním závěrem, ideální na povídání.",
+      "title": "Manželství z Budějovic vydrželo téměř 78 let. Muž zemřel v den zápisu rekordu",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/domaci-zpravy-jihocesky-kraj-manzelstvi-z-budejovic-vydrzelo-temer-78-let-muz-zemrel-v-den-zapisu-rekordu-40615092"
+    },
+    {
+      "score": 9,
+      "fact": "Tři lékaři odpovědní za smrt Diega Maradony dostali tresty 8 až 10 let vězení.",
+      "reason": "Velká sportovní legenda, konkrétní rozsudky, vysoká známost tématu.",
+      "title": "„Skandální.“ Zdravotníci prý zabili Maradonu, za mříže míří i psychiatrička",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://sport.aktualne.cz/fotbal/zdravotnici-zabili-maradonu-padly-tvrde-tresty-sedet-pujde-i-psychiatricka/r~aaa29b730d44ab9f1b2978eabcf5d781/"
+    },
+    {
+      "score": 9,
+      "fact": "Dcera Michaela Jacksona Paris Jacksonová vystoupí na Colours of Ostrava.",
+      "reason": "Slavnostní dědictví rock and rollu na českém festivalu.",
+      "title": "Na Colours of Ostrava vystoupí dcera Michaela Jacksona",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/kultura-hudba-na-colours-of-ostrava-vystoupi-dcera-michaela-jacksona-40615216"
+    },
+    {
+      "score": 9,
+      "fact": "Elton John pokořil rekord, když se jeho vánoční hit po 53 letech dostal na vrchol hitparády.",
+      "reason": "Jasný rekord s konkrétním čílem let a slavným hudebníkem.",
+      "title": "Elton John pokořil rekord. Jeho vánoční hit se po 53 letech dostal na vrchol hitparády",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/kultura/hudba/elton-john-pokoril-rekord-jeho-vanocni-hit-se-po-53-letech-dostal-na-vrchol-hitparady.A261221_173741_hudba_hrat"
+    },
+    {
+      "score": 9,
+      "fact": "Elon Musk rozděl miliony amerických dětí o akcie SpaceX v hodnotě miliard dolarů.",
+      "reason": "Miliardář + skandál (pojištění) + konkrétní čísla. Vytvoří diskuzi o spravedlnost.",
+      "title": "Santa Elon. Musk rozdává dětem v USA akcie SpaceX za miliardy dolarů",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/ekonomika/zahranicni/musk-a-spacex-rozdavaji-akcie-milionum-americkych-deti.A261222_111808_eko-zahranicni_ijan"
+    },
+    {
+      "score": 8,
+      "fact": "SpaceX poprvé v historii úspěšně zachytilo nosnou raketu i samotnou loď.",
+      "reason": "Technický milník s konkrétním „prvotím“, ladí se s unikátním výkonem.",
+      "title": "VIDEO: ‚Jsou v dobrém stavu a poletí znovu.‘ SpaceX poprvé zachytil nosnou raketu i samotnou loď",
+      "source": "iROZHLAS",
+      "category": "cz",
+      "url": "https://www.irozhlas.cz/veda-technologie/vesmir/video-jsou-v-dobrem-stavu-a-poleti-znovu-spacex-poprve-zachytil-nosnou-raketu-i_2612222151_dci"
+    },
+    {
+      "score": 8,
+      "fact": "Kýriros Antonelli je nejmladší mistr světa v historii Formule 1.",
+      "reason": "Konkrétní rekord v populárním sportu, snadno ověřitelný fakt.",
+      "title": "‚Hlad po vítězství pořád mám,‘ řekl Antonelli, nejmladší mistr světa v historii Formule 1",
+      "source": "iROZHLAS",
+      "category": "cz",
+      "url": "https://www.irozhlas.cz/sport/ostatni-sporty/formule-1-motoristicky-sport-kimi-antonelli-velka-cena-formule-1_2612221830_ssi"
+    },
+    {
+      "score": 8,
+      "fact": "Jan Lipavský končí ve vrcholné politice a vzdává se poslaneckého mandátu.",
+      "reason": "Známý český politik ukončuje kariéru po létech ve funkci.",
+      "title": "„Cestuji metrem.“ Lipavský končí, tuhle větu ale Česko jen tak nezapomene",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://magazin.aktualne.cz/cestuji-metrem-lipavsky-konci-tuhle-vetu-ale-cesko-jen-tak-nezapomene/r~aaa2986e5b61e6b9b5c8f6d727adf0b9/"
+    },
+    {
+      "score": 8,
+      "fact": "Muž, který způsobil šestiměsíční chaos v Mnichově, utekl z pohotovostního psychiatrického oddělení.",
+      "reason": "Šokující pokračování virálního příběhu, konkrétní podivná událost",
+      "title": "Šílené scény z Mnichova měly pokračování. Muž utekl z psychiatrie",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/fotbal-bundesliga-silene-sceny-z-mnichova-mely-pokracovani-muz-utekl-a-zvonil-u-domu-hvezdy-bayernu-5600130"
+    },
+    {
+      "score": 8,
+      "fact": "Ve věku 74 let zemřel bývalý ministr obrany Miloslav Výborný.",
+      "reason": "Úmrtí slavné české politické osobnosti s konkrétním věkem.",
+      "title": "Zemřel Miloslav Výborný, bývalý ministr obrany a ústavní soudce",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/domaci-zemrel-miloslav-vyborny-byvaly-ministr-obrany-a-ustavni-soudce-40615156"
+    },
+    {
+      "score": 8,
+      "fact": "V Hodoníně svítí v okně vánoční stromeček již bezmála 58 let jako vděčnost emigrovaným bratrům.",
+      "reason": "Local tradition with specific number (58 years) and touching backstory.",
+      "title": "Stromek v okně v Hodoníně svítí o Vánocích už 58 let. Na pozdrav bratrům, co emigrovali",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/domaci-zpravy-jihomoravsky-kraj-stromek-v-okne-v-hodonine-sviti-o-vanocich-uz-58-let-na-pozdrav-bratrum-co-emigrovali-40614835"
+    },
+    {
+      "score": 8,
+      "fact": "Webbův teleskop detekoval stopy po prvních hvězdách vesmíru, které mohly vážit stonásobek Slunce.",
+      "reason": "Vědecký milník s konkrétním, velkým číslem (stonásobek) idealním na otázky.",
+      "title": "Stonásobek Slunce a rychlá smrt. Webbův teleskop našel stopu úplně prvních hvězd",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://magazin.aktualne.cz/existovaly-davno-pred-sluncem-vedci-odhalili-tajemstvi-hvezd-ktere-nikdy-nevideli/r~aaa29ee27d60c17d4dc529dd4a1de30d/"
+    },
+    {
+      "score": 8,
+      "fact": "Daniel Radcliff tajně navštívil nového Harryho Pottera v seriálu HBO.",
+      "reason": "Překvapivé spojení dvou hereckých generací icího filmu.",
+      "title": "Filmový a seriálový Harry Potter. Radcliffe a McLaughlin se tajně potkali",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/revue/spolecnost/filmovy-a-serialovy-harry-potter-radcliffe-a-mclaughlin-se-tajne-potkali.A261221_104024_lidicky_zar"
+    },
+    {
+      "score": 8,
+      "fact": "SpaceX se poprvé podařilo při jednom letu úspěšně zachytit obě části proměnlivého systému Starship.",
+      "reason": "Technologický mezník s jasným technickým úspěchem, odpovídá na otázku kdo/co dosáhlo této prvé zachrany.",
+      "title": "SpaceX poprvé zachytila obě části Starship při jednom letu",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/spacex-poprve-zachytila-obe-casti-starship-pri-jednom-letu/r~aaa29ad9f69ca4dee660ab79bc021cb8/"
+    },
+    {
+      "score": 8,
+      "fact": "Trumpova nadace koupila kompletní městský blok v Washingtonu za zlomek originální ceny.",
+      "reason": "Konkrétní a kontroverzní realitní transakce s jasným jménem.",
+      "title": "Trump získá sídlo Červeného kříže za zlomek ceny. Krádež, reagují demokrati",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/trumpova-administrativa-prodava-sidlo-cerveneho-krize-nadaci-trumpovy-knihovny.A261222_121325_zahranicni_ijan"
+    },
+    {
+      "score": 8,
+      "fact": "Ukrajina poprvé v historii zasáhla ruský cíl vlastní balistickou střelou typu FP-7.",
+      "reason": "Konkrétní vojenský Première (poprvé) s názvem specifické zbrani.",
+      "title": "Ukrajina vůbec poprvé udeřila balistickou střelou FP-7 na ruský vojenský cíl",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-ukrajina-vubec-poprve-uderila-balistickou-strelou-fp-7-na-rusky-vojensky-cil-40615144"
+    },
+    {
+      "score": 8,
+      "fact": "V Číně se lidem dostalo přes 900 tun masa z nemocných prasat.",
+      "reason": "Šokující číslo a groteskní příběh, skvělá otázka na číslo.",
+      "title": "V Číně posílali nemocná prasata na jatka. K lidem se dostalo přes 900 tun závadného masa",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-v-cine-posilali-nemocna-prasata-na-jatka-k-lidem-se-dostalo-pres-900-tun-zavadneho-masa-40615078"
+    },
+    {
+      "score": 8,
+      "fact": "SpaceX pomohl k úspěchu 16. letu Starshipu, která prý poprvé zachytila vlastní nosič.",
+      "reason": "Technologický milník s konkrétním číslem a velkou firemní značkou.",
+      "title": "K 16. letu odstartovala loď Starship firmy SpaceX, nosič už se podařilo zachytit",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-k-16-letu-odstartovala-lod-starship-firmy-spacex-nosic-uz-se-podarilo-zachytit-323559"
+    },
+    {
+      "score": 7,
+      "fact": "Stát zaplatí za největší dálniční projekt v historii Česka 123 miliard korun.",
+      "reason": "Rekordní částka a historický milník v české dopravě",
+      "title": "Největší dálniční projekt v historii Česka startuje. Stát zaplatí 123 miliard",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-nejvetsi-dalnicni-projekt-v-historii-ceska-startuje-stat-zaplati-123-miliard-323616"
+    },
+    {
+      "score": 7,
+      "fact": "Trumpova administrativa prodala budovy Červeného kříže ve Washingtonu jeho vlastní nadaci za 25 milionů dolarů.",
+      "reason": "Konkrétní miliony a kontroverzní obchod s vlastní nadací předpresidentem, srozumitelná zpráva.",
+      "title": "Trumpova administrativa souhlasí s prodejem budov Trumpově nadaci pod cenou, píše WP",
+      "source": "ČT24",
+      "category": "world",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/budovy-se-sidlem-cerveneho-krize-ma-trumpova-nadace-ziskat-pod-cenou-organizace-to-odmita-380679"
+    }
+  ]
+}
