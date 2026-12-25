@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-24",
+  "generated": "2026-12-25T14:48:35+00:00",
+  "stats": {
+    "fetched": 790,
+    "that_day": 306,
+    "deduped": 277,
+    "scored": 175,
+    "passed": 51,
+    "kept": 20
+  },
+  "facts": [
+    {
+      "score": 9,
+      "fact": "Byvalý kapitán Interu Fredy Guarín přiznal, že pil 70 piv denně.",
+      "reason": "Šokující konkrétní číslo (70 piv) a známá sportovní osobnost.",
+      "title": "Pil sedmdesát piv denně, skočil ze 17. patra. Hvězda Interu vydala mrazivou zpověď",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://sport.aktualne.cz/fotbal/pil-sedmdesat-piv-denne-skocil-ze-17-patra-hvezda-interu-vydala-mrazivou-zpoved/r~aaa29df0e90bf6047a8975984d892641/"
+    },
+    {
+      "score": 9,
+      "fact": "Ministr Robert Plaga zatančil z schodů jako Hugh Grant ve filmu Láska nebeská.",
+      "reason": "Překvapivý viralový moment známé české politiky",
+      "title": "Ministr Plaga se na Vánoce divoce roztančil. Jako ve filmu Láska nebeská",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/domaci/plaga-na-vanoce-zatancil-stejne-jako-hugh-grant-ve-filmu-laska-nebeska.A261224_105458_domaci_vank"
+    },
+    {
+      "score": 9,
+      "fact": "Kanadské hokejové úspěchy podal pater David Bauer.",
+      "reason": "Nečekaný kontext kněze tévající z velké sportovní perspektivy.",
+      "title": "Hokejovou Kanadu stvořil kněz. Zakázal bitky a hráče poslal domů lodí",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/sport-hokej-hokejovou-kanadu-stvoril-knez-zakazal-bitky-a-hrace-poslal-domu-lodi-323186"
+    },
+    {
+      "score": 9,
+      "fact": "Pentagon připravuje utajený špionážní program proti Číně, který má na starosti syn českých emigrantů.",
+      "reason": "Šokující spojení ČR se super tajemnou mise, konkrétní osoba drží šok",
+      "title": "Tajný trumf proti Číně. Špionážní program Pentagonu má na starosti Čech",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-tajny-trumf-proti-cine-spionazni-program-pentagonu-ma-na-starosti-cech-321385"
+    },
+    {
+      "score": 9,
+      "fact": "Islandští policisté zastřelili dva lední medvědy, kteří připluli z Grónska na kře.",
+      "reason": "Divoký příběh s neočekávaným prostředím, ideální na šokujícím faktem.",
+      "title": "Policie na Islandu zastřelila dva lední medvědy, kteří připluli na kře z Grónska",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-policie-na-islandu-zastrelila-dva-ledni-medvedy-kteri-pripluli-na-kre-z-gronska-40615406"
+    },
+    {
+      "score": 9,
+      "fact": "Francouzská justice posoudí pokus o násilné poškození dvojčat.",
+      "reason": "Šokující reálný příběh s velmi konkrétním a neobvyklým důvodem.",
+      "title": "Francouz vyhodil z okna tříměsíční dvojčata expartnerky, svědci ho zmlátili",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/francie-dvojcata-miminka-policie.A261224_083110_zahranicni_jhr"
+    },
+    {
+      "score": 8,
+      "fact": "Jeden vánoční stromek přežil 116 let, zničení na Titanicu i požár.",
+      "reason": "Konkrétní číslo (116 let) a spojení s ikonou Titanicu.",
+      "title": "Rodina má stejný vánoční stromeček už 116 let: Přežil Titanic i požár",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/zpravy-pribehy/855546/rodina-ma-stejny-vanocni-stromecek-uz-116-let-prezil-titanic-i-pozar.html"
+    },
+    {
+      "score": 8,
+      "fact": "Czech Vietnamese celebrate Christmas by eating potato salad with fried rolls.",
+      "reason": "Cultural curiosity with specific, surprising food details (potato salad in Vietnam context).",
+      "title": "Bramborový salát se smaženými závitky? Nic zvláštního. Tak čeští Vietnamci slaví Vánoce",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://zpravy.aktualne.cz/domaci/bramborovy-salat-se-smazenymi-zavitky-nic-zvlastniho-tak-cesti-vietnamci-slavi-vanoce/r~aaa2994471e584696df360e8f5bf1840/"
+    },
+    {
+      "score": 8,
+      "fact": "Bývalý šéf hokeje René Fasel byl uveden do Síně slávy ruského hokeje.",
+      "reason": "Zarážející fakt o současném poměru s Rusem a konkrétní jméno.",
+      "title": "Fasel vstoupil do ruské Síně slávy",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/hokej-fasel-vstoupil-do-ruske-sine-slavy-5600999"
+    },
+    {
+      "score": 8,
+      "fact": "The Guardian i Balkan Insight kritizují českou tradici nošení živého kapra ve vaně.",
+      "reason": "Mezinárodní reakce na specifický český zvyk, skvělý předmět pro diskusi.",
+      "title": "Kapr ve vaně budí rozpaky i za hranicemi. Živou rybu si domů nosí menšina Čechů",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://magazin.aktualne.cz/kapr-ve-vane-budi-rozpaky-i-za-hranicemi-zivou-rybu-si-domu-nosi-mensina-cechu/r~aaa2924a823f57550d853775a82895dd/"
+    },
+    {
+      "score": 8,
+      "fact": "John Lithgow se odezval ke kontroverzním názorům J. K. Rowlingové o pohlaví.",
+      "reason": "Slavný herec v kontroverzním kontextu, specifická reakce",
+      "title": "Jeho sexuální orientace? Je mu 110 let a neřeším to, říká nový Brumbál",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/revue/spolecnost/jeho-sexualni-orientace-je-mu-110-let-a-neresim-to-rika-novy-brumbal.A261221_103805_lidicky_zar"
+    },
+    {
+      "score": 8,
+      "fact": "Arménský šéf rady bezpečnosti se zpátečně ptal Ruské rozvědky: 'Budeš na nás házet kinžaly?'",
+      "reason": "Specifická a vtipná citace, skvělá na otázku o reakci.",
+      "title": "Budete na nás házet kinžaly? Arménie reaguje na ruské hrozby",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/armenie-rusko-ukrajina-naryskin-simonjan-eu-eaeu.A261224_114515_zahranicni_jhr"
+    },
+    {
+      "score": 7,
+      "fact": "A porter nicknamed 'Ježíšek' distributes gifts to children, not just on Christmas.",
+      "reason": "Warm, human-interest story with a specific character and role.",
+      "title": "Stěhovák s velkým srdcem. „Ježíšek“ Leo roznáší dárky nejen o Vánocích",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/domaci/jezisek-leo-roznasi-darky-nejen-o-vanocich.A261222_185613_domaci_jans"
+    },
+    {
+      "score": 7,
+      "fact": "Amazon pulled AI toys from sale in Australia for inappropriate content.",
+      "reason": "Tech controversy with a clear corporate action and safety implication.",
+      "title": "Nebezpečný králíček. Hračky radily i s tématy zcela nevhodnými pro děti, Amazon zakročil",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://zpravy.aktualne.cz/ekonomika/nebezpecne-hracky-radily-i-s-chemickymi-zbranemi-ci-sexem-amazon-je-stahl-z-prodeje/r~aaa2946aba30910caef6b135b5cb399d/"
+    },
+    {
+      "score": 7,
+      "fact": "Nový japonský velvyslanec v Praze mluví plynule česky a miluje Dvořáka.",
+      "reason": "Škoda, že bez jména, ale překvapivá dovednost a kulturní odkaz.",
+      "title": "Nový japonský velvyslanec překvapil češtinou! S Krtečkem na stole a láskou k Dvořákovi",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/zpravy-politika/855574/novy-japonsky-velvyslanec-prekvapil-cestinou-s-krteckem-na-stole-a-laskou-k-dvorakovi.html"
+    },
+    {
+      "score": 7,
+      "fact": "Příprava na zkoušku o občanství se změnila na ukázku českých vánočních tradic.",
+      "reason": "Zajímavá změna legislativy/praxe, která se dotýká každodenního života cizinců.",
+      "title": "‚Naše věštící tradice jsou bezpečnější.‘ Přípravu k získání občanství nahradila ukázka českých Vánoc",
+      "source": "iROZHLAS",
+      "category": "cz",
+      "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/nase-vestici-tradice-jsou-bezpecnejsi-pripravu-k-ziskani-obcanstvi-nahradila_2612241200_kvr"
+    },
+    {
+      "score": 7,
+      "fact": "Stockholmská kavárna Café Uven přijímá pouze hosty starší padesáti let.",
+      "reason": "Zvláštní a vtipný koncept, ideální na otázku o jménu nebo věkovém limitu.",
+      "title": "Vstup až od 55 let. Kavárna ve Stockholmu bojuje proti osamělosti seniorů",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/svedsko-cafe-uven-kavarna-vekova-hranice-seniori-osamelost.A261207_111142_zahranicni_kha"
+    },
+    {
+      "score": 7,
+      "fact": "Vedoucí kanceláře ministra spravedlnosti z AfD byl v minulosti odsouzen za ublížení a útěk z nehody.",
+      "reason": "Konkrétní a pikantní detail o politické kariéře, který vyvolá pobouření a zájem.",
+      "title": "Kancelář ministra spravedlnosti z AfD v Sasku-Anhaltsku vede muž odsouzený za ublížení na zdraví a ujetí od nehody",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-kancelar-ministra-spravedlnosti-z-afd-v-sasku-anhaltsku-vede-muz-odsouzeny-za-ublizeni-na-zdravi-a-ujeti-od-nehody-40615411"
+    },
+    {
+      "score": 7,
+      "fact": "V Pákistánu explodovala bomba na pohřbu a zabila 27 lidí.",
+      "reason": "Konkrétní smrtící bilance je silný hodnociteľský element.",
+      "title": "Masakr na pohřbu v Pákistánu. Bomba zabila 27 lidí",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/pakistan-bomba-utok.A261224_091003_zahranicni_jhr"
+    },
+    {
+      "score": 7,
+      "fact": "Muž z Wall Street opustí pravoslavný klášter kvůli pomoci ukrajinským dětem.",
+      "reason": "Surrealistický životní příběh, silný charakter a nečekaný zášah velké ekonomiky do mystiky.",
+      "title": "„Kacířská doktrína Kremlu.“ Chtěl pomáhat ukrajinským dětem, tvrdě narazil. Mnich líčí odchod z církve",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/kacirska-doktrina-kremlu-chtel-pomahat-ukrajinskym-detem-tvrde-narazil-mnich-lici-odchod-z-cirkve/r~aaa29ce5648b19472499e1317a0ec385/"
+    }
+  ]
+}
