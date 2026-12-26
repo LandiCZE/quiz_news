@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-25",
+  "generated": "2026-12-26T14:15:22+00:00",
+  "stats": {
+    "fetched": 703,
+    "that_day": 321,
+    "deduped": 285,
+    "scored": 180,
+    "passed": 44,
+    "kept": 20
+  },
+  "facts": [
+    {
+      "score": 9,
+      "fact": "Milena našla sourozence po více než sedmdesáti letech díky jediné fotografii.",
+      "reason": "Emoc příběhu a specifický detail (jediná fotografie) lákají na doplnění.",
+      "title": "‚Teď už nejsem sama.‘ Milena našla po více než sedmdesáti letech sourozence díky jediné fotografii",
+      "source": "iROZHLAS",
+      "category": "cz",
+      "url": "https://www.irozhlas.cz/veda-technologie/historie/ted-uz-nejsem-sama-milena-nasla-po-vice-nez-sedmdesati-letech-sourozence-diky_2612251000_jho"
+    },
+    {
+      "score": 9,
+      "fact": "Karolína Plíšková se ve WTA žebříčku vyšvihla o necelých tisíc míst a zaznamenala comeback.",
+      "reason": "Specifické číslo (992 míst) a návrat bývalé světové jedničky.",
+      "title": "Nevídaný posun o téměř tisíc míst! Česká tenistka deklasovala konkurenci včetně grandslamové šampionky",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/tenis-nevidany-posun-ceska-tenistka-deklasovala-konkurenci-grandslamovou-sampionku-predcila-o-vice-nez-800-pricek-5601015"
+    },
+    {
+      "score": 9,
+      "fact": "Indická božstva velesperují podle složitých civilních řádů.",
+      "reason": "Absurdní a fascinující fakt ('devta jsou vlastníci pozemků a soudí se') ideální pro kvíz.",
+      "title": "Himálajská božstva se soudí se státem, s developery i mezi sebou",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-mezi-bozstvy-z-himalaje-maji-dvur-sluzebniku-a-vladnou-jako-kralove-323646"
+    },
+    {
+      "score": 9,
+      "fact": "FDA schválila studii o léčbě rakoviny pomocí bělidla, což odborníky velmi zaskočilo.",
+      "reason": "Absurdní a nepravděpodobná kombinace (rakovina + bělidle) je výborná pro kvíz.",
+      "title": "Americký úřad zaskočil odborníky, schválil studii o léčbě rakoviny bělidlem",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-americky-urad-zaskocil-odborniky-schvalil-studii-o-lecbe-rakoviny-belidlem-323710"
+    },
+    {
+      "score": 8,
+      "fact": "Hlavní roli v pohádce Tři oříšky pro Popelku měla prý hrát Hana Preissová.",
+      "reason": "Zajímavá filmová kulturní trivialita s konkrétním jménem herečky.",
+      "title": "40 zajímavostí o pohádce Tři oříšky pro Popelku: Hlavní roli měla mít Preissová!",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/celebrity-ceske-celebrity/219472/40-zajimavosti-o-pohadce-tri-orisky-pro-popelku-hlavni-roli-mela-mit-preissova.html"
+    },
+    {
+      "score": 8,
+      "fact": "Archeologové ve Velkém Meziříčí našli středověkou skluznici vyřezanou z kosti.",
+      "reason": "Konkrétní, divný a vizuálně zajímavý archeologický nález speciál.",
+      "title": "Archeologové našli ve Velkém Meziříčí skluznici ze středověkých sání",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/domaci-zpravy-kraj-vysocina-archeologove-nasli-ve-velkem-mezirici-skluznici-ze-stredovekych-sani-40615467"
+    },
+    {
+      "score": 8,
+      "fact": "Rezidence na Manhattanu se prodala za rekordních 3,1 miliardy korun.",
+      "reason": "Konkrétní číslo a rekordní částka v prémiovém segmentu nemovitostí.",
+      "title": "Tři miliardy korun za dům bez vybavení. New York má nový rekord",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-byznys-reality-tri-miliardy-korun-za-dum-bez-hotovych-interieru-new-york-ma-novy-rekord-323714"
+    },
+    {
+      "score": 8,
+      "fact": "Chevy Chase utekl srdeční příhodu, a zotavuje se doma, využívá léčbu marihuanou podle své ženy.",
+      "reason": "Významná hvězda (Návštěvci kůlu) + neuvěřitelné předpovědi + medicinská marihuana",
+      "title": "Chevy Chase si o Vánocích užívá léčbu marihuanou, sdělila jeho manželka",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/revue/spolecnost/chevy-chase-si-o-vanocich-uziva-lecbu-marihuanou-sdelila-jeho-manzelka.A261225_103136_lidicky_nh"
+    },
+    {
+      "score": 8,
+      "fact": "V Plzni se v lednu natáčí seriál podle románu Dana Browna Tajemství a Tajemství.",
+      "reason": "Slavný autor + specifická lokalita = skvělá možnost faktotestu z paměti.",
+      "title": "V centru Plzně se bude v lednu točit zahraniční seriál podle románu Dana Browna",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://zpravy.aktualne.cz/domaci/v-centru-plzne-se-bude-v-lednu-tocit-zahranicni-serial-podle-romanu-dana-browna/r~aaa29c2132bdae663cfc9b7f26d58a8f/"
+    },
+    {
+      "score": 8,
+      "fact": "Boží hod vánoční je tradičně dnem hodování, odpočinku a setkávání se s rodinou.",
+      "reason": "Skvělý test kulturní/lingvistické znalosti (odkud slovo 'boží' vede k hodování).",
+      "title": "‚Nesmí žádný ničeho dělati.‘ Boží hod vánoční je dnem hodování, odpočinku a setkávání se",
+      "source": "iROZHLAS",
+      "category": "cz",
+      "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/nesmi-zadny-niceho-delati-bozi-hod-vanocni-je-dnem-hodovani-odpocinku-a_2612250838_vdv"
+    },
+    {
+      "score": 8,
+      "fact": "John Turturo hraje hlavní role v krimidramatu, které zkrátilo letošní Karlovarský festival.",
+      "reason": "Obdařenost známého herce v českoměsítkém kontextu soutěží.",
+      "title": "Když už není co ukrást. Poslední kapsář v New Yorku účtuje s moderním světem",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://magazin.aktualne.cz/kultura/film/kdyz-uz-neni-co-ukrast-posledni-kapsar-v-new-yorku-uctuje-s-modernim-svetem/r~aaa29b8200c35a795048840f202ac6fb/"
+    },
+    {
+      "score": 8,
+      "fact": "Zendaya a Tom Holland slaví Vánoce jako první manželé.",
+      "reason": "Slavnostní soubor a milník s číselným faktorem (první Vánoce)",
+      "title": "Zendaya prozradila, jak tráví s Tomem Hollandem první Vánoce v manželství",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/revue/spolecnost/zendaya-prozradila-jak-travi-s-tomem-hollandem-prvni-vanoce-v-manzelstvi.A261222_144146_lidicky_nh"
+    },
+    {
+      "score": 8,
+      "fact": "Přibližně devět lidí zemřelo v tlačenici v Nigérii při rozdávaní darmné rýže.",
+      "reason": "Smrtelná tragédie z absurdního důvodu (rýžo zdarma) je velmi hrátelná.",
+      "title": "Dav v Nigérii čekal na rýži zdarma. V tlačenici zahynuly dvě desítky lidí",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/nigerie-calabar-jidlo-obeti-chudoba-afrika-nigerijsky-senator.A261225_182545_zahranicni_aya"
+    },
+    {
+      "score": 8,
+      "fact": "Bývalý pacient v USA postřílel lékaře a následně ho bil kladivem.",
+      "reason": "Šokující kombinace zbraně a kladiva, specifický násilný akt.",
+      "title": "Američan si počkal se zbraní na lékaře, vinil ho ze zanedbání péče",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-pacient-v-usa-strelil-lekare-vinil-ho-ze-zanedbani-pece-323717"
+    },
+    {
+      "score": 8,
+      "fact": "Při vánočních koupáních v Berlíně do vody vstoupili i tuleni.",
+      "reason": "Vizualita divokých zvířat v meškém kostýmech, virální potenciál.",
+      "title": "Vánoční koupání v Evropě. V Berlíně plavali tuleni, v Británii sobi a Santové",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/vanoce-otuzovani-bozi-hod-koupani-berlin-velka-britanie-londyn.A261225_145637_zahranicni_aya"
+    },
+    {
+      "score": 8,
+      "fact": "Sicilské město Corleone bojuje proti mafiánské turistice u hrobků Cosa Nostry.",
+      "reason": "Kultovní odkaz Kmotra, nečekaný prvek boje, sympatická historie.",
+      "title": "Po stopách Kmotra. Sicilské Corleone vyhlásilo boj proti mafiánské turistice",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/ekonomika/zahranicni/sicilie-corleone-mafie-kmotr.A261223_130351_eko-zahranicni_rie"
+    },
+    {
+      "score": 8,
+      "fact": "Policisté v Krakově zneškodnili střelce během 123 sekund.",
+      "reason": "Konkrétní doba zásahu je jedinečný detail s příběhem hrdinství.",
+      "title": "123 sekund zásahu. Policisté, kteří v Krakově zneškodnili střelce, se přes noc stali hrdiny celé země",
+      "source": "iROZHLAS",
+      "category": "world",
+      "url": "https://www.irozhlas.cz/zpravy-svet/123-sekund-zasahu-policiste-kteri-v-krakove-zneskodnili-strelce-se-pres-noc_2612251245_mst"
+    },
+    {
+      "score": 7,
+      "fact": "Jim Carrey prodal své luxusní sídlo na Havaji za třicet milionů dolarů.",
+      "reason": "Výnosná transakce známého celebrity s konkrétním číslem, dobré pro okrajové kvízy.",
+      "title": "Jim Carrey prodal své sídlo na Havaji za třicet milionů dolarů",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-jim-carrey-po-svatbe-prodal-sve-sidlo-na-havaji-za-tricet-milionu-dolaru-323727"
+    },
+    {
+      "score": 7,
+      "fact": "Janek Ledecký připustil, že Ester Ledecká (jeho sestra) má vzácný a výjimečný kvalitativní hlas.",
+      "reason": "Kulturní celebrita v kontextu rodinné spojitosti spočívá na silné osuočnímu spojení.",
+      "title": "Janek Ledecký: Ester má senzační hlas, se kterým umí skvělé věci",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/lifestyle-osobnosti-janek-ledecky-ester-ma-senzacni-hlas-se-kterym-umi-skvele-veci-40615083"
+    },
+    {
+      "score": 7,
+      "fact": "Tomáš Satoranský předčasně ukončil angažmá na pražském Hapoelu Tel Aviv.",
+      "reason": "Šokující zpráva pro české basketbalové fanoušky, jasně polární téma.",
+      "title": "Satoranský končí v Hapoelu",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/basketbal-satoransky-konci-v-hapoelu-5601020"
+    }
+  ]
+}
