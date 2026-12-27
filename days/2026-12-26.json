@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-26",
+  "generated": "2026-12-27T14:31:50+00:00",
+  "stats": {
+    "fetched": 732,
+    "that_day": 312,
+    "deduped": 287,
+    "scored": 180,
+    "passed": 51,
+    "kept": 20
+  },
+  "facts": [
+    {
+      "score": 9,
+      "fact": "LeBron James se v NBA poprvé v historii utkával se svým synem Bronnym a zvítězil.",
+      "reason": "Unikátní historický milník v populárním sportu se známými jmény.",
+      "title": "NBA zažila první souboj otce se synem. Vyhrál ten starší",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/sport-nba-zazila-prvni-souboj-otce-se-synem-vyhral-ten-starsi-323735"
+    },
+    {
+      "score": 9,
+      "fact": "LeBron James zaznamenal 24 bodů a 12 doskoků v historickém souboji s synem Bronnym.",
+      "reason": "Kombinace historického milníku a konkrétních statistických čísel známé hvězdy.",
+      "title": "Historický moment v NBA. LeBron James nastoupil proti synovi",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/basketbal-historicky-moment-v-nba-lebron-james-nastoupil-proti-synovi-5601073"
+    },
+    {
+      "score": 9,
+      "fact": "Grok, chatbot Elona Muska, měl nabídnoutAmeričanovi návod k sebevraždě.",
+      "reason": "Šokující a kontroverzní příběh s konkrétním produktem a tragickým důsledkem.",
+      "title": "Úspory utopil v hazardu, Grok mu nabídl podrobný návod k sebevraždě",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/internet-a-pc-ai-uspory-utopil-v-hazardu-grok-mu-nabidl-podrobny-navod-k-sebevrazde-40614622"
+    },
+    {
+      "score": 9,
+      "fact": "Nicolas Ceaušescu vyměnil tisíce rumunských Židů za izraelsкий skotu za izraelský dobytek.",
+      "reason": "Šokující, absurdní a konkrétní historický fakt, který dokonale funguje jako kvízková tahle.",
+      "title": "Ceaušescu prodal Izraeli tisíce Židů. Vyměnil je za prasata a krávy",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/ceausescu-rumunsko-izrael-zide.A261111_085745_zahranicni_aha"
+    },
+    {
+      "score": 8,
+      "fact": "Lionel Messi se naposledy představil na mistrovství světa, konec éry argentské hvězdy.",
+      "reason": "Významná sportovní událost, konec kariéry ikony, jasný závěr.",
+      "title": "Sbohem, Messi. Loučí se fotbalový Bůh, který uměl být i zákeřný",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/sport-fotbal-rok-messiho-svet-se-klanel-a-plakal-i-kdyz-kral-fotbalu-umi-byt-i-zakerny-323101"
+    },
+    {
+      "score": 8,
+      "fact": "Otužilci oslavili jubilejních 80. ročník Memoriálu Alfréda Nikodéma.",
+      "reason": "Vyjadřování klíčových čísel, připomínek pravidelných tradic.",
+      "title": "FOTO: Otužilci si užili jubilejní 80. ročník Memoriálu Alfreda Nikodéma",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/domaci-foto-otuzilci-si-uzili-jubilejni-80-rocnik-memorialu-alfreda-nikodema-40615495"
+    },
+    {
+      "score": 8,
+      "fact": "Sledovanost Božího hodu ovládla pátá série seriálu Anděl Páně.",
+      "reason": "Konkrétní pořad, který lidi znají, snadno se odhaduje (číslo 2).",
+      "title": "Boží hod ovládl Anděl Páně 2. ČT ovládla prvních šest příček sledovanosti",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/kultura/film-televize/sledovanost-ceska-televize-ct-pohadky-andel-pane.A261226_093519_filmvideo_lysa"
+    },
+    {
+      "score": 8,
+      "fact": "Studio Warner Bros. odtajnilo první dvě epizody nového seriálu o Harrym Potterovi pro HBO Max.",
+      "reason": "Významný produkční krok u jednu z nejchtěnějších titulů světové současnosti.",
+      "title": "První dojmy z nového Harryho Pottera. Obsazení je vynikající, jeden nedostatek bolí",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://magazin.aktualne.cz/kultura/film/prvni-dojmy-z-vyborne-obsazeneho-harryho-pottera-fantazie-v-serialu-ustupuje-otrockemu-prepisu-knihy/r~aaa291f938a03474daaf46715c9df913/"
+    },
+    {
+      "score": 8,
+      "fact": "Pětadvacetiletý indický lékař v Česku se diví, že Češi léčí nachlazení alkoholem.",
+      "reason": "Konkrétní osoba, zajímavý kulturní kontrast a specifický detail (25 let).",
+      "title": "Češi léčí nachlazení alkoholem, to mě překvapilo. Indický lékař o životě v Česku",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/domaci/cesi-leci-nachlazeni-alkoholem-to-me-prekvapilo-indicky-lekar-o-zivote-v-cesku.A261220_202103_domaci_bury"
+    },
+    {
+      "score": 8,
+      "fact": "Manželka Bruciho Willise ladí za založením celostátního registru pacientů s demencí.",
+      "reason": "Slavná hvězda (Bruce Willis) a aktuální aktivita jeho partnerky.",
+      "title": "Manželka Bruce Willise vyzývá k zavedení registru pacientů s demencí",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-manzelka-bruce-willise-vyzyva-k-zavedeni-registru-pacientu-s-demenci-v-usa-323741"
+    },
+    {
+      "score": 8,
+      "fact": "Dceru Kim Čong-unuři byla v sjezdovce v dlouhém černém koženém kabátě.",
+      "reason": "Vizualizovatelný detail a exotický kontext – skvělé na bleskovou otázku.",
+      "title": "Kim Čong-un otevřel nový skiareál. Jeho dcera si sjezdovku sjela v koženém kabátu",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/kim-cong-un-otevrel-novy-skiareal-jeho-dcera-si-sjezdovku-sjela-v-kozenem-kabatu.A261226_144135_zahranicni_dtt"
+    },
+    {
+      "score": 7,
+      "fact": "Zemřel Jan Obermayer, soulový zpěvák a bubeník klíčové bigbítové kapely George & Beatovens.",
+      "reason": "Smuteční zpráva s historickým kontextem, ale chybí speciální lokalita.",
+      "title": "Zemřel průkopník bigbítu Jan Obermayer",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/kultura-hudba-zemrel-prukopnik-bigbitu-jan-obermayer-40615518"
+    },
+    {
+      "score": 7,
+      "fact": "Herci z populárního filmu S čerty nejsou žerty se shromáždili po čtyřiceti letech.",
+      "reason": "Nostalgiční téma slavných herců s přesnou výrokem doby od vydání.",
+      "title": "Výjimečné setkání herců z pohádky S čerty nejsou žerty: Hvězdy po 40 letech pařily skoro do půlnoci!",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/celebrity-ceske-celebrity/855023/vyjimecne-setkani-hercu-z-pohadky-s-certy-nejsou-zerty-hvezdy-po-40-letech-parily-skoro-do-pulnoci.html"
+    },
+    {
+      "score": 7,
+      "fact": "Motörhead bubeník Lemmy zemřel pouhé dva dny po zjištění rakoviny.",
+      "reason": "Šokující detail z života legendy rocku, vysoká rozpoznatelnost jména.",
+      "title": "SEX, STORY, ROKENROL: Lemmy Kilmister z Motörhead zemřel dva dny po zjištění své diagnózy",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/kultura-hudba-sex-story-rokenrol-lemmy-kilmister-z-motorhead-zemrel-dva-dny-po-zjisteni-sve-diagnozy-40615344"
+    },
+    {
+      "score": 7,
+      "fact": "Olympionik Jakub Kozubek vyhrál Memoriál Alfréda Nikodéma ve Vltavě.",
+      "reason": "Konkrétní sportovec získal titul na prestižním soutěži.",
+      "title": "V Praze ve Vltavě plavalo 311 otužilců, hlavní závod vyhrál olympionik Kozubek",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/praha/zpravy/otuzilci-praha-vltava-memorial-alfreda-nikodema.A261226_140527_praha-zpravy_zdo"
+    },
+    {
+      "score": 7,
+      "fact": "V Rajhradě zahrála roli Ježíška místní děvčátko Zdenička.",
+      "reason": "Locální kuličková zkouška s konkrétním jménem, hezká na konci kola.",
+      "title": "V Rajhradě vytvořili jeden z největších živých betlémů na Moravě, Ježíška si zahrála Zdenička",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/domaci-v-rajhrade-vytvorili-jeden-z-nejvetsich-zivych-betlemu-na-morave-jeziska-si-zahrala-zdenicka-40615485"
+    },
+    {
+      "score": 7,
+      "fact": "Severokorejští hackeři s pomocí americké AI ukradli přes 400 milionů dolarů v kryptoměnách.",
+      "reason": "Šokující suma a nečekané využití AI představují silný hook.",
+      "title": "Severokorejští hackeři s pomocí americké AI ukradli 400 milionů dolarů",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-severokorejsti-hackeri-s-pomoci-americke-ai-ukradli-400-milionu-dolaru-323745"
+    },
+    {
+      "score": 7,
+      "fact": "Německo navrhlo zapsat zbytky Berlínské zdi mezi světové dědictví UNESCO.",
+      "reason": "Ironic detail (UNESCO) v kombinaci s kulturním paradoxem funguje dobře.",
+      "title": "Symbol rozdělení a smrti na seznamu UNESCO? Němci řeší zápis Berlínské zdi",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/zbytky-berlinske-zdi-mohly-stat-pamatkou-ndr-nemecko-unesco.A261226_143421_zahranicni_sahu"
+    },
+    {
+      "score": 7,
+      "fact": "Ruská sibiřská města čelí nočním útokům bezpilotních letadel, zatímco lovci areálů jsou na frontě.",
+      "reason": "Příběh o nedostupnem a silném nepříteli na daleké Sibiři má dramatický dojem.",
+      "title": "Lovci odešli na frontu. Ruská města mezitím čelí nečekanému nepříteli",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/lovci-odesli-na-frontu-ruska-mesta-mezitim-celi-necekanemu-nepriteli/r~aaa29272b4fd113ec96c8b02035f9fa7/"
+    },
+    {
+      "score": 7,
+      "fact": "Izraelští policisté si natočili hysterující selfie s bezvládnou Palestinkou, za což čelí vyšetřování.",
+      "reason": "Shokující a morálně kontroverzní příběh s konkrétním aktem (selfie).",
+      "title": "Izraelští policisté si pořídili selfie s bezvládnou Palestinkou a smáli se u toho",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/izraelsti-policiste-si-poridili-selfie-s-bezvladnou-palestinkou-a-smali-se-u-toho.A261226_103016_zahranicni_remy"
+    }
+  ]
+}
