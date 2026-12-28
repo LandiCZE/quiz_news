@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-27",
+  "generated": "2026-12-28T17:47:21+00:00",
+  "stats": {
+    "fetched": 891,
+    "that_day": 318,
+    "deduped": 286,
+    "scored": 180,
+    "passed": 58,
+    "kept": 20
+  },
+  "facts": [
+    {
+      "score": 9,
+      "fact": "Hollywoodská herečka Hilary Swank porodila ve 52 letech své třetí dítě.",
+      "reason": "Slavnostní postava, překvapivý věk a konkrétní událost, ideální pro kvíz.",
+      "title": "Vánoční zázrak Hilary Swankové (52): Porodila třetí dítě!",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/celebrity-svetove-celebrity/855629/vanocni-zazrak-hilary-swankove-52-porodila-treti-dite.html"
+    },
+    {
+      "score": 9,
+      "fact": "Srbsko volilo za prezidenta 65letého profesora chemie Radomira Saičiće.",
+      "reason": "Konkrétní nečekaná osobnost (profesör chemie) drží vichřice moci.",
+      "title": "Profesor chemie Saičić ovládl srbské prezidentské volby. Gratuloval mu i Vučić",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/srbske-prezidentske-volby-studentske-hnuti-prohlasilo-vitezem-sveho-kandidata-saicice/r~aaa292483205e42acf2b9587a61e4942/"
+    },
+    {
+      "score": 9,
+      "fact": "Slovenský premiér Fico odlétá do Moskvy a letí se záměrně vyhýbá Polska i Pobaltí.",
+      "reason": "Slovenský politik v nečekaném diplomatickém momentě s konkrétním detailem.",
+      "title": "Fico míří do Moskvy. Vládní speciál se vyhnul Polsku i Pobaltí",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-fico-se-v-pondeli-chysta-za-putinem-do-moskvy-tvrdi-slovenska-opozice-40615532"
+    },
+    {
+      "score": 8,
+      "fact": "Český kartograf Zdeněk Kopal pomáhal Spojeným státům mapovat povrch Měsíce.",
+      "reason": "Překvapivá spojení českého jména s mezinárodním vesmírným závodem.",
+      "title": "Zdeněk Kopal: Čech, který pomáhal mapovat cestu na Měsíc",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/veda-skoly-zdenek-kopal-cech-ktery-pomahal-mapovat-cestu-na-mesic-40615195"
+    },
+    {
+      "score": 8,
+      "fact": "Zemřel slavný italský konstruktér jízdních kol Ernesto Colnago, což bylo 94 let věku.",
+      "reason": "Úmrtí legendy se jménem značkou, která je široce známa i sportovním divákům.",
+      "title": "Zemřel slavný konstruktér jízdních kol Ernesto Colnago",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/cyklistika-zemrel-slavny-konstrukter-jizdnich-kol-ernesto-colnago-5602150"
+    },
+    {
+      "score": 8,
+      "fact": "V roce 2026 se v Česku nebudou konat žádné volby poprvé za 12 let.",
+      "reason": "Konkrétní politická událost s dovedností k datovému rozčítnění, přitažlivá pro erudity.",
+      "title": "Poprvé za 12 let si Češi oddechnou od voleb. Pauzy budou častější",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/domaci/zadne-volby-2027-celostatni-parlament-komunalni-senatni-prezident.A261227_105341_domaci_dyn"
+    },
+    {
+      "score": 8,
+      "fact": "Klempíř vtipně označil za svůj letošní úspěch, že se stal novým šéfem Národní galerie.",
+      "reason": "Konkrétní osoba a absurdní přezdívková linka (klempíř) v hlavním kulturním institutu.",
+      "title": "Klempíř po kritice a vyhazovech: Letošní úspěch? Nový šéf Národní galerie",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/zpravy-politika/855632/klempir-po-kritice-a-vyhazovech-letosni-uspech-novy-sef-narodni-galerie.html"
+    },
+    {
+      "score": 8,
+      "fact": "Americký silničář ujel 80 km sněžným pluhem za sanitkou s ohroženým novorozencem.",
+      "reason": "Hrdinský příběh s dramatickým rozkvětem a konkrétním číslem vzdálenosti.",
+      "title": "Sněžný pluh razil v bouři 80 kilometrů cestu sanitce s novorozencem v ohrožení života",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/koktejl-snezny-pluh-razil-v-bouri-80-kilometru-cestu-sanitce-s-novorozencem-v-ohrozeni-zivota-40614619"
+    },
+    {
+      "score": 8,
+      "fact": "Robert Pattinson přiznal, že před filmem ztratil strach, že se ho v Hollywoodu navždy zapomnělo.",
+      "reason": "Znaménitý světový hvězdná osobnost s citlivým, osobním poznatkem o strachu z finanční krizy.",
+      "title": "Bál jsem se, že mám po kariéře, přiznal nový James Bond Robert Pattinson",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/revue/spolecnost/robert-pattinson-james-bond-kariera-odmitnuti-herec.A261221_105309_lidicky_zar"
+    },
+    {
+      "score": 8,
+      "fact": "Herec Václav Jakoubek se ve vzpomینce přiznal, že v sedmnácti letech zakopl do raňky divadelního stropu.",
+      "reason": "Kulturní, nečtovaná a dočasná anekdita, která vypadá jako dokonalá otázka pro kletný divák za zácloník.",
+      "title": "Rákoskou nás opravdu bil, Rosenheim to odnesl. Václav Jakoubek nejen o Obecné škole",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/kultura/film-televize/vaclav-jakoubek-jan-sverak-jakub-spalek-divadlo-v-celetne-obecna-skola.A261209_989093_filmvideo_krou"
+    },
+    {
+      "score": 8,
+      "fact": "Izrael v Libanonu zabil náčelníka generálního štábu Hizballáhu Bilála Abú Ísova.",
+      "reason": "Speclní šokující událost s hmatatelným jménem a funkcí cíle.",
+      "title": "Izraelská armáda zabila v Libanonu náčelníka generálního štábu Hizballáhu",
+      "source": "ČT24",
+      "category": "world",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/izrael-tvrdi-ze-provedl-uder-na-nacelnika-generalniho-stabu-hizballahu-380769"
+    },
+    {
+      "score": 8,
+      "fact": "Ukrajina poprvé v historii zasáhla území Ruska vlastnoručně vyvinutou balistickou raketou.",
+      "reason": "Míle dok s konkrétním technologickým skokem (balistická střela).",
+      "title": "Ukrajina poprvé zasáhla Rusko vlastní balistickou střelou",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-ukrajina-poprve-zasahla-rusko-vlastni-balistickou-strelou-323785"
+    },
+    {
+      "score": 8,
+      "fact": "Ukrajina poprvé zasáhla ruský cíl pouze vlastními raketami.",
+      "reason": "Míle překonání s konkrétním faktorem „poprvé“ a „výhradně vlastními raketami“.",
+      "title": "Ukrajinské vánoční bingo. Cíl v Rusku zasáhli poprvé výhradně vlastními raketami",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-poprve-jen-vlastnimi-raketami-ukrajina-poslala-na-cil-v-rusku-hned-ctyri-typy-najednou-40615546"
+    },
+    {
+      "score": 8,
+      "fact": "Policie zatkla v Tel Avivu asi sto lidí při nepokojích proti vládě Gadiho Eisenkota.",
+      "reason": "Šokující fakt: Izrael má nového premiéra z nečekaného jména (Eisenkot).",
+      "title": "Protest proti Eisenkotově vládě přerostl v Tel Avivu v nepokoje. Policie zatkla asi sto lidí",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/protest-proti-eisenkotove-vlade-prerostl-v-tel-avivu-v-nepokoje-policie-zatkla-asi-sto-lidi/r~aaa297a29c16adfa6042c8c7db4e7814/"
+    },
+    {
+      "score": 8,
+      "fact": "V Srbsku vyhrál prezidentské volby kandidát studentského hnutí Radomir Saičič.",
+      "reason": "Nepředvídaný výsledek voleb, nový politik z nečekaného hnutí",
+      "title": "V Srbsku začaly prezidentské volby. Favoritem je kandidát studentského hnutí Saičić",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/v-srbsku-zacaly-prezidentske-volby-favoritem-je-kandidat-studentskeho-hnuti-saicic/r~aaa29ee6d7e74ebaf6a601f0514724ec/"
+    },
+    {
+      "score": 7,
+      "fact": "Vzácný výtisk Tolkienova Hobita se prodal za více než 150 tisíc korun.",
+      "reason": "Zajímavá trivialita s konkrétním číslem, které si snadno zapamatujete.",
+      "title": "Vzácný výtisk Tolkienova Hobita se prodal za více než 150 tisíc",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/koktejl-vzacny-vytisk-tolkienova-hobita-se-prodal-za-vice-nez-150-tisic-40615531"
+    },
+    {
+      "score": 7,
+      "fact": "Skutečný autor scénáře k Popelce se v roce 1974 tajně skrýval před StB",
+      "reason": "Zajímavá historická kuriozita kolem známého fenoménu, vhodná pro ctnostné otázky",
+      "title": "Tajemství filmové Popelky: Její skutečný autor se skrýval před StB",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/magazin-historie-tajemstvi-filmove-popelky-jeji-skutecny-autor-se-skryval-pred-stb-323763"
+    },
+    {
+      "score": 7,
+      "fact": "Dívka, která si chtěla udělat selfie, náhodou viděla doutnající domek své babičky.",
+      "reason": "Konkrétní a sympatický příběh s nečekaným zvratem.",
+      "title": "Šla si udělat selfie, díky tomu zachránila babičku z plamenů. Překvapila i hasiče",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/domaci/selfie-fotka-stredoskolacka-zachrana-babicky-pozar.A261221_135306_domaci_mul"
+    },
+    {
+      "score": 7,
+      "fact": "Libeňský hostinský Jarolímek nosil 85 let po seskoku Gabčíkovi a Kubišovi jídlo do úkrytu.",
+      "reason": "Maloznámý historický detail k výročí 85, spojuje konkrétní osobu se slavnými parašutisty.",
+      "title": "Nosil jídlo Gabčíkovi s Kubišem. Osudným se mu mohl stát jediný bochník chleba",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://magazin.aktualne.cz/nosil-jidlo-gabcikovi-s-kubisem-osudnym-se-mu-mohl-stat-jediny-bochnik-chleba/r~aaa29249781fdcb5b9c4874487f29d4a/"
+    },
+    {
+      "score": 7,
+      "fact": "Florence Pughová přiznala, že natáčela pět intimních scén za jediný den pro svůj seriál.",
+      "reason": "Populární herečka, šokující počet scén za den, lidský tah z production floor.",
+      "title": "Pět sexuálních scén za jediný den. Bylo mi z toho těžko, říká Florence Pughová",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zpravy/revue/vztahy-a-sex/pet-sexualnich-scen-za-jediny-den-bylo-mi-z-toho-tezko-rika-florence-pughova.A261221_105516_sex_zar"
+    }
+  ]
+}
