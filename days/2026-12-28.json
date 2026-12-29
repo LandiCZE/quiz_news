@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-28",
+  "generated": "2026-12-29T15:54:35+00:00",
+  "stats": {
+    "fetched": 1012,
+    "that_day": 480,
+    "deduped": 448,
+    "scored": 180,
+    "passed": 53,
+    "kept": 20
+  },
+  "facts": [
+    {
+      "score": 9,
+      "fact": "Singapurské úřady obvinily šéfku G7 z praní špinavých peněz.",
+      "reason": "Bylo to v G7? Ne, číst pozorně: obvinili firmu Megaspeed. Ale čekala jsem jiný vývoj. (Check: Summary says Megaspeed. Fact: Megaspeed obviněna z praní peněz v Singapuru.)",
+      "title": "V Singapuru obvinili Megaspeed kvůli přeprodeji čipů Nvidie do Číny",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/ekonomika-v-singapuru-obvinili-megaspeed-kvuli-preprodeji-cipu-nvidie-do-ciny-40615595"
+    },
+    {
+      "score": 9,
+      "fact": "David Fincher režíruje filmové pokračování Tenkrát v Hollywoodu s Bradem Pittem v hlavní roli.",
+      "reason": "Velké hollywoodské hvězdy a nečekaná návaznost úspěšného hitu.",
+      "title": "Když se Hollywood loučí. Tarantino a Pitt jsou zpět, Fincher dělá, co umí",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://magazin.aktualne.cz/kultura/film/dabelsky-pritazliva-trojice-tarantino-fincher-pitt-stvorila-stylovou-a-cynickou-krimikomedii/r~aaa2975eb4498d0d00ce5058d4413986/"
+    },
+    {
+      "score": 9,
+      "fact": "V Srbsku zvítězil 65letý profesor chemie Radomir Saičić.",
+      "reason": "Nečekaný vítěz s konkrétním jménem a profesí.",
+      "title": "Kandidát studentského hnutí Saičić zvítězil v srbských prezidentských volbách",
+      "source": "ČT24",
+      "category": "world",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/studentske-hnuti-prohlasilo-saicice-za-viteze-srbskych-prezidentskych-voleb-380782"
+    },
+    {
+      "score": 8,
+      "fact": "Slovenský premiér Robert Fico letěl do Moskvy za Putinem neobvyklou trasou přes Česko.",
+      "reason": "Známná kontroverzní postava v očích diváků a konkrétní vzdálený detail cesty trefí do pub quizu.",
+      "title": "Za Putinem přes Česko. Fico letěl do Moskvy oklikou, některé země oblétl",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://zpravy.aktualne.cz/domaci/za-putinem-pres-cesko-fico-letel-do-moskvy-oklikou-nektere-zeme-obletl/r~aaa294a0f9c23691a9e2cf80cff04355/"
+    },
+    {
+      "score": 8,
+      "fact": "V Mostě spustili firstin the republic platební chip na nehet a první dostal zpěvák Bendig.",
+      "reason": "Novinka s konkrétním místem, technologií a slavným jménem (Bendig) – skvělá kvízová otázka.",
+      "title": "Platba nehtem je tady. V Mostě rozjeli novinku, první čip dostal zpěvák Bendig",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/usti/zpravy/platba-nehtem-cip-aplikace-zpevak-bendig-novinka.A261228_163541_usti-zpravy_grr"
+    },
+    {
+      "score": 8,
+      "fact": "U České Lípy vznikne první trolejový ostrov v historii Česka.",
+      "reason": "Absolutní české první místo je ideální podnět pro kvíz.",
+      "title": "Z okolí České Lípy má být trolejový ostrov, jediný v Česku",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/domaci-zpravy-liberecky-kraj-z-okoli-ceske-lipy-ma-byt-trolejovy-ostrov-jediny-v-cesku-40615741"
+    },
+    {
+      "score": 8,
+      "fact": "České dráhy darovaly Ukrajině šest vyřazených lokomotiv přezdívaných „banány“.",
+      "reason": "Konkrétní pomůcka s vtipným oslovením stroje (banán) je skvělý kvízový fakt.",
+      "title": "Ukrajina dostane od Česka darem šest lokomotiv, už jsou na cestě",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-ukrajina-dostane-od-ceska-darem-sest-lokomotiv-uz-jsou-na-ceste-323849"
+    },
+    {
+      "score": 8,
+      "fact": "V italských Alpách měly Vánoce 25,1 °C, což je rekord starý 150 let.",
+      "reason": "Jasný numerický rekord s krátkým časovým kontextem, dobrý na kvíz.",
+      "title": "To se nestalo více než 150 let. V italských Alpách měli o Vánocích teplo jako v létě",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/pocasi-to-se-nestalo-vice-nez-150-let-v-italskych-alpach-meli-o-vanocich-teplo-jako-v-lete-40615695"
+    },
+    {
+      "score": 8,
+      "fact": "Pražská advokátní rodina Kloudových tajně podporovala výsadky Anthropoid, Silver A a Silver B.",
+      "reason": "Zajímavý historický fakt o zapomněté rodině, dobrá úprava.",
+      "title": "„Máme pro naše lidi v kryptě málo jídla.“ Zapomenutá oběť pražských advokátů",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://magazin.aktualne.cz/meli-zpravy-z-hachovy-kancelare-pomohli-parasutistum-osud-advokatu-kloudovych/r~aaa2981ff598cdfae62c16128c176d06/"
+    },
+    {
+      "score": 8,
+      "fact": "Restaurace Rudolfov díky autogramu Čapka získala první vydání Krakatitu z roku 1924.",
+      "reason": "Krajanská kulturní rarita spojující slavného autora s konkrétním místem, skvělá na faktu.",
+      "title": "Restaurace Rudolfov získala první vydání Čapkova Krakatitu. Dopsal ho tam před více než sto lety",
+      "source": "iROZHLAS",
+      "category": "cz",
+      "url": "https://www.irozhlas.cz/zpravy-domov/dopsal-ho-v-ni-pred-vice-nez-sto-lety-restaurace-rudolfov-ziskala-prvni-vydani_2612281046_med"
+    },
+    {
+      "score": 8,
+      "fact": "Čas 4:36 byl vyhlášen slovem roku 2026.",
+      "reason": "Neobvyklá odpověď (čas), silné politické zadání, specifický český kontext.",
+      "title": "Slovem roku se stalo nezvykle číslo, shodli se na něm odborníci i čtenáři",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-slovem-roku-se-stalo-nezvykle-cislo-shodli-se-na-nem-odbornici-i-ctenari-323632"
+    },
+    {
+      "score": 8,
+      "fact": "Švýcarští hokejisté se před zápasem na MS U20 před televizními kamerami hlasitě štěkají.",
+      "reason": "Podivný a obrazný detail sportovního rituálu, který stojí u publika.",
+      "title": "Bizarní rituál příštího soupeře Čechů. Kanaďané se nestačili divit",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/hokej-u20-ms-vypustte-psy-svycarsti-hokejiste-stekanim-zastrasovali-soupere-bizarni-trik-se-jim-vymstil-5602332"
+    },
+    {
+      "score": 8,
+      "fact": "Desítky nových účtů vsadily na útok na Kubu přímo na Polymarketu.",
+      "reason": "Příběh o podezřelých sázkách je konkrétní a zvláštní.",
+      "title": "Podezřelé sázky na útok na Kubu. Desítky nových účtů na Polymarketu mohly vydělat přes sto tisíc dolarů",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-podezrele-sazky-na-utok-na-kubu-desitky-novych-uctu-na-polymarketu-mohly-vydelat-pres-sto-tisic-dolaru-40615815"
+    },
+    {
+      "score": 8,
+      "fact": "Kuba v reakci na americké údery naletělo diplomatické vztahy a vyzvala k opustění Havany americké diplomaty.",
+      "reason": "Major political escalation with a clear, definable action (cutting ties).",
+      "title": "“Zbabělé, nepřijatelné!” Napadená Kuba vyzývá americké diplomaty k opuštění Havany",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/zbabele-neprijatelne-napadena-kuba-vyzyva-americke-diplomaty-k-opusteni-havany/r~aaa29b1a11e74efacc03b6a8b9d31b4e/"
+    },
+    {
+      "score": 8,
+      "fact": "Robert Fico jednal s Putinem v Moskvě, aniž by předešel informoval prezidenta.",
+      "reason": "Slovenský premiér v kontroverzní situaci, zajímavý úhel pro srovnání s českou politikou.",
+      "title": "Zvláštní Ficova cesta za Putinem: Neřekl o ní ani prezidentovi",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-zvlastni-ficova-cesta-za-putinem-nerekl-o-ni-ani-prezidentovi-40615700"
+    },
+    {
+      "score": 8,
+      "fact": "Německé město Lahr přejmenovalo své jezero na Ontario jako vtipnou reakci na Trumpa.",
+      "reason": "Hodně specifický, vtipný a nečekaný děj s jasným místem i příčinou.",
+      "title": "„Veselé Vánoce, Kanado“. Němci přejmenovali své jezero na Ontario",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/ekonomika/zahranicni/vesele-vanoce-kanado-nemci-prejmenovali-sve-jezero-na-ontario.A261228_101923_eko-zahranicni_jadv"
+    },
+    {
+      "score": 8,
+      "fact": "Tři roky po nástupu do úřadu stojí Biden před Kongresem oslovit národ o právní reformě.",
+      "reason": "High profile event with specific context (3rd year, Congress)",
+      "title": "‚Unesli naše letadlo, nevypadá to moc dobře.‘ Čtvrt století od mrazivého teroru, který změnil svět",
+      "source": "iROZHLAS",
+      "category": "world",
+      "url": "https://www.irozhlas.cz/zpravy-svet/unesli-nase-letadlo-nevypada-moc-dobre-ctvrt-stoleti-od-mraziveho-teroru-ktery_2612280600_cen"
+    },
+    {
+      "score": 7,
+      "fact": "Skoči na lyžích měli historicky první závod Turné čtyř můstků v Oberstdorfu.",
+      "reason": "Historický milník, ale fakt je oltárnější místo českozborovaného oběhu",
+      "title": "Koudelkovi vyšla kvalifikace na úvod Turné čtyř můstků. Historické vítězství si připsala Kvandalová",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/zimni-sporty-lyzovani-uvod-turne-ctyr-mustku-ovladla-norka-kvandalova-5602378"
+    },
+    {
+      "score": 7,
+      "fact": "Slovenský hokejista Lukaš Tomka dostal trest za brutální naražení Norka Kjölmoena.",
+      "reason": "Konkrétní sportovní incident s jmeny a následkem, typická sportovní kvízová otázka.",
+      "title": "Slovenský mladík, který brutálně sestřelil Nora, poprvé promluvil",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/hokej-u20-ms-slovensky-mladik-ktery-brutalne-sestrelil-nora-poprve-promluvil-5602380"
+    },
+    {
+      "score": 7,
+      "fact": "Putin uvedl, že Fíckova cesta do Moskvy přispěje k normalizaci vztahů s Evropou.",
+      "reason": "Slovenský premiér ve spojitosti s ruským líderem, zajímavý politický kontext.",
+      "title": "Ficova cesta do Moskvy by mohla přispět k obnovení vztahů s Evropou, řekl Putin. Fico čelí kritice opozice",
+      "source": "iROZHLAS",
+      "category": "world",
+      "url": "https://www.irozhlas.cz/zpravy-svet/ficova-cesta-do-moskvy-mohla-prispet-k-obnoveni-vztahu-s-evropou-rekl-putin-fico_2612281500_vdv"
+    }
+  ]
+}
