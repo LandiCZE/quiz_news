@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-29",
+  "generated": "2026-12-30T15:11:00+00:00",
+  "stats": {
+    "fetched": 1027,
+    "that_day": 459,
+    "deduped": 419,
+    "scored": 180,
+    "passed": 59,
+    "kept": 20
+  },
+  "facts": [
+    {
+      "score": 9,
+      "fact": "Papež Lev XIV. si nechal psů vrh čau-čau, kterého mu věnovali.",
+      "reason": "Záhadné, mírně vágní, s jasným jménem a pohlavím – publikum miluje.",
+      "title": "Vatikán má papežského psa. Malého čau-čau dostal Lev XIV. darem",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/vatikan-ma-papezskeho-psa-lev-xiv-ho-dostal-darem-a-ponechal-si-ho.A261229_125030_zahranicni_tmps"
+    },
+    {
+      "score": 9,
+      "fact": "Vladimír Putin zapomenul slova ruské hymny a následně mlčel.",
+      "reason": "Komická dopadení světového lídra, ideální otázka typu 'co zapomenul?'",
+      "title": "Putinův obří trapas: Šéf Kremlu zapomněl slova ruské hymny a pak mlžil!",
+      "source": "Blesk",
+      "category": "world",
+      "url": "https://www.blesk.cz/clanek/zpravy-svet/855753/putinuv-obri-trapas-sef-kremlu-zapomnel-slova-ruske-hymny-a-pak-mlzil.html"
+    },
+    {
+      "score": 9,
+      "fact": "V Barceloně padl při Vánocích nový teplotní rekord 22,6 °C, nejvyšší hodnota za 113 let.",
+      "reason": "Jasný číselný rekord s vysokým efektem „wow“",
+      "title": "V Barceloně byla o Vánocích nejvyšší teplota za 113 let",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/pocasi-v-barcelone-byla-o-vanocich-nejvyssi-teplota-za-113-let-40615921"
+    },
+    {
+      "score": 8,
+      "fact": "Trumpovy „kubánské superzbraně“, které ohrozily USA, lze koupit na internetu za pár stovek korun.",
+      "reason": "Rozpor mezi výrokem prezidenta a realitou, specifický a vtipný detail.",
+      "title": "Kubánské „superzbraně“, které šokovaly Trumpa? Podobné koupíte na internetu za pár stovek",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/kubanske-superzbrane-ktere-sokovaly-trumpa-podobne-koupite-na-internetu-za-par-stovek/r~aaa29e430eafaacf3e6d64a3f4e5ea40/"
+    },
+    {
+      "score": 8,
+      "fact": "Španělský král Felipe VI. navrhl Alvara Feijóa novým premiérem.",
+      "reason": "Významná politická změna se jménem konkrétního kandidáta v zahraničí.",
+      "title": "Novým španělským premiérem má být šéf lidovců Feijóo, navrhl král Felipe VI. parlamentu",
+      "source": "iROZHLAS",
+      "category": "world",
+      "url": "https://www.irozhlas.cz/zpravy-svet/novym-spanelskym-premierem-ma-byt-sef-lidovcu-feijoo-navrhl-kral-felipe-vi_2612291508_ako"
+    },
+    {
+      "score": 8,
+      "fact": "V Miami lidé po náletu na Kubu skandovali heslo za kandidaturu Marca Rubia na prezidenta.",
+      "reason": "Specifická osoba (Rubio) a překvapivá událost (kandidatura po úderu).",
+      "title": "Rubio vsadil na změnu režimu na Kubě. Ve hře je i jeho kandidatura",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-rubio-vsadil-na-zmenu-rezimu-na-kube-ve-hre-je-i-jeho-kandidatura-323898"
+    },
+    {
+      "score": 8,
+      "fact": "Nizozemscy vědci řeší případ ženy, která 30 let prožívala podobu zimního spánku.",
+      "reason": "Vzácný a podivný lékařský případ s konkrétním časovým úsekem.",
+      "title": "Teplota 31 stupňů a utlumený organismus. Žena 30 let upadala do zimního spánku",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/pripad-zeny-ktera-v-zime-upadala-do-stavu-podobneho-hibernaci-dava-nadeji-medicine/r~aaa2934d56ccb8be20e200fd75662597/"
+    },
+    {
+      "score": 8,
+      "fact": "Medvědicí Cora žije v brněnské zoo už 26 let a je „pramáti“ evropských medvědího stáda.",
+      "reason": "Konkrétní věk a jméno zvířete, milá veterinární anekdota",
+      "title": "Medvědí pramáti Evropy Cora je v Brně čtvrt století, sestry do bazénu nepustí",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/brno/zpravy/ledni-medved-cora-zoo-brno-medvedice-matka-mladata-chov.A261228_996683_brno-zpravy_zubr"
+    },
+    {
+      "score": 8,
+      "fact": "Hacker ukradol kopii kódu dvou modelů umělé inteligence Gemini během vánočních svátků.",
+      "reason": "Konkrétní křesťanská svátost (Vánoce) a technologický únik s přesným cílem",
+      "title": "Útočník o Vánocích pronikl do Googlu. Ukradl kód umělé inteligence",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/internet-a-pc-ai-utocnik-pronikl-do-googlu-40615986"
+    },
+    {
+      "score": 8,
+      "fact": "V televizi v roce 2005 se v pohádce Anděl Páně omylně hýboři jeviště.",
+      "reason": "Populární český film a záměřné kontexty, tip na chybné slovo",
+      "title": "Nebe se zachvělo, skleničky zmizely. Jaké chyby unikly tvůrcům pohádky Anděl Páně",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/kultura/film-televize/andel-pane-chyby-jiri-dvorak-ivan-trojan-jiri-strach.A221222_162821_filmvideo_jgo"
+    },
+    {
+      "score": 8,
+      "fact": "Před přesně 85 lety se do Protektorátu vysadily paravýšpadky Anthropoid, Silver A a B.",
+      "reason": "Přesná datumová událost (85 let) a tři konkrétní krycí jména",
+      "title": "Před 85 lety seskočily do protektorátu paravýsadky Anthropoid, Silver A a Silver B",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/historie-pred-85-lety-seskocily-do-protektoratu-paravysadky-anthropoid-silver-a-a-silver-b-40615931"
+    },
+    {
+      "score": 8,
+      "fact": "Traditivní žižkovská pivnice U Sadu po téměř 100 letech provozu zavírá.",
+      "reason": "Locals' favorite + specific milestone (100 years), good for nostalgia round.",
+      "title": "Žižkovská pivnice U Sadu po téměř 100 letech zavírá",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/domaci-zpravy-hlavni-mesto-praha-zizkovska-pivnice-u-sadu-po-temer-100-letech-zavira-40615918"
+    },
+    {
+      "score": 8,
+      "fact": "Antonín Kalina desítky let mlčel o záchraně židovských dětí v táboře Buchenwald.",
+      "reason": "Emocionální příběh s konkrétním jménem a místem, vhodné na otázku o hrdinovi.",
+      "title": "Český hrdina z Buchenwaldu desítky let mlčel o záchraně židovských dětí",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/kultura-cesky-hrdina-z-buchenwaldu-antonin-kalina-323784"
+    },
+    {
+      "score": 8,
+      "fact": "Zemřel kvád muzičálů a choreograf Peter Strouhal (†53).",
+      "reason": "Zhodnocení významné osobnosti v entertainmentu, věkově šokující (53).",
+      "title": "Zemřel král muzikálů a choreograf hvězd Strouhal (†53)! Temná příčina smrti",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/celebrity-ceske-celebrity/855740/tragedie-o-vanocich-zemrel-choreograf-hvezd-strouhal-53.html"
+    },
+    {
+      "score": 8,
+      "fact": "Po Clintu Eastwoodovi zbylo dědictví v hodnotě 9 miliard korun.",
+      "reason": "Slavný herec, specifická neobvyklá částka.",
+      "title": "Po Clintu Eastwoodovi zbylo 9 miliard! Kdo bude dědit po zesnulé legendě?",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/celebrity-svetove-celebrity/855745/po-clintu-eastwoodovi-zbylo-9-miliard-kdo-bude-dedit-po-zesnule-legende.html"
+    },
+    {
+      "score": 8,
+      "fact": "Čeští architekti zvítězili soutěží Dezeen Awards projektem domu širokého jen 2,5 metru.",
+      "reason": "Specifický český úspěch, vizuálně atraktivní odpověď (2,5 metru).",
+      "title": "Dům široký jen 2,5 metru. Čeští architekti v Hanoji zaujali porotu prestižní soutěže",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://magazin.aktualne.cz/dum-siroky-jen-2-5-metru-cesti-architekti-v-hanoji-zaujali-porotu-prestizni-souteze/r~aaa29dca21cffa8967545cb9992072b0/"
+    },
+    {
+      "score": 8,
+      "fact": "Český pavilon z Expo 2025 byl zdemolován kvůli chybám.",
+      "reason": "Mezinárodní ostuda s finančním detailem",
+      "title": "Mezinárodní ostuda skončila dírou v zemi. Český pavilon vyvolal rozruch i v Japonsku",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://zpravy.aktualne.cz/domaci/mezinarodni-ostuda-skoncila-dirou-v-zemi-cesky-pavilon-vyvolal-rozruch-i-v-japonsku/r~aaa29b284751091f438d206bdb4a680c/"
+    },
+    {
+      "score": 7,
+      "fact": "Putin se finskému prezidentu Stubbovi omluvil telefonátem za narušení účasti rakety.",
+      "reason": "Neruterná událost, kdy se prezident ruské federace veřejně omluvil sousední zemi.",
+      "title": "Takový telefonát z Kremlu nebývá zvykem. Finský prezident promluvil o omluvě od Putina",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/takovy-telefonat-z-kremlu-nebyva-zvykem-finsky-prezident-promluvil-o-omluve-od-putina/r~aaa298bc4fad4f0b43eb05eef293aaee/"
+    },
+    {
+      "score": 7,
+      "fact": "SpaceX plánuje vynesout na Měsíc internetovou síť Lunarlink sestávající z 605 satelitů.",
+      "reason": "Konkretní číslo a slavná společnost u šokujícího záměru (internet na Měsíci).",
+      "title": "SpaceX hodlá vybudovat na Měsíci internetovou síť Lunarlink se 605 satelity",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-spacex-hodla-vybudovat-na-mesici-internetovou-sit-lunarlink-se-605-satelity-323948"
+    },
+    {
+      "score": 7,
+      "fact": "Reality show „Královny Brna“ pokračovala druhou řadou, inspirovanou seriálem Kardashianky.",
+      "reason": "Specifický název projektu pro Česko s międzynarodovým kontextem",
+      "title": "Amerika má Kardashianky, Česko Královny Brna. Proč nás baví cizí luxus",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/magazin-zivotni-styl-amerika-ma-kardashianky-cesko-kralovny-brna-proc-nas-bavi-cizi-luxus-323833"
+    }
+  ]
+}
