@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-30",
+  "generated": "2026-12-31T15:21:50+00:00",
+  "stats": {
+    "fetched": 1032,
+    "that_day": 465,
+    "deduped": 418,
+    "scored": 180,
+    "passed": 53,
+    "kept": 20
+  },
+  "facts": [
+    {
+      "score": 10,
+      "fact": "Nejvyšším spirituelním vůdcem mongolských buddhistů se stal jedenactiletý chlapec.",
+      "reason": "Úžasná a málo známá událost, vzkíchající věrnost zázraku (převod karmy).",
+      "title": "Mongolští buddhisté mají nového vůdce. Nejvyššího duchovního postavení se ujal 11letý chlapec",
+      "source": "iROZHLAS",
+      "category": "world",
+      "url": "https://www.irozhlas.cz/zpravy-svet/mongolsti-buddhiste-maji-noveho-vudce-nejvyssiho-duchovniho-postaveni-se-ujal_2612301126_ntu"
+    },
+    {
+      "score": 9,
+      "fact": "Benjamin Netanjahu odmítá opustit premiérskou rezidenci, ačkoliv ho nahradil Gadi Eisenkot.",
+      "reason": "Typická divoká politická anekdota, konkrétní jména a absurdní situace.",
+      "title": "Izrael má nového premiéra, jenže… Netanjahu odmítá opustit rezidenci!",
+      "source": "Blesk",
+      "category": "world",
+      "url": "https://www.blesk.cz/clanek/zpravy-svet/855856/izrael-ma-noveho-premiera-jenze-netanjahu-odmita-opustit-rezidenci.html"
+    },
+    {
+      "score": 9,
+      "fact": "Slovenský premiér Fico krmil slony v moskevském státním cirkusu.",
+      "reason": "Czech neighbor politician in a funny, unusual situation (feeding elephants).",
+      "title": "Fico v Moskvě krmil slony. Cirkus chce pozvat na Slovensko",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-fico-v-moskve-krmil-slony-cirkus-chce-pozvat-na-slovensko-40616068"
+    },
+    {
+      "score": 9,
+      "fact": "Papež František si do Vatikánu nechal vynést výjimku pro štěňe jménem Max, ačkoliv domácí zvířata zakázaná.",
+      "reason": "Viralní zvířecí příběh spojený s globální celebritou a specifickým jménem.",
+      "title": "Vatikán má nového mazlíčka. Papež dostal darem štěně jménem Max",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-vatikan-ma-noveho-mazlicka-papez-dostal-darem-stene-jmenem-max-323955"
+    },
+    {
+      "score": 9,
+      "fact": "Jan Bendig si jako první v Česku nechal implantovat platební čip přímo na nehet.",
+      "reason": "Konkrétní celebrita plus nová a podivná technologie (ideální téma).",
+      "title": "Zpěvák Jan Bendig si jako první v Česku nechal aplikovat platební čip na nehet",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://magazin.aktualne.cz/kultura/zpevak-jan-bendig-si-jako-prvni-v-cesku-nechal-aplikovat-platebni-cip-na-nehet/r~aaa29352c5852f396b8355ea3491d476/"
+    },
+    {
+      "score": 9,
+      "fact": "Zproštěný čínský špión se proti verdiktu soudu odvolal a chce být odsouzen.",
+      "reason": "Absurdní obrat: obviněný se odvolává proto, aby nebyl propuštěn (nechtěl zpět do Číny).",
+      "title": "Čínský občan, kterého soud zprostil obžaloby ze špionáže, se proti verdiktu odvolal",
+      "source": "ČT24",
+      "category": "cz",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/cinsky-obcan-ktereho-soud-zprostil-obzaloby-ze-spionaze-se-proti-verdiktu-odvolal-380844"
+    },
+    {
+      "score": 9,
+      "fact": "Irácká zpěvačka Radia Peaty ji rapová kapela Kneecap přezdívá „královnou Irska“.",
+      "reason": "Závěrečný celebritní crossover: irská hudba se spojuje se známou rapovou skupinou.",
+      "title": "Šílený měsíc nad bažinou. Zpěvačka Radie Peat je hlasem irského svědomí",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/kultura-radie-peat-no-human-tongue-can-tell-recenze-323643"
+    },
+    {
+      "score": 8,
+      "fact": "Nový izraelský premiér Eisenkot musí bydlet v hotelu, protože Netanjahu odhoj nezůstane.",
+      "reason": "Specifický detail z novinky, dobře dodává na absurditě situace.",
+      "title": "Netanjahu nechce opustit premiérskou rezidenci, Eisenkot musí bydlet v hotelu, píše AFP",
+      "source": "ČT24",
+      "category": "world",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/netanjahu-nechce-opustit-premierskou-rezidenci-eisenkot-musi-bydlet-v-hotelu-pise-afp-380852"
+    },
+    {
+      "score": 8,
+      "fact": "Sergej Lavrov požadoval návrat evropské bezpečnosti do roku 1997, před vstupy do NATO.",
+      "reason": "Konkrétní rok a absurdní požadavek politika jsou ideální pro kvíz.",
+      "title": "Tak zase změna. Lavrov žádá návrat Evropy do doby před vstupem Česka do NATO",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-tak-zase-zmena-lavrov-zada-navrat-evropy-do-doby-pred-vstupem-ceska-do-nato-40616042"
+    },
+    {
+      "score": 8,
+      "fact": "Čína předvedla robotické psy s kulomety a humanoidní roboty Walker S3 pro armádu.",
+      "reason": "Vizuálně šokující technologie a specifické označení modelů pro kvíz.",
+      "title": "VIDEA ROKU 2026: Čína ve znamení robotů a neobvyklých vynálezů",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/videa-roku-2026-cina-ve-znameni-robotu-a-neobvyklych-vynalezu.A261223_102040_zahranicni_anka"
+    },
+    {
+      "score": 8,
+      "fact": "V Brdách, kde lze chodit přes 10 let, žijí v dírách po bombách masožravé rostliny.",
+      "reason": "Kombinace zajímavého zážitku z přírody a historického kontextu zrušeného areálu.",
+      "title": "Do Brd se může už přes deset let. V dírách po bombách tu žijí masožravé rostliny",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/magazin-cestovani-do-brd-se-muze-uz-pres-deset-let-neni-tu-signal-ale-nabizeji-terapii-tichem-323495"
+    },
+    {
+      "score": 8,
+      "fact": "Zoopark Zájezd jako první v Evropě odchoval orla savanového.",
+      "reason": "Jasní rekord (první v Evropě) s konkrétním místem a zvířetem.",
+      "title": "Zoopark Zájezd slaví chovatelské úspěchy. Jako první v Evropě odchoval orla savanového",
+      "source": "iROZHLAS",
+      "category": "cz",
+      "url": "https://www.irozhlas.cz/zpravy-domov/zoopark-zajezd-slavi-chovatelske-uspechy-jako-prvni-v-evrope-odchoval-orla_2612301045_med"
+    },
+    {
+      "score": 8,
+      "fact": "Petra Zemánková z Měřína vlastní největší sbírku betlémů ve světě s 329 kusy z 85 zemí.",
+      "reason": "Konkrétní česká rekordmanka s jasnými čísly vítězí v kvízu.",
+      "title": "Sběratelka vytvořila v Měříně cestu se 105 exotickými betlémy",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/domaci-zpravy-kraj-vysocina-sberatelka-vytvorila-v-merine-cestu-se-105-exotickymi-betlemy-40615904"
+    },
+    {
+      "score": 8,
+      "fact": "Markéta Davidová se po roce operace vrátí do elitního biatlonového Světového poháru.",
+      "reason": "Vrácení koule sportu s předponou „po roce“ vždy zajme publikum.",
+      "title": "Její zdraví má absolutní prioritu. Češi už ví, co s Davidovou. A tasí překvapení",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://sport.aktualne.cz/ostatni-sporty/biatlon/jeji-zdravi-ma-absolutni-prioritu-cesi-uz-vi-co-s-davidovou-a-vytahuji-prekvapeni/r~aaa29e677044d5a716ce5f442ed91942/"
+    },
+    {
+      "score": 8,
+      "fact": "Po 12 letech poprvé nevysílá novoroční Vídeň koncert přímo Ukrajina.",
+      "reason": "Konkrétní pauza s číslem let je typický a silný kvízařský fakt.",
+      "title": "Tradiční novoroční koncert povede ve Vídni ruský dirigent. Ukrajina ho poprvé po 12 letech neodvysílá",
+      "source": "iROZHLAS",
+      "category": "cz",
+      "url": "https://www.irozhlas.cz/kultura/hudba/tradicni-novorocni-koncert-povede-ve-vidni-rusky-dirigent-ukrajina-ho-poprve-po_2612301217_ako"
+    },
+    {
+      "score": 8,
+      "fact": "Herec Sebastian Stan, který hrál Trumpa, bude ve filmu ztvárňovat také ukrajinského prezidenta Zelenského.",
+      "reason": "Fascinující spojení dvou velkých politických postav v jednom herci.",
+      "title": "Po Trumpovi nyní ztvární i Zelenského. Sebastian Stan kývl na nečekanou roli",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/kultura/film-televize/film-herec-sebastian-stan-donald-trump-volodomyr-zelenskyj.A261229_120440_filmvideo_pluh"
+    },
+    {
+      "score": 8,
+      "fact": "Kostku plejtváka z Národního muzea koupili štamgasti z pražské hospody a preparoval ji Fredrik Nansen.",
+      "reason": "Vzácný původ slavné exponátu (hospoda + Nansen) je ideální na otázky o české historii.",
+      "title": "Pod její kostrou jste stáli i vy. Příběh velryby z Národního muzea zná málokdo",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://magazin.aktualne.cz/pod-jeji-kostrou-jste-stali-i-vy-pribeh-velryby-z-narodniho-muzea-zna-malokdo/r~aaa29040b21b852213b63a88c9b2ed67/"
+    },
+    {
+      "score": 7,
+      "fact": "Ve věku 53 let zemřel choreograf Pavel Strouhal, který tvořil pro muzikály i hvězdy.",
+      "reason": "Smrt známé osobnosti v kulturní sféře s přesným věkem, typický pro news round.",
+      "title": "Zemřel Pavel Strouhal, dělal choreografii pro Korna, Landu i muzikály",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://magazin.aktualne.cz/kultura/zemrel-pavel-strouhal-delal-choreografii-pro-korna-landu-i-muzikaly/r~aaa29f8cc8d8c8a3d0ff0a1ce51150ee/"
+    },
+    {
+      "score": 7,
+      "fact": "Hackeři se historicky poprvé v Česku dostali přímo dovnitř bankovních systémů.",
+      "reason": "Výrazný mílestone („poprvé“), ale odpověď je trochu roztažitelná.",
+      "title": "Hackeři se poprvé dostali dovnitř české banky. Omezení služeb dál trvá",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-hackeri-se-poprve-dostali-dovnitr-ceske-banky-omezeni-sluzeb-dal-trva-323972"
+    },
+    {
+      "score": 7,
+      "fact": "V roce 2038 porazí chybu ve zpracování času miliony televizorů po celém světě.",
+      "reason": "Vědická noc s konkrétním rokem a výrazným dopadem.",
+      "title": "Miliony televizorů mohou mít v roce 2038 problémy. Riziko se týká i Česka",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/internet-a-pc-miliony-televizoru-mohou-mit-v-roce-2038-problemy-riziko-se-tyka-i-ceska-40615919"
+    }
+  ]
+}
