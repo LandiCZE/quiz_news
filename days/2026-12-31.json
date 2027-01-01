@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-31",
+  "generated": "2027-01-01T15:52:30+00:00",
+  "stats": {
+    "fetched": 955,
+    "that_day": 435,
+    "deduped": 376,
+    "scored": 180,
+    "passed": 57,
+    "kept": 20
+  },
+  "facts": [
+    {
+      "score": 10,
+      "fact": "Jirka Jílek vyhrál olympijské zlato a pálil světový rekord na 10 km.",
+      "reason": "Double bonus: zlato + světový rekord, jasné jméno",
+      "title": "‚Král dlouhých tratí.‘ Jílek na 10 000 metrech získal olympijské zlato a překonal světový rekord",
+      "source": "iROZHLAS",
+      "category": "cz",
+      "url": "https://www.irozhlas.cz/sport/zimni-sporty/kral-dlouhych-trati-jilek-na-10-000-metrech-ziskal-olympijske-zlato-a-prekonal_2612311836_vsn"
+    },
+    {
+      "score": 9,
+      "fact": "Pouťoví krojáci blokují Smetanův most v Praze protestem proti drahosti a migrantům.",
+      "reason": "Vizuálně silný a kontroverzní český politický okamžik s jasným aktérem.",
+      "title": "Potomci Jana Uprky žádají stažení divadelní hry o kolaboraci předka s nacisty",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/zlin/zpravy/potomci-jana-uprky-zadaji-slovacke-divadlo-o-stazeni-inscenace-o-jejich-predkovi.A261231_131720_zlin-zpravy_tbr"
+    },
+    {
+      "score": 9,
+      "fact": "Poslankyně v Praze zastoupila Martina Baxu v kroji s čepici a odznakem.",
+      "reason": "Specifický a slavný český politický moment s vizuálním detailem.",
+      "title": "Výhrůžky, go-go tanečnice i dovolená uprostřed voleb aneb… Politické přešlapy roku 2026",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/zpravy-politika/855795/vyhruzky-go-go-tanecnice-i-dovolena-uprostred-voleb-aneb-politicke-preslapy-roku-2026.html"
+    },
+    {
+      "score": 9,
+      "fact": "Pouťoví krojáci blokují Smetanův most v Praze protestem proti drahosti a migrantům.",
+      "reason": "Vizuálně silný a kontroverzní český politický okamžik s jasným aktérem.",
+      "title": "SVATBY 2026: Bílá a Filipi, Nosková i Trojanová",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/celebrity-ceske-celebrity/855730/svatby-2026-bila-a-filipi-noskova-i-trojanova.html"
+    },
+    {
+      "score": 9,
+      "fact": "Šéf Kering Luca de Meo označil zákazníky za blázny, které firma dojí jako krávy.",
+      "reason": "Specific person (Luca de Meo), viral quote, humorous phrasing ('milking like cows').",
+      "title": "Dojíme je jako krávy. Uniklá nahrávka z Gucci vyvolala poprask",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-dojime-je-jako-kravy-unikla-nahravka-z-gucci-vyvolala-poprask-323985"
+    },
+    {
+      "score": 9,
+      "fact": "Čtyři manželé propašovali v roce 1970 zbraně do letadla ČSA a následně uprchli do Západu.",
+      "reason": "Šokující a vzácný příběh z historie letectví s konkrétním počtem zbraní.",
+      "title": "Manželé pronesli do letadla ČSA arsenál zbraní. Pilotům se sápali na řízení",
+      "source": "Seznam Zprávy",
+      "category": "cz",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-citil-jsem-hlaven-pistole-za-uchem-popsal-pilot-letadlo-prepadli-manzele-320936"
+    },
+    {
+      "score": 9,
+      "fact": "První epizoda nového seriálu Harry Potter si v HBO prohlédlo přes 46 milionů diváků.",
+      "reason": "Kultovní franchise a rekord pro HBO, číslo 46 milionů osloví širokou veřejnost.",
+      "title": "Harry Potter na HBO láme rekordy. Během prvních tří dnů přilákal přes 46 milionů diváků",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://magazin.aktualne.cz/kultura/film/harry-potter-na-hbo-lame-rekordy-behem-prvnich-tri-dnu-prilakal-pres-46-milionu-divaku/r~aaa29d260e5cad350896c835c1e205c1/"
+    },
+    {
+      "score": 9,
+      "fact": "Nový izraelský premiér Eisenkot zatím bydlí v hotelu, protože Netanjahu neopouští rezidenci.",
+      "reason": "Velmi konkrétní, sarkastický a vizuální detail (bydlení v hotelu).",
+      "title": "Eisenkot musí bydlet v hotelu, Netanjahu odmítá opustit premiérskou rezidenci",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/eisenkot-musi-bydlet-v-hotelu-netanjahu-odmita-opustit-premierskou-rezidenci/r~aaa297c771770febd3ce1eca55a588fd/"
+    },
+    {
+      "score": 8,
+      "fact": "Od 1. ledna 2027 platí největší reforma pravidel ve fotbale za čtvrt století.",
+      "reason": "Konkrétní datum a „největší revoluce za 25 let“",
+      "title": "Největší revoluce ve fotbale za více než dvě dekády! Od ledna začne platit rozsáhlá reforma pravidel",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/fotbal-nejvetsi-revoluce-za-vice-nez-dve-dekady-fotbaliste-ziskaji-podil-z-prestupu-5603386"
+    },
+    {
+      "score": 8,
+      "fact": "Poprvé v historii Spenglrového poháru vyhrál tým amerických univerzitní hokejisti.",
+      "reason": "Nový historický mílepost (poprvé) s konkrétním a překvapivým vítězem.",
+      "title": "Výběr amerických univerzit ovládl Spenglerův pohár",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/hokej-vyber-americkych-univerzit-ovladl-spengleruv-pohar-5604379"
+    },
+    {
+      "score": 8,
+      "fact": "Filipínský hrdina José Rizal vyslovil české slovo před svou smrtí v roce 1912.",
+      "reason": "Zajímavá kulturní spojitost mezi Filipínami a Českem s osobním příběhem.",
+      "title": "Před 130 lety zemřel filipínský hrdina José Rizal. Před popravou napsal dopis do Litoměřic",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/historie-pred-130-lety-zemrel-filipinsky-hrdina-jose-rizal-pred-popravou-napsal-dopis-do-litomeric-40616170"
+    },
+    {
+      "score": 8,
+      "fact": "Plzeň přivedla útočníka Strelea za 2,8 milionu eur, což je klubový transferový rekord.",
+      "reason": "Sportovní rekord s konkrétním číslem a slavným klubem (Plzeň).",
+      "title": "Plzeň přivedla nejdražší posilu v historii klubu. Na západ Čech přichází z Middlesbrough útočník Strelec",
+      "source": "iROZHLAS",
+      "category": "cz",
+      "url": "https://www.irozhlas.cz/sport/fotbal/fotbal-chance-liga-pretsup-viktoria-plzen-middlesbrough-strelec-rekord_2612311252_lbk"
+    },
+    {
+      "score": 8,
+      "fact": "Speciální houba v Indii mění mravce v zombie, kteří pak tvoří hřbitovy.",
+      "reason": "Podivný přírodní jev s nápadným a zapamatovatelným výkladem.",
+      "title": "Houby, které mění mravence v živé-mrtvé, vytvářejí hřbitovy, popsala studie",
+      "source": "ČT24",
+      "category": "cz",
+      "url": "https://ct24.ceskatelevize.cz/clanek/veda/houby-ktere-meni-mravence-v-zive-mrtve-vytvareji-hrbitovy-popsala-studie-380857"
+    },
+    {
+      "score": 8,
+      "fact": "Australský řetězec Woolworths přišlo kvůli kyberútoku o jedenáct mld. korun.",
+      "reason": "Vyšší ztráta a konkrétní oběť kybernetického útoku.",
+      "title": "Účet za 15 miliard korun. Řetězec obchodů Woolworths vyčíslil ztrátu po kyberútoku",
+      "source": "iDNES",
+      "category": "cz",
+      "url": "https://www.idnes.cz/ekonomika/podniky/kyberutok-stal-retezec-woolworths-miliardu-australskych-dolaru-uvedla-firma.A261231_102501_ekoakcie_iluj"
+    },
+    {
+      "score": 8,
+      "fact": "Putinův bodyguard nevědomky prozradil jejich polohu pomocí běžné fitness aplikace.",
+      "reason": "Komedie osudu a nečekaný technologický průšvih u světové celebrity.",
+      "title": "Bodyguard si šel zaběhat - a v aplikaci prozradil Putinovu polohu!",
+      "source": "Blesk",
+      "category": "world",
+      "url": "https://www.blesk.cz/clanek/zpravy-svet-valka-na-ukrajine/855775/bodyguard-si-sel-zabehat-a-v-aplikaci-prozradil-putinovu-polohu.html"
+    },
+    {
+      "score": 8,
+      "fact": "Aukční rekord 2026: bunda Michaela Jacksona prodaná za miliony dolarů.",
+      "reason": "Konkrétní slavnostní předmět + rekord = skvělý kvíz o penězích.",
+      "title": "Bunda Michaela Jacksona i „šaty pomsty“. Aukce luxusního zboží trhaly rekordy",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/ekonomika/zahranicni/aukce-luxus-penize-drazba.A261216_142637_eko-zahranicni_elsy"
+    },
+    {
+      "score": 8,
+      "fact": "V roce 2026 zemřel americký herec Chuck Norris.",
+      "reason": "Chuck Norris je srozumitelné jméno, které zná celá cílová skupina.",
+      "title": "Vědci i umělci. Galerie světových osobností, které zemřely v roce 2026",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-vedci-i-umelci-galerie-svetovych-osobnosti-ktere-zemrely-v-roce-2026-322085"
+    },
+    {
+      "score": 8,
+      "fact": "Sto tisíc Rusů se přihlásilo k falešnému státnímu portálu pro popravu.",
+      "reason": "Bizarní, virální a temně vtipná online událost, skvělá pro vtipy.",
+      "title": "Tisíce Rusů se přihlásily na vlastní popravu. Provokace zneklidnila i Kreml",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/tisice-rusu-se-prihlasily-na-vlastni-popravu-provokace-zneklidnila-i-kreml/r~aaa2986b4f11ca6acab3f9d0d6c73745/"
+    },
+    {
+      "score": 8,
+      "fact": "Austrálie ve stejnou chvíli naservírovala největší ohňostroj v dějinách světa.",
+      "reason": "Záznamový míle podle superlativu 'největší' a vizuálně zajímavý kontext.",
+      "title": "Obrazem: Rok 2027 přivítalo první Tichomoří. Austrálie naservírovala největší ohňostroj v dějinách",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/rok-2027-privita-nejprve-tichomori-hongkong-i-australie-chysteji-nejvetsi-ohnostroj-v-dejinach/r~aaa299a16c5ec34d98508fbe8dbba2a5/"
+    },
+    {
+      "score": 7,
+      "fact": "Pentagon odhadl rok, kdy Spojené státy pokleknou před Činou.",
+      "reason": "Silný titulek, ale odpověď je abstraktní (rok) a kontext je geopolitický.",
+      "title": "Rok zlomu a pád Tchaj-wanu: Pentagon odhadl, kdy USA pokleknou před Čínou",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/peking-ladi-scenare-pro-tchaj-wan-a-posiluje-odstraseni-usa.A261231_171454_zahranicni_remy"
+    }
+  ]
+}
