@@ -1,0 +1,194 @@
+{
+  "date": "2027-01-01",
+  "generated": "2027-01-02T14:33:05+00:00",
+  "stats": {
+    "fetched": 862,
+    "that_day": 384,
+    "deduped": 327,
+    "scored": 180,
+    "passed": 61,
+    "kept": 20
+  },
+  "facts": [
+    {
+      "score": 10,
+      "fact": "Zelenskyj v novoročním projevu označil Vladimira Putina za „řezníka z Leningradu“.",
+      "reason": "Extrémně bizarní, přehnaný eufemismus, který zní vzhledem k gravitě situace velmi komicky.",
+      "title": "Řezník z Leningradu a zrádci, kteří přišli o rozum. Zelenskyj nešetřil kritikou",
+      "source": "iDNES",
+      "category": "world",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/zelenskyj-v-novorocnim-projevu-burcoval-krajany-k-hrdosti-a-k-odporu.A270101_000813_zahranicni_remy"
+    },
+    {
+      "score": 9,
+      "fact": "Německá žena zemřela v autě, které policie mezitím pokutovala kvůli parkování.",
+      "reason": "Absurdní a šokující příběh s jasným 'jednoslovným' žertem (pokuta).",
+      "title": "Žena v Německu dva dny umírala v autě. Na vůz byla v té době umístěna pokuta za parkování",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-zena-v-nemecku-dva-dny-umirala-v-aute-na-vuz-byla-v-te-dobe-umistena-pokuta-za-parkovani-40616308"
+    },
+    {
+      "score": 9,
+      "fact": "Írán zveřejnil AI video, které simuluje zavraždění amerického prezidenta Trumpa.",
+      "reason": "Šokující téma kombinující geopolitiku, technologii AI a nejznámějšího světového lídra.",
+      "title": "Jsme ti na blízku. Írán zveřejnil AI video s vraždou Trumpa",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-blizky-a-stredni-vychod-jsme-ti-na-blizku-iran-zverejnil-ai-video-s-vrazdou-trumpa-40616272"
+    },
+    {
+      "score": 9,
+      "fact": "Putin stanoven neoficiální cíl nasbírat do roku 2027 milion nových vojáků.",
+      "reason": "Obrovské, téměř neuvěřitelně vysoké číslo (1 milión) spojené s konkrétním politickým lídrem.",
+      "title": "Mír v roce 2027? Putin má jiný plán. Ukrajinský velitel prozradil šokující číslo",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/mir-v-roce-2027-putin-ma-jiny-plan-ukrajinsky-velitel-prozradil-sokujici-cislo/r~aaa2932577ef8798de92f962a2503533/"
+    },
+    {
+      "score": 9,
+      "fact": "Zemřel Zdeněk Krampol, legendární majordom prezidenta Václava Havla.",
+      "reason": "Úmrtí ikonické, vcelku tajné osobnosti vedle Havla.",
+      "title": "Náhlá smrt Krampolova (†87) majordoma! Před Silvestrem ho našli mrtvého v bytě",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/celebrity-ceske-celebrity/855912/nahla-smrt-krampolova-87-majordoma-pred-silvestrem-ho-nasli-mrtveho-v-byte.html"
+    },
+    {
+      "score": 9,
+      "fact": "Humanoidní roboti dali na olympiádě první zlatý medaili 2025 v Muay Thai.",
+      "reason": "Překvapivá událost spojující roboty a olympijský sport, skvělý fakt pro otevřenou otázku.",
+      "title": "KVÍZ: Rekordy, prvenství a zajímavosti ze světa humanoidních robotů",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/internet-a-pc-ai-kviz-rekordy-prvenstvi-a-zajimavosti-ze-sveta-humanoidnich-robotu-40613804"
+    },
+    {
+      "score": 8,
+      "fact": "Vánoční tramvaj v Gdaňsku hrała místo koled nacistickou pochodárču.",
+      "reason": "Velmi nevhodné a šokující incident, skvělý na diskusi a identifikaci státní.",
+      "title": "Vánoční tramvaj v Gdaňsku vyhrávala namísto koled pochodovou píseň nacistického Wehrmachtu. Svědci natáčeli",
+      "source": "Novinky.cz",
+      "category": "world",
+      "url": "https://www.novinky.cz/clanek/zahranicni-vanocni-tramvaj-v-gdansku-vyhravala-namisto-koled-pochodovou-pisen-nacistickeho-wehrmachtu-svedci-nataceli-40616277"
+    },
+    {
+      "score": 8,
+      "fact": "Kanadský požár vytvořil vlastní počasí a z jasného dne udělal tmu.",
+      "reason": "Vizuálně šokující jev s konkrétním popisem (tma ze žáru).",
+      "title": "Video: Z jasného dne byla náhle tma. Kanadský požár vytvořil vlastní počasí",
+      "source": "Seznam Zprávy",
+      "category": "world",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-video-z-jasneho-dne-byla-nahle-tma-kanadsky-pozar-vytvoril-vlastni-pocasi-323181"
+    },
+    {
+      "score": 8,
+      "fact": "Íránská média zveřejnila vizážky, ve kterých je Donald Trump zobrazen jako mrtvý mučenec.",
+      "reason": "Vernisážní a absurdní vizážka s čitelným jménem, přesně to, co chce publika.",
+      "title": "Trump v kaluži krve. Íránci zveřejnili video, ve kterém prezidenta dostihne msta",
+      "source": "Aktuálně.cz",
+      "category": "world",
+      "url": "https://zpravy.aktualne.cz/zahranici/trump-v-kaluzi-krve-iranci-zverejnili-video-ve-kterem-prezidenta-dostihne-msta/r~aaa2928e4e650c38313e82b5b6c3fae7/"
+    },
+    {
+      "score": 8,
+      "fact": "Viktoria Azarenková po zdlouhavém zmizení z kurtů oznámila těhotenství.",
+      "reason": "Sledovaná celebrita, záhadný zmizák a emocionální, neposedný výsledek.",
+      "title": "Grandslamová šampionka záhadně zmizela z kurtů. Teď překvapila radostnou novinkou",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/tenis-zahadne-zmizela-z-kurtu-ted-grandslamova-sampionka-prekvapila-radostnou-novinkou-5604560"
+    },
+    {
+      "score": 8,
+      "fact": "David Strelec je nejdražší zahraniční posilou v historii české fotbalové ligy.",
+      "reason": "Konkrétní rekord a jméno hráče, ideální pro sportovní kolo.",
+      "title": "To jsem ještě nezažil, líčí Strelec bláznivý přestup z Anglie do Plzně",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://sport.aktualne.cz/fotbal/to-jsem-jeste-nezazil-lici-strelec-blaznivy-prestup-z-anglie-do-plzne/r~aaa295294b5fb5ca6d870df782f7f310/"
+    },
+    {
+      "score": 8,
+      "fact": "Matyáš Michálek byl nejmladším českým obráncem na MS hráčů do 20 let.",
+      "reason": "Konkrétní rekord a jméno, skvělé pro hádání sportovních faktů.",
+      "title": "Český talent si ve Spartě prožil těžký start: Nevěděl jsem, kam patřím",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/hokej-u20-ms-cesky-talent-si-ve-sparte-prozil-tezky-start-nevedel-jsem-kam-patrim-5604397"
+    },
+    {
+      "score": 8,
+      "fact": "Prvním dítětem nového roku v ČR se stala Amálka.",
+      "reason": "Klasická pubkvízová otázka s konkrétním jménem uživatele.",
+      "title": "Prvním dítětem roku je Amálka, na svět přišla v karvinském Ráji",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/domaci-zpravy-moravskoslezsky-kraj-prvnim-ditetem-roku-je-amalka-na-svet-prisla-v-karvinskem-raji-40616373"
+    },
+    {
+      "score": 8,
+      "fact": "Zemřela Jana Klusáková, která tlumočila Václavu Havlovi s Gorbačovem.",
+      "reason": "Úmrtí důležité historické osobnosti s jasným kontextem.",
+      "title": "Zemřela Jana Klusáková (†85): Tlumočila Havlovi s Gorbačovem, rozpovídala Brejchovou či Bartošku",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/celebrity-ceske-celebrity/855907/zemrela-jana-klusakova-85-tlumocila-havlovi-s-gorbacovem-rozpovidala-brejchovou-ci-bartosku.html"
+    },
+    {
+      "score": 8,
+      "fact": "Plzeň zaplatila za Davida Strelce rekordních 7 milionů eur.",
+      "reason": "Konkrétní sportovní rekord s jasným číslem a jménem hráče.",
+      "title": "Plzeň? Absolutní pecka. Experti z Anglie a Slovenska rozebírají nejdražší posilu ligy",
+      "source": "Sport.cz",
+      "category": "cz",
+      "url": "https://www.sport.cz/clanek/fotbal-ceska-1-liga-plzen-absolutni-pecka-experti-z-anglie-a-slovenska-rozebiraji-nejdrazsi-posilu-ligy-5604532"
+    },
+    {
+      "score": 8,
+      "fact": "Třiletý kluk zemřel na akci komunity známé influencerky.",
+      "reason": "Tragický, specifický a kontroverzní průnik do světa influencerů, lákavé na diskuzi i na otázku.",
+      "title": "Víťa (†3) zemřel na setkání komunity influencerky: Kamarádka prosí o pomoc rodičům",
+      "source": "Blesk",
+      "category": "cz",
+      "url": "https://www.blesk.cz/clanek/zpravy-krimi/855894/vita-3-zemrel-na-setkani-komunity-influencerky-kamaradka-prosi-o-pomoc-rodicum.html"
+    },
+    {
+      "score": 8,
+      "fact": "Muž zemřel po silvestrovské noci, mu explodovala pyrotechnika přímo do obličeje.",
+      "reason": "Šokující a specifická příčina smrti, typická pro „shocking story“.",
+      "title": "V Riegrových sadech zemřel muž. Pyrotechnika mu explodovala do obličeje",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/krimi-v-riegrovych-sadech-zemrel-muz-40616331"
+    },
+    {
+      "score": 8,
+      "fact": "Charta 77 je nejdelší trvající opoziční hnutí v historii komunistického bloku.",
+      "reason": "Kulturní milník s dlouhodobým dopadem, vyjadřený přesným superlativem.",
+      "title": "Charta 77 slaví 50 let, byla nejdéle působícím opozičním hnutí v komunistickém bloku",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://zpravy.aktualne.cz/domaci/charta-77-slavi-50-let-byla-nejdele-pusobicim-opozicnim-hnuti-v-komunistickem-bloku/r~aaa29d3f757b8859a31689929b545f62/"
+    },
+    {
+      "score": 8,
+      "fact": "Lukáš Hejlík hraje v komedii Expedice Galejník roli Žofrého, řemeslníka se slabostí pro ženy.",
+      "reason": "Konkrétní český herec, známý filmový titel a specifická postava – skvělá kombinace.",
+      "title": "Lukáš Hejlík: Najednou ze mě bude zase herec",
+      "source": "Novinky.cz",
+      "category": "cz",
+      "url": "https://www.novinky.cz/clanek/kultura-filmy-serialy-lukas-hejlik-najednou-ze-me-bude-zase-herec-40614860"
+    },
+    {
+      "score": 8,
+      "fact": "Leo DiCaprio se v roce 2027 natáčí v České republice pod režijním vedením Martina Scorseseho.",
+      "reason": "Luci Dicaprio ve Spojených státech natáčí nový film.",
+      "title": "Nejočekávanější filmy roku 2027: Žena porodí kočku a DiCaprio zabloudí v Česku",
+      "source": "Aktuálně.cz",
+      "category": "cz",
+      "url": "https://magazin.aktualne.cz/kultura/film/nejocekavanejsi-filmy-roku-2027-zena-porodi-kocku-a-dicaprio-zabloudi-v-cesku/r~aaa29bc87ff1766f3ee8c459a267d3eb/"
+    }
+  ]
+}
